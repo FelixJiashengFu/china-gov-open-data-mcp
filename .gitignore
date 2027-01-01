@@ -1,0 +1,14 @@
+node_modules/
+ready/
+dist/
+.bundle/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+coverage/
+*.tgz
+work/
+*.local.json
+*.local.toml

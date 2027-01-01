@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>观数 · 中国开放数据</title>
+    <link rel="icon" href="/icon.svg" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#content">跳到查询区</a>
+    <header class="top">
+      <button id="menu" aria-controls="side" aria-expanded="false" aria-label="打开数据目录">
+        <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" /></svg>
+      </button>
+      <a class="brand" href="/"
+        ><img src="/icon.svg" alt="" width="34" height="34" /><strong>观数</strong
+        ><span>中国开放数据</span></a
+      >
+      <div class="top-right">
+        <span class="server" id="mode">本地服务</span>
+        <button id="setup" class="plain">接入 MCP</button>
+        <a
+          class="plain"
+          href="https://github.com/FelixJiashengFu/china-gov-open-data-mcp"
+          target="_blank"
+          rel="noreferrer"
+          >GitHub <svg viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11" /></svg
+        ></a>
+      </div>
+    </header>
+    <div id="layout">
+      <aside id="side" aria-label="数据目录">
+        <div class="side-head">
+          <div class="row">
+            <h2>数据目录</h2>
+            <span id="total"></span><button id="close-menu" aria-label="收起目录">关闭</button>
+          </div>
+          <div class="search">
+            <svg viewBox="0 0 24 24">
+              <circle cx="10" cy="10" r="6.5" />
+              <path d="m15 15 6 6" /></svg
+            ><input
+              type="search"
+              aria-label="搜索工具"
+              id="search"
+              placeholder="搜索指标、部门或工具名"
+              autocomplete="off"
+            /><kbd>/</kbd>
+          </div>
+          <div class="filters">
+            <select id="topic" aria-label="按主题过滤">
+              <option value="">全部主题</option></select
+            ><select id="kind" aria-label="按来源类型过滤">
+              <option value="">全部类型</option>
+            </select>
+          </div>
+          <div class="row tabs">
+            <button id="all-tools" aria-pressed="true">全部</button
+            ><button id="favorites" aria-pressed="false">已收藏</button
+            ><button id="offline" aria-pressed="false">可离线</button>
+          </div>
+        </div>
+        <nav id="tools" aria-label="选择工具"></nav>
+      </aside>
+      <button class="scrim" aria-label="关闭侧栏" tabindex="-1"></button>
+      <main id="content" tabindex="-1">
+        <article>
+          <div class="eyebrow">
+            <span id="crumb"></span><span class="sep">/</span><span id="agency"></span
+            ><span id="tag"></span>
+          </div>
+          <div class="row main-title">
+            <h1 id="title">正在载入目录</h1>
+            <button id="pin" class="icon" aria-label="收藏当前工具" aria-pressed="false">
+              <svg viewBox="0 0 24 24">
+                <path d="m12 3 2.8 5.7 6.2.9-4.5 4.3 1.1 6.2L12 17.2l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9Z" />
+              </svg>
+            </button>
+            <button id="code" class="plain">
+              <svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-14-2 18" /></svg>调用代码
+            </button>
+          </div>
+          <p id="description"></p>
+          <form id="form" class="query" novalidate>
+            <div id="fields"></div>
+            <div class="query-actions">
+              <button id="submit" class="primary" type="submit">
+                <svg viewBox="0 0 24 24"><path d="m6 4 13 8-13 8Z" /></svg><span>运行查询</span>
+              </button>
+              <button id="reset" type="button" class="plain">恢复示例</button>
+              <button id="advanced" type="button" class="plain" aria-expanded="false">更多参数</button>
+            </div>
+            <div id="more" hidden></div>
+          </form>
+          <p id="status" role="status" aria-live="polite"></p>
+          <section id="output" hidden>
+            <div id="plot" hidden>
+              <div class="plot-top">
+                <div>
+                  <div class="chart-label" id="metric-name"></div>
+                  <div id="headline">
+                    <strong id="number"></strong><span id="unit"></span><span id="delta"></span>
+                  </div>
+                </div>
+                <div class="metric-panel">
+                  <select id="metric" aria-label="选择图表指标"></select>
+                  <div id="period"></div>
+                </div>
+              </div>
+              <div id="svgbox"></div>
+              <p id="chart-tip" aria-live="polite"></p>
+            </div>
+            <div class="results">
+              <div class="result-head">
+                <div class="tabs row" id="views">
+                  <button data-view="table" aria-pressed="true">数据表</button
+                  ><button data-view="meta" aria-pressed="false">口径与来源</button
+                  ><button data-view="json" aria-pressed="false">JSON</button>
+                </div>
+                <div class="downloads">
+                  <button id="csv" class="plain" title="下载当前页 CSV">
+                    <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" /></svg>CSV
+                  </button>
+                  <button id="save" class="plain" title="下载当前页完整 JSON">JSON ↓</button>
+                </div>
+              </div>
+              <div id="table"></div>
+              <div id="meta" hidden></div>
+              <pre id="json" hidden></pre>
+              <div class="pager row">
+                <span id="page-desc"></span><button id="back">上一页</button
+                ><button id="next">下一页</button>
+              </div>
+            </div>
+            <div id="notes"></div>
+          </section>
+          <footer><span>观数 · 独立开源项目</span><span id="footer-meta"></span></footer>
+        </article>
+      </main>
+    </div>
+    <dialog id="modal">
+      <div class="row">
+        <h2 id="modal-title">调用代码</h2>
+        <button id="close" aria-label="关闭">✕</button>
+      </div>
+      <p id="hint"></p>
+      <div class="row tabs" id="snippets"></div>
+      <pre id="snippet"></pre>
+      <div class="row end"><button id="copy" class="primary">复制代码</button></div>
+    </dialog>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

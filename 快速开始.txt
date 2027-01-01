@@ -1,0 +1,31 @@
+观数 · 中国政府开放数据 MCP  1.0.0
+
+准备 Node.js 22.14 或更高版本，然后完整解压 ZIP。运行包无需执行 npm install。
+
+1. 本机查数据
+   Windows 双击“启动查询台.cmd”。保持命令行窗口运行，浏览器将打开本地查询台。
+   macOS 或 Linux 在解压后的项目目录运行
+   node ready/cli.mjs web --open
+
+2. 连接 AI 助手
+   在解压后的项目目录打开终端。按使用的客户端选择一行，命令只打印配置，不会修改你的文件。
+   node ready/cli.mjs config codex
+   node ready/cli.mjs config claude
+   node ready/cli.mjs config vscode
+   node ready/cli.mjs config cursor
+
+3. 自检或离线使用
+   node ready/cli.mjs doctor
+   node ready/cli.mjs web --offline --open
+   node ready/cli.mjs example cn_material_prices --offline
+
+4. 提问示例
+   查国家统计局最近收录的八期电解铜 1# 价格，按时间排序并注明原始来源。
+   对比四川和广东的七普人口、年龄构成与平均受教育年限。
+
+下载版命令使用 ready/cli.mjs，源码版编译后使用 dist/cli.js。
+支持的工具无需 API Key。部分工具读取官网页面，可能因网络、限流或页面变化暂时不可用。
+随附快照并不自动更新。请在“口径与来源”中核实观察期和原始表。
+
+项目网址 https://github.com/FelixJiashengFu/china-gov-open-data-mcp
+本软件是独立开源项目。使用各来源数据时请遵守其说明。

@@ -1,0 +1,557 @@
+[
+  {
+    "name": "cn_nbs_releases",
+    "publisher": "国家统计局",
+    "topic": "统计",
+    "title": "数据发布",
+    "home": "https://www.stats.gov.cn/sj/zxfb/",
+    "prefix": "/sj/zxfb/",
+    "keywords": "统计局 月报 数据公告 CPI GDP PPI 投资 工业 PMI 金属",
+    "ext": "html"
+  },
+  {
+    "name": "cn_nbs_english",
+    "publisher": "国家统计局",
+    "topic": "统计",
+    "title": "英文统计发布",
+    "home": "https://www.stats.gov.cn/english/PressRelease/",
+    "prefix": "/english/PressRelease/",
+    "keywords": "English NBS press release",
+    "ext": "html"
+  },
+  {
+    "name": "cn_nbs_census_reports",
+    "publisher": "国家统计局",
+    "topic": "人口与地区",
+    "title": "全国人口普查公报",
+    "home": "https://www.stats.gov.cn/sj/tjgb/rkpcgb/qgrkpcgb/",
+    "prefix": "/sj/tjgb/rkpcgb/qgrkpcgb/",
+    "keywords": "七普 人口",
+    "ext": "html"
+  },
+  {
+    "name": "cn_nbs_economic_census",
+    "publisher": "国家统计局",
+    "topic": "经济产业",
+    "title": "经济普查公报",
+    "home": "https://www.stats.gov.cn/sj/tjgb/jjpcgb/",
+    "prefix": "/sj/tjgb/jjpcgb/",
+    "keywords": "第五次经济普查 法人单位"
+  },
+  {
+    "name": "cn_nbs_agricultural_census",
+    "publisher": "国家统计局",
+    "topic": "农业农村",
+    "title": "农业普查公报",
+    "home": "https://www.stats.gov.cn/sj/tjgb/nypcgb/",
+    "prefix": "/sj/tjgb/nypcgb/",
+    "keywords": "农业 调查"
+  },
+  {
+    "name": "cn_nbs_special_bulletins",
+    "publisher": "国家统计局",
+    "topic": "统计",
+    "title": "专项统计公报",
+    "home": "https://www.stats.gov.cn/sj/tjgb/qttjgb/",
+    "prefix": "/sj/tjgb/qttjgb/",
+    "keywords": "统计"
+  },
+  {
+    "name": "cn_mof_releases",
+    "publisher": "财政部国库司",
+    "topic": "财政金融",
+    "title": "财政收支与融资",
+    "home": "https://gks.mof.gov.cn/tongjishuju/",
+    "prefix": "/tongjishuju/",
+    "keywords": "预算 税收 支出 国库 政府采购",
+    "ext": "htm"
+  },
+  {
+    "name": "cn_mof_local_debt",
+    "publisher": "财政部债务管理司",
+    "topic": "财政金融",
+    "title": "地方政府债券与余额",
+    "home": "https://zwgls.mof.gov.cn/tjsj/",
+    "prefix": "/tjsj/",
+    "keywords": "地方债 专项债 债务",
+    "ext": "htm"
+  },
+  {
+    "name": "cn_mof_policy",
+    "publisher": "财政部",
+    "topic": "政策法规",
+    "title": "财政政策发布",
+    "home": "https://www.mof.gov.cn/zhengwuxinxi/zhengcefabu/",
+    "prefix": ".mof.gov.cn/",
+    "keywords": "税 政策",
+    "ext": "htm"
+  },
+  {
+    "name": "cn_mof_news",
+    "publisher": "财政部",
+    "topic": "财政金融",
+    "title": "财政新闻",
+    "home": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/",
+    "prefix": ".mof.gov.cn/",
+    "keywords": "预算 财政",
+    "ext": "htm"
+  },
+  {
+    "name": "cn_pbc_news",
+    "publisher": "中国人民银行",
+    "topic": "财政金融",
+    "title": "人民银行新闻",
+    "home": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/index.html",
+    "prefix": "/113469/",
+    "keywords": "央行 货币政策 利率 贷款"
+  },
+  {
+    "name": "cn_safe_news",
+    "publisher": "国家外汇管理局",
+    "topic": "外贸外汇",
+    "title": "外汇要闻",
+    "home": "https://www.safe.gov.cn/safe/whxw/index.html",
+    "prefix": "/safe/",
+    "keywords": "储备 人民币"
+  },
+  {
+    "name": "cn_ndrc_orders",
+    "publisher": "国家发展改革委",
+    "topic": "政策法规",
+    "title": "发展改革委令",
+    "home": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/",
+    "prefix": "/xxgk/zcfb/",
+    "keywords": "发改委 规章",
+    "ext": "html"
+  },
+  {
+    "name": "cn_ndrc_announcements",
+    "publisher": "国家发展改革委",
+    "topic": "政策法规",
+    "title": "发改委公告",
+    "home": "https://www.ndrc.gov.cn/xxgk/zcfb/gg/",
+    "prefix": "/xxgk/zcfb/",
+    "keywords": "关税 配额 价格",
+    "ext": "html"
+  },
+  {
+    "name": "cn_ndrc_notices",
+    "publisher": "国家发展改革委",
+    "topic": "政策法规",
+    "title": "发改委通知",
+    "home": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/",
+    "prefix": "/xxgk/zcfb/",
+    "keywords": "投资 产业 能源",
+    "ext": "html"
+  },
+  {
+    "name": "cn_ndrc_plans",
+    "publisher": "国家发展改革委",
+    "topic": "政策法规",
+    "title": "发展规划文本",
+    "home": "https://www.ndrc.gov.cn/xxgk/zcfb/ghwb/",
+    "prefix": "/xxgk/zcfb/",
+    "keywords": "规划 五年 产业政策"
+  },
+  {
+    "name": "cn_ndrc_materials",
+    "publisher": "国家发展改革委",
+    "topic": "经济产业",
+    "title": "原材料产业运行存档",
+    "home": "https://www.ndrc.gov.cn/fggz/cyfz/zcyfz/",
+    "prefix": "/fggz/cyfz/",
+    "keywords": "有色金属 石化 化工 工业 钢铁"
+  },
+  {
+    "name": "cn_moa_prices",
+    "publisher": "农业农村部市场与信息化司",
+    "topic": "农业农村",
+    "title": "农产品监测预警",
+    "home": "https://scs.moa.gov.cn/jcyj/",
+    "prefix": "/jcyj/",
+    "keywords": "批发 猪肉 蔬菜 菜篮子 200指数",
+    "ext": "htm"
+  },
+  {
+    "name": "cn_mot_road_water",
+    "publisher": "交通运输部",
+    "topic": "交通能源",
+    "title": "公路水路运输量",
+    "home": "https://www.mot.gov.cn/shuju/tongjishuju/gonglushuilu/index.html",
+    "prefix": "/jigou/zhghs/",
+    "keywords": "客运 货运 客货 周转量"
+  },
+  {
+    "name": "cn_mot_reports",
+    "publisher": "交通运输部",
+    "topic": "交通能源",
+    "title": "交通运输行业公报",
+    "home": "https://www.mot.gov.cn/shuju/fenxigongbao/hangyegongbao/",
+    "prefix": ".mot.gov.cn/",
+    "keywords": "公路 水路 港口 运量"
+  },
+  {
+    "name": "cn_mot_public",
+    "publisher": "交通运输部",
+    "topic": "交通能源",
+    "title": "交通运输公开数据",
+    "home": "https://www.mot.gov.cn/shuju/shujukaifang/",
+    "prefix": "/shuju/shujukaifang/",
+    "keywords": "海事 航运 运输"
+  },
+  {
+    "name": "cn_spb_post",
+    "publisher": "国家邮政局",
+    "topic": "交通能源",
+    "title": "邮政行业统计",
+    "home": "https://www.spb.gov.cn/gjyzj/c100276/common_list.shtml",
+    "prefix": "/gjyzj/",
+    "keywords": "快递 物流 邮政"
+  },
+  {
+    "name": "cn_nea_power",
+    "publisher": "国家能源局",
+    "topic": "交通能源",
+    "title": "能源与电力发布",
+    "home": "https://www.nea.gov.cn/",
+    "prefix": "www.nea.gov.cn/",
+    "keywords": "用电量 能源 电力 绿证"
+  },
+  {
+    "name": "cn_mee_air",
+    "publisher": "生态环境部",
+    "topic": "环境气象",
+    "title": "城市空气质量月报",
+    "home": "https://www.mee.gov.cn/hjzl/dqhj/cskqzlzkyb/",
+    "prefix": "/hjzl/dqhj/",
+    "keywords": "PM2.5 空气",
+    "ext": "shtml"
+  },
+  {
+    "name": "cn_mee_air_national",
+    "publisher": "生态环境部",
+    "topic": "环境气象",
+    "title": "全国空气质量状况",
+    "home": "https://www.mee.gov.cn/hjzl/dqhj/qgkqzlzk/",
+    "prefix": "/ywdt/xwfb/",
+    "keywords": "空气 污染"
+  },
+  {
+    "name": "cn_mee_water",
+    "publisher": "生态环境部",
+    "topic": "环境气象",
+    "title": "地表水水质月报",
+    "home": "https://www.mee.gov.cn/hjzl/shj/dbsszyb/",
+    "prefix": "/hjzl/shj/",
+    "keywords": "水环境 河流 湖泊",
+    "ext": "shtml"
+  },
+  {
+    "name": "cn_mee_environment",
+    "publisher": "生态环境部",
+    "topic": "环境气象",
+    "title": "中国生态环境状况公报",
+    "home": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/",
+    "prefix": "/hjzl/sthjzk/",
+    "keywords": "环境 年报",
+    "ext": "shtml"
+  },
+  {
+    "name": "cn_mee_standards",
+    "publisher": "生态环境部",
+    "topic": "环境气象",
+    "title": "生态环境标准文本",
+    "home": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/",
+    "prefix": "/ywgz/fgbz/",
+    "keywords": "排放 标准 水质 固废 化学 监测"
+  },
+  {
+    "name": "cn_cnemc_reports",
+    "publisher": "中国环境监测总站",
+    "topic": "环境气象",
+    "title": "空气质量报告附件",
+    "home": "https://www.cnemc.cn/jcbg/kqzlzkbg/",
+    "prefix": "/hjzl/dqhj/",
+    "keywords": "空气 PDF 城市"
+  },
+  {
+    "name": "cn_mem_disasters",
+    "publisher": "应急管理部",
+    "topic": "环境气象",
+    "title": "灾害和安全生产统计",
+    "home": "https://www.mem.gov.cn/gk/tjsj/",
+    "prefix": ".mem.gov.cn/",
+    "keywords": "自然灾害 安全生产",
+    "ext": "shtml"
+  },
+  {
+    "name": "cn_mem_news",
+    "publisher": "应急管理部",
+    "topic": "环境气象",
+    "title": "应急管理动态",
+    "home": "https://www.mem.gov.cn/xw/bndt/",
+    "prefix": "/xw/",
+    "keywords": "防灾 减灾",
+    "ext": "shtml"
+  },
+  {
+    "name": "cn_cma_news",
+    "publisher": "中国气象局",
+    "topic": "环境气象",
+    "title": "气象新闻",
+    "home": "https://www.cma.gov.cn/2011xwzx/2011xqxxw/",
+    "prefix": "/2011xwzx/",
+    "keywords": "气候 气象"
+  },
+  {
+    "name": "cn_forestry_updates",
+    "publisher": "国家林业和草原局",
+    "topic": "农业农村",
+    "title": "林草局公开动态",
+    "home": "https://www.forestry.gov.cn/",
+    "prefix": "/lyj/1/",
+    "keywords": "林业 草原 生态"
+  },
+  {
+    "name": "cn_cnipa_enforcement",
+    "publisher": "国家知识产权局",
+    "topic": "科教创新",
+    "title": "专利执法统计",
+    "home": "https://www.cnipa.gov.cn/col/col89/index.html",
+    "prefix": "/art/",
+    "keywords": "知识产权 专利 侵权 行政裁决"
+  },
+  {
+    "name": "cn_most_work",
+    "publisher": "科学技术部",
+    "topic": "科教创新",
+    "title": "科技部工作",
+    "home": "https://www.most.gov.cn/kjbgz/",
+    "prefix": "/kjbgz/",
+    "keywords": "科研 合作 交流",
+    "ext": "html"
+  },
+  {
+    "name": "cn_most_notices",
+    "publisher": "科学技术部",
+    "topic": "科教创新",
+    "title": "科技通知公告",
+    "home": "https://www.most.gov.cn/tztg/",
+    "prefix": "/tztg/",
+    "keywords": "科研 征集 项目 科技",
+    "ext": "html"
+  },
+  {
+    "name": "cn_nhsa_insurance",
+    "publisher": "国家医疗保障局",
+    "topic": "民生保障",
+    "title": "医保统计数据",
+    "home": "https://www.nhsa.gov.cn/col/col7/index.html",
+    "prefix": "/art/",
+    "keywords": "医保 基金 生育保险"
+  },
+  {
+    "name": "cn_sport_surveys",
+    "publisher": "国家体育总局",
+    "topic": "民生保障",
+    "title": "体育场地与调查",
+    "home": "https://www.sport.gov.cn/n315/n329/index.html",
+    "prefix": "/n315/n329/",
+    "keywords": "体育 健身 场地"
+  },
+  {
+    "name": "cn_audit_notices",
+    "publisher": "审计署",
+    "topic": "政策法规",
+    "title": "审计公告与解读",
+    "home": "https://www.audit.gov.cn/n5/n25/index.html",
+    "prefix": "/n5/n25/",
+    "keywords": "预算执行 财政 审计"
+  },
+  {
+    "name": "cn_csrc_briefings",
+    "publisher": "中国证券监督管理委员会",
+    "topic": "财政金融",
+    "title": "证监会新闻发布会",
+    "home": "https://www.csrc.gov.cn/csrc/c100029/common_list.shtml",
+    "prefix": "/csrc/c100029/",
+    "keywords": "证券 资本市场"
+  },
+  {
+    "name": "cn_csrc_updates",
+    "publisher": "中国证券监督管理委员会",
+    "topic": "财政金融",
+    "title": "证监会要闻与政策",
+    "home": "https://www.csrc.gov.cn/",
+    "prefix": "/csrc/c100028/",
+    "keywords": "证券 期货 证监会"
+  },
+  {
+    "name": "cn_mine_updates",
+    "publisher": "国家矿山安全监察局",
+    "topic": "经济产业",
+    "title": "矿山安全要闻",
+    "home": "https://www.chinamine-safety.gov.cn/xw/mkaqjcxw/",
+    "prefix": "/xw/",
+    "keywords": "煤矿 矿山"
+  },
+  {
+    "name": "cn_macau_news",
+    "publisher": "澳门特区政府门户网站",
+    "topic": "港澳",
+    "title": "澳门政府新闻",
+    "home": "https://www.gov.mo/zh-hans/news/",
+    "prefix": "/zh-hans/news/",
+    "keywords": "澳门 公告 统计"
+  },
+  {
+    "name": "cn_beijing_annual",
+    "publisher": "北京市统计局",
+    "topic": "人口与地区",
+    "title": "北京 · 年度统计公报",
+    "home": "https://tjj.beijing.gov.cn/tjsj_31433/tjgb_31445/ndgb_31446/",
+    "prefix": "/ndgb_31446/",
+    "keywords": "北京 地方统计 年度统计公报",
+    "region": "北京"
+  },
+  {
+    "name": "cn_beijing_latest",
+    "publisher": "北京市统计局",
+    "topic": "人口与地区",
+    "title": "北京 · 最新发布",
+    "home": "https://tjj.beijing.gov.cn/zxfbu/",
+    "prefix": "/zxfbu/",
+    "keywords": "北京 地方统计 最新发布",
+    "region": "北京"
+  },
+  {
+    "name": "cn_liaoning_monthly",
+    "publisher": "辽宁省统计局",
+    "topic": "人口与地区",
+    "title": "辽宁 · 月度数据",
+    "home": "https://tjj.ln.gov.cn/tjj/tjsj/sjfb/ydsj/index.shtml",
+    "prefix": "/ydsj/",
+    "keywords": "辽宁 地方统计 月度数据",
+    "region": "辽宁"
+  },
+  {
+    "name": "cn_shanghai_monthly",
+    "publisher": "上海市统计局",
+    "topic": "人口与地区",
+    "title": "上海 · 月度数据",
+    "home": "https://tjj.sh.gov.cn/sjfb/index.html",
+    "prefix": "/ydsj",
+    "keywords": "上海 地方统计 月度数据",
+    "region": "上海"
+  },
+  {
+    "name": "cn_shanghai_analysis",
+    "publisher": "上海市统计局",
+    "topic": "人口与地区",
+    "title": "上海 · 统计分析",
+    "home": "https://tjj.sh.gov.cn/tjfx/index.html",
+    "prefix": "/tjfx/",
+    "keywords": "上海 地方统计 统计分析",
+    "region": "上海"
+  },
+  {
+    "name": "cn_shanghai_reports",
+    "publisher": "上海市统计局",
+    "topic": "人口与地区",
+    "title": "上海 · 统计公报",
+    "home": "https://tjj.sh.gov.cn/tjgb/index.html",
+    "prefix": "/tjgb/",
+    "keywords": "上海 地方统计 统计公报",
+    "region": "上海"
+  },
+  {
+    "name": "cn_fujian_info",
+    "publisher": "福建省统计局",
+    "topic": "人口与地区",
+    "title": "福建 · 统计信息",
+    "home": "https://tjj.fujian.gov.cn/xxgk/tjxx/",
+    "prefix": "/xxgk/tjxx",
+    "keywords": "福建 地方统计 统计信息",
+    "region": "福建"
+  },
+  {
+    "name": "cn_fujian_reports",
+    "publisher": "福建省统计局",
+    "topic": "人口与地区",
+    "title": "福建 · 统计公报",
+    "home": "https://tjj.fujian.gov.cn/xxgk/tjgb/",
+    "prefix": "/xxgk/tjgb",
+    "keywords": "福建 地方统计 统计公报",
+    "region": "福建"
+  },
+  {
+    "name": "cn_hubei_analysis",
+    "publisher": "湖北省统计局",
+    "topic": "人口与地区",
+    "title": "湖北 · 数据解读",
+    "home": "https://tjj.hubei.gov.cn/tjsj/tjfx/qstjfx/",
+    "prefix": "/tjsj/tjfx/qstjfx/",
+    "keywords": "湖北 地方统计 数据解读",
+    "region": "湖北"
+  },
+  {
+    "name": "cn_guangdong_news",
+    "publisher": "广东省统计局",
+    "topic": "人口与地区",
+    "title": "广东 · 统计快讯",
+    "home": "https://stats.gd.gov.cn/tjkx185/index.html",
+    "prefix": "/tjkx185/",
+    "keywords": "广东 地方统计 统计快讯",
+    "region": "广东"
+  },
+  {
+    "name": "cn_guangdong_analysis",
+    "publisher": "广东省统计局",
+    "topic": "人口与地区",
+    "title": "广东 · 统计分析",
+    "home": "https://stats.gd.gov.cn/tjfx/index.html",
+    "prefix": "/tjfx/",
+    "keywords": "广东 地方统计 统计分析",
+    "region": "广东"
+  },
+  {
+    "name": "cn_guangdong_reports",
+    "publisher": "广东省统计局",
+    "topic": "人口与地区",
+    "title": "广东 · 统计公报",
+    "home": "https://stats.gd.gov.cn/tjgb/index.html",
+    "prefix": "/tjgb/",
+    "keywords": "广东 地方统计 统计公报",
+    "region": "广东"
+  },
+  {
+    "name": "cn_ningxia_info",
+    "publisher": "宁夏回族自治区统计局",
+    "topic": "人口与地区",
+    "title": "宁夏 · 统计信息",
+    "home": "https://tj.nx.gov.cn/tjxx/",
+    "prefix": "/tjxx/",
+    "keywords": "宁夏 地方统计 统计信息",
+    "region": "宁夏"
+  },
+  {
+    "name": "cn_ningxia_reports",
+    "publisher": "宁夏回族自治区统计局",
+    "topic": "人口与地区",
+    "title": "宁夏 · 统计公报",
+    "home": "https://tj.nx.gov.cn/tjsj_htr/tjgb_htr/",
+    "prefix": "/tjsj_htr/tjgb_htr/",
+    "keywords": "宁夏 地方统计 统计公报",
+    "region": "宁夏"
+  },
+  {
+    "name": "cn_xinjiang_analysis",
+    "publisher": "新疆维吾尔自治区统计局",
+    "topic": "人口与地区",
+    "title": "新疆 · 统计分析",
+    "home": "https://tjj.xinjiang.gov.cn/tjj/tjfx/ist.shtml",
+    "prefix": "/tjj/tjfx/",
+    "keywords": "新疆 地方统计 统计分析",
+    "region": "新疆"
+  }
+]

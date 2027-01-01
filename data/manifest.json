@@ -1,0 +1,2405 @@
+[
+  {
+    "id": "annual2025",
+    "topic": "annual",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+    "asOf": "2027-01-01T07:01:23Z",
+    "year": 2025,
+    "title": "中华人民共和国2025年国民经济和社会发展统计公报",
+    "date": "2026-02-28"
+  },
+  {
+    "id": "annual2024",
+    "topic": "annual",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202502/t20250228_1958817.html",
+    "asOf": "2027-01-01T07:01:30Z",
+    "year": 2024,
+    "title": "中华人民共和国2024年国民经济和社会发展统计公报",
+    "date": "2025-02-28"
+  },
+  {
+    "id": "annual2023",
+    "topic": "annual",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202402/t20240228_1947915.html",
+    "asOf": "2027-01-01T07:01:40Z",
+    "year": 2023,
+    "title": "中华人民共和国2023年国民经济和社会发展统计公报",
+    "date": "2024-02-29"
+  },
+  {
+    "id": "annual2022",
+    "topic": "annual",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230228_1919011.html",
+    "asOf": "2027-01-01T07:01:50Z",
+    "year": 2022,
+    "title": "中华人民共和国2022年国民经济和社会发展统计公报",
+    "date": "2023-02-28"
+  },
+  {
+    "id": "annual2021",
+    "topic": "annual",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901393.html",
+    "asOf": "2027-01-01T07:02:04Z",
+    "year": 2021,
+    "title": "中华人民共和国2021年国民经济和社会发展统计公报",
+    "date": "2022-02-28"
+  },
+  {
+    "id": "annual2020",
+    "topic": "annual",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901004.html",
+    "asOf": "2027-01-01T07:02:13Z",
+    "year": 2020,
+    "title": "中华人民共和国2020年国民经济和社会发展统计公报",
+    "date": "2021-02-28"
+  },
+  {
+    "id": "annual2019",
+    "topic": "annual",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900640.html",
+    "asOf": "2027-01-01T07:02:23Z",
+    "year": 2019,
+    "title": "中华人民共和国2019年国民经济和社会发展统计公报",
+    "date": "2020-02-28"
+  },
+  {
+    "id": "annual2018",
+    "topic": "annual",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900241.html",
+    "asOf": "2027-01-01T07:02:32Z",
+    "year": 2018,
+    "title": "2018年国民经济和社会发展统计公报",
+    "date": "2019-02-28"
+  },
+  {
+    "id": "seven3",
+    "topic": "census",
+    "url": "https://www.stats.gov.cn/sj/tjgb/rkpcgb/qgrkpcgb/202302/t20230206_1902003.html",
+    "asOf": "2027-01-01T07:02:58Z",
+    "year": 2020,
+    "title": "第七次全国人口普查公报（第三号）",
+    "date": "2021-05-11"
+  },
+  {
+    "id": "seven4",
+    "topic": "census",
+    "url": "https://www.stats.gov.cn/sj/tjgb/rkpcgb/qgrkpcgb/202302/t20230206_1902004.html",
+    "asOf": "2027-01-01T07:02:55Z",
+    "year": 2020,
+    "title": "第七次全国人口普查公报（第四号）",
+    "date": "2021-05-11"
+  },
+  {
+    "id": "seven5",
+    "topic": "census",
+    "url": "https://www.stats.gov.cn/sj/tjgb/rkpcgb/qgrkpcgb/202302/t20230206_1902005.html",
+    "asOf": "2027-01-01T07:02:50Z",
+    "year": 2020,
+    "title": "第七次全国人口普查公报（第五号）",
+    "date": "2021-05-11"
+  },
+  {
+    "id": "seven6",
+    "topic": "census",
+    "url": "https://www.stats.gov.cn/sj/tjgb/rkpcgb/qgrkpcgb/202302/t20230206_1902006.html",
+    "asOf": "2027-01-01T07:02:45Z",
+    "year": 2020,
+    "title": "第七次全国人口普查公报（第六号）",
+    "date": "2021-05-11"
+  },
+  {
+    "id": "ec1",
+    "topic": "economic",
+    "url": "https://www.stats.gov.cn/sj/tjgb/jjpcgb/qgjpgb/202605/t20260508_1963639.html",
+    "asOf": "2027-01-01T07:14:55Z",
+    "year": 2023,
+    "title": "第五次全国经济普查公报（第二号）——单位基本情况",
+    "date": "2024-12-26"
+  },
+  {
+    "id": "ec2",
+    "topic": "economic",
+    "url": "https://www.stats.gov.cn/sj/tjgb/jjpcgb/qgjpgb/202605/t20260508_1963638.html",
+    "asOf": "2027-01-01T07:15:02Z",
+    "year": 2023,
+    "title": "第五次全国经济普查公报（第三号）——第二产业基本情况",
+    "date": "2024-12-26"
+  },
+  {
+    "id": "ec3",
+    "topic": "economic",
+    "url": "https://www.stats.gov.cn/sj/tjgb/jjpcgb/qgjpgb/202605/t20260508_1963637.html",
+    "asOf": "2027-01-01T07:15:08Z",
+    "year": 2023,
+    "title": "第五次全国经济普查公报（第四号）——第三产业基本情况之一",
+    "date": "2024-12-26"
+  },
+  {
+    "id": "ec4",
+    "topic": "economic",
+    "url": "https://www.stats.gov.cn/sj/tjgb/jjpcgb/qgjpgb/202605/t20260508_1963636.html",
+    "asOf": "2027-01-01T07:15:14Z",
+    "year": 2023,
+    "title": "第五次全国经济普查公报（第五号）——第三产业基本情况之二",
+    "date": "2024-12-26"
+  },
+  {
+    "id": "ec5",
+    "topic": "economic",
+    "url": "https://www.stats.gov.cn/sj/tjgb/jjpcgb/qgjpgb/202605/t20260508_1963635.html",
+    "asOf": "2027-01-01T07:15:19Z",
+    "year": 2023,
+    "title": "第五次全国经济普查公报（第六号）——部分新兴产业发展情况",
+    "date": "2024-12-26"
+  },
+  {
+    "id": "ec6",
+    "topic": "economic",
+    "url": "https://www.stats.gov.cn/sj/tjgb/jjpcgb/qgjpgb/202605/t20260508_1963634.html",
+    "asOf": "2027-01-01T07:15:24Z",
+    "year": 2023,
+    "title": "第五次全国经济普查公报（第七号）——分区域单位和从业人员情况",
+    "date": "2024-12-26"
+  },
+  {
+    "id": "art1966220",
+    "topic": "pmi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
+    "asOf": "2027-01-01T07:03:20Z",
+    "title": "2026年12月中国采购经理指数运行情况",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "art1966164",
+    "topic": "gdp",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261228_1966164.html",
+    "asOf": "2027-01-01T07:03:24Z",
+    "title": "国家统计局关于2025年国内生产总值最终核实的公告",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "art1966160",
+    "topic": "profit",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
+    "asOf": "2027-01-01T07:03:31Z",
+    "title": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
+    "date": "2026-12-27"
+  },
+  {
+    "id": "art1966157",
+    "topic": "cotton",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261225_1966157.html",
+    "asOf": "2027-01-01T07:03:15Z",
+    "title": "国家统计局关于2026年棉花产量的公告",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "art1966146",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261223_1966146.html",
+    "asOf": "2027-01-01T07:03:12Z",
+    "title": "2026年12月中旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "art1966083",
+    "topic": "industry",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html",
+    "asOf": "2027-01-01T07:03:29Z",
+    "title": "2026年11月份规模以上工业增加值增长4.6%",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "art1966082",
+    "topic": "invest",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966082.html",
+    "asOf": "2027-01-01T07:03:51Z",
+    "title": "2026年1—11月份全国固定资产投资基本情况",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "art1966081",
+    "topic": "property",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966081.html",
+    "asOf": "2027-01-01T07:03:58Z",
+    "title": "2026年1—11月份全国房地产市场基本情况",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "art1966080",
+    "topic": "retail",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html",
+    "asOf": "2027-01-01T07:04:02Z",
+    "title": "2026年1—11月份社会消费品零售总额增长1.0%",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "art1966077",
+    "topic": "house",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966077.html",
+    "asOf": "2027-01-01T07:04:17Z",
+    "title": "2026年11月份70个大中城市商品住宅销售价格变动情况",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "art1966062",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261214_1966062.html",
+    "asOf": "2027-01-01T07:04:22Z",
+    "title": "2026年12月上旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "art1966059",
+    "topic": "grain",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html",
+    "asOf": "2027-01-01T07:04:28Z",
+    "title": "国家统计局关于2026年粮食产量数据的公告",
+    "date": "2026-12-11"
+  },
+  {
+    "id": "art1966050",
+    "topic": "cpi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
+    "asOf": "2027-01-01T07:04:32Z",
+    "title": "2026年11月份居民消费价格同比上涨0.6%",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "art1966049",
+    "topic": "ppi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
+    "asOf": "2027-01-01T07:04:38Z",
+    "title": "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "art1966001",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+    "asOf": "2027-01-01T07:04:43Z",
+    "title": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art1965955",
+    "topic": "pmi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+    "asOf": "2027-01-01T07:04:49Z",
+    "title": "2026年11月中国采购经理指数运行情况",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "art1965949",
+    "topic": "profit",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
+    "asOf": "2027-01-01T07:04:57Z",
+    "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
+    "date": "2026-11-27"
+  },
+  {
+    "id": "art1965935",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+    "asOf": "2027-01-01T07:05:02Z",
+    "title": "2026年11月中旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-11-24"
+  },
+  {
+    "id": "art1965842",
+    "topic": "industry",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html",
+    "asOf": "2027-01-01T07:05:11Z",
+    "title": "2026年10月份规模以上工业增加值增长4.8%",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "art1965841",
+    "topic": "invest",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965841.html",
+    "asOf": "2027-01-01T07:05:19Z",
+    "title": "2026年1—10月份全国固定资产投资基本情况",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "art1965840",
+    "topic": "property",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965840.html",
+    "asOf": "2027-01-01T07:10:24Z",
+    "title": "2026年1—10月份全国房地产市场基本情况",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "art1965839",
+    "topic": "retail",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965839.html",
+    "asOf": "2027-01-01T07:10:29Z",
+    "title": "2026年1—10月份社会消费品零售总额增长1.0%",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "art1965836",
+    "topic": "house",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965836.html",
+    "asOf": "2027-01-01T07:10:51Z",
+    "title": "2026年10月份70个大中城市商品住宅销售价格变动情况",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "art1965820",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261113_1965820.html",
+    "asOf": "2027-01-01T07:10:57Z",
+    "title": "2026年11月上旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-11-14"
+  },
+  {
+    "id": "art1965795",
+    "topic": "cpi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261109_1965795.html",
+    "asOf": "2027-01-01T07:11:02Z",
+    "title": "2026年10月份居民消费价格同比上涨0.7%",
+    "date": "2026-11-09"
+  },
+  {
+    "id": "art1965794",
+    "topic": "ppi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261109_1965794.html",
+    "asOf": "2027-01-01T07:11:09Z",
+    "title": "2026年10月份工业生产者出厂价格同比上涨5.7% 环比上涨0.7%",
+    "date": "2026-11-09"
+  },
+  {
+    "id": "art1965738",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261103_1965738.html",
+    "asOf": "2027-01-01T07:11:16Z",
+    "title": "2026年10月下旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-11-04"
+  },
+  {
+    "id": "art1965718",
+    "topic": "pmi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261031_1965718.html",
+    "asOf": "2027-01-01T07:11:22Z",
+    "title": "2026年10月中国采购经理指数运行情况",
+    "date": "2026-10-31"
+  },
+  {
+    "id": "art1965708",
+    "topic": "culture",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261030_1965708.html",
+    "asOf": "2027-01-01T07:11:28Z",
+    "title": "2026年前三季度全国规模以上文化及相关产业企业营业收入增长4.3%",
+    "date": "2026-10-30"
+  },
+  {
+    "id": "art1965697",
+    "topic": "profit",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261027_1965697.html",
+    "asOf": "2027-01-01T07:11:34Z",
+    "title": "2026年1—9月份全国规模以上工业企业利润增长15.5%",
+    "date": "2026-10-27"
+  },
+  {
+    "id": "art1965679",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261023_1965679.html",
+    "asOf": "2027-01-01T07:11:39Z",
+    "title": "2026年10月中旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-10-24"
+  },
+  {
+    "id": "art1965677",
+    "topic": "innovation",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261023_1965677.html",
+    "asOf": "2027-01-01T07:11:47Z",
+    "title": "2025年中国创新指数比上年增长6.4%",
+    "date": "2026-10-23"
+  },
+  {
+    "id": "art1965658",
+    "topic": "gdp",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261020_1965658.html",
+    "asOf": "2027-01-01T07:11:51Z",
+    "title": "2026年三季度国内生产总值初步核算结果",
+    "date": "2026-10-20"
+  },
+  {
+    "id": "art1965617",
+    "topic": "industry",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html",
+    "asOf": "2027-01-01T07:11:58Z",
+    "title": "2026年9月份规模以上工业增加值增长5.5%",
+    "date": "2026-10-19"
+  },
+  {
+    "id": "art1965616",
+    "topic": "invest",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965616.html",
+    "asOf": "2027-01-01T07:12:05Z",
+    "title": "2026年1—9月份全国固定资产投资基本情况",
+    "date": "2026-10-19"
+  },
+  {
+    "id": "art1965615",
+    "topic": "property",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965615.html",
+    "asOf": "2027-01-01T07:12:10Z",
+    "title": "2026年1—9月份全国房地产市场基本情况",
+    "date": "2026-10-19"
+  },
+  {
+    "id": "art1965614",
+    "topic": "retail",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965614.html",
+    "asOf": "2027-01-01T07:12:16Z",
+    "title": "2026年1—9月份社会消费品零售总额增长1.1%",
+    "date": "2026-10-19"
+  },
+  {
+    "id": "art1965612",
+    "topic": "income",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965612.html",
+    "asOf": "2027-01-01T07:12:27Z",
+    "title": "2026年前三季度居民收入和消费支出情况",
+    "date": "2026-10-19"
+  },
+  {
+    "id": "art1965611",
+    "topic": "capacity",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965611.html",
+    "asOf": "2027-01-01T07:12:31Z",
+    "title": "2026年三季度全国规模以上工业产能利用率为73.1%",
+    "date": "2026-10-19"
+  },
+  {
+    "id": "art1965609",
+    "topic": "house",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965609.html",
+    "asOf": "2027-01-01T07:12:41Z",
+    "title": "2026年9月份70个大中城市商品住宅销售价格变动情况",
+    "date": "2026-10-19"
+  },
+  {
+    "id": "art1965512",
+    "topic": "rd",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261016_1965512.html",
+    "asOf": "2027-01-01T07:12:45Z",
+    "title": "2025年全国科技经费投入统计公报",
+    "date": "2026-10-16"
+  },
+  {
+    "id": "art1965477",
+    "topic": "cpi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261014_1965477.html",
+    "asOf": "2027-01-01T07:12:51Z",
+    "title": "2026年9月份居民消费价格同比上涨0.9%",
+    "date": "2026-10-14"
+  },
+  {
+    "id": "art1965476",
+    "topic": "ppi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261014_1965476.html",
+    "asOf": "2027-01-01T07:12:56Z",
+    "title": "2026年9月份工业生产者出厂价格同比上涨5.0% 环比上涨1.2%",
+    "date": "2026-10-14"
+  },
+  {
+    "id": "art1965465",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261008_1965465.html",
+    "asOf": "2027-01-01T07:13:03Z",
+    "title": "2026年9月下旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-10-09"
+  },
+  {
+    "id": "art1965449",
+    "topic": "pmi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202609/t20260930_1965449.html",
+    "asOf": "2027-01-01T07:13:15Z",
+    "title": "2026年9月中国采购经理指数运行情况",
+    "date": "2026-09-30"
+  },
+  {
+    "id": "art1965425",
+    "topic": "profit",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202609/t20260928_1965425.html",
+    "asOf": "2027-01-01T07:13:27Z",
+    "title": "2026年1—8月份全国规模以上工业企业利润增长15.7%",
+    "date": "2026-09-28"
+  },
+  {
+    "id": "art1965403",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202609/t20260923_1965403.html",
+    "asOf": "2027-01-01T07:13:32Z",
+    "title": "2026年9月中旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-09-24"
+  },
+  {
+    "id": "art1965308",
+    "topic": "industry",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html",
+    "asOf": "2027-01-01T07:13:38Z",
+    "title": "2026年8月份规模以上工业增加值增长5.2%",
+    "date": "2026-09-15"
+  },
+  {
+    "id": "art1965309",
+    "topic": "invest",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965309.html",
+    "asOf": "2027-01-01T07:13:42Z",
+    "title": "2026年1—8月份全国固定资产投资基本情况",
+    "date": "2026-09-15"
+  },
+  {
+    "id": "art1965310",
+    "topic": "property",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965310.html",
+    "asOf": "2027-01-01T07:13:52Z",
+    "title": "2026年1—8月份全国房地产市场基本情况",
+    "date": "2026-09-15"
+  },
+  {
+    "id": "art1965311",
+    "topic": "retail",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965311.html",
+    "asOf": "2027-01-01T07:13:58Z",
+    "title": "2026年1—8月份社会消费品零售总额增长1.1%",
+    "date": "2026-09-15"
+  },
+  {
+    "id": "art1965304",
+    "topic": "house",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965304.html",
+    "asOf": "2027-01-01T07:14:12Z",
+    "title": "2026年8月份70个大中城市商品住宅销售价格变动情况",
+    "date": "2026-09-15"
+  },
+  {
+    "id": "art1965293",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202609/t20260914_1965293.html",
+    "asOf": "2027-01-01T07:14:19Z",
+    "title": "2026年9月上旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-09-14"
+  },
+  {
+    "id": "art1965263",
+    "topic": "cpi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202609/t20260909_1965263.html",
+    "asOf": "2027-01-01T07:14:26Z",
+    "title": "2026年8月份居民消费价格同比上涨0.8%",
+    "date": "2026-09-09"
+  },
+  {
+    "id": "art1965262",
+    "topic": "ppi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202609/t20260909_1965262.html",
+    "asOf": "2027-01-01T07:14:32Z",
+    "title": "2026年8月份工业生产者出厂价格同比上涨3.8% 环比上涨0.4%",
+    "date": "2026-09-09"
+  },
+  {
+    "id": "art1965182",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202609/t20260903_1965182.html",
+    "asOf": "2027-01-01T07:14:37Z",
+    "title": "2026年8月下旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-09-04"
+  },
+  {
+    "id": "art1965154",
+    "topic": "pmi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202608/t20260831_1965154.html",
+    "asOf": "2027-01-01T07:14:42Z",
+    "title": "2026年8月中国采购经理指数运行情况",
+    "date": "2026-08-31"
+  },
+  {
+    "id": "art1965126",
+    "topic": "profit",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202608/t20260827_1965126.html",
+    "asOf": "2027-01-01T07:14:52Z",
+    "title": "2026年1—7月份全国规模以上工业企业利润增长17.6%",
+    "date": "2026-08-27"
+  },
+  {
+    "id": "art1965093",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202608/t20260821_1965093.html",
+    "asOf": "2027-01-01T07:15:02Z",
+    "title": "2026年8月中旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-08-24"
+  },
+  {
+    "id": "art1965086",
+    "topic": "grain",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202608/t20260821_1965086.html",
+    "asOf": "2027-01-01T07:15:09Z",
+    "title": "国家统计局关于2026年早稻产量数据的公告",
+    "date": "2026-08-21"
+  },
+  {
+    "id": "art1965055",
+    "topic": "industry",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html",
+    "asOf": "2027-01-01T07:15:14Z",
+    "title": "2026年7月份规模以上工业增加值增长4.5%",
+    "date": "2026-08-17"
+  },
+  {
+    "id": "art1965054",
+    "topic": "invest",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965054.html",
+    "asOf": "2027-01-01T07:15:20Z",
+    "title": "2026年1—7月份全国固定资产投资基本情况",
+    "date": "2026-08-17"
+  },
+  {
+    "id": "art1965053",
+    "topic": "property",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965053.html",
+    "asOf": "2027-01-01T07:15:27Z",
+    "title": "2026年1—7月份全国房地产市场基本情况",
+    "date": "2026-08-17"
+  },
+  {
+    "id": "art1965052",
+    "topic": "retail",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965052.html",
+    "asOf": "2027-01-01T07:15:32Z",
+    "title": "2026年1—7月份社会消费品零售总额增长1.2%",
+    "date": "2026-08-17"
+  },
+  {
+    "id": "art1965050",
+    "topic": "house",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965050.html",
+    "asOf": "2027-01-01T07:15:51Z",
+    "title": "2026年7月份70个大中城市商品住宅销售价格变动情况",
+    "date": "2026-08-17"
+  },
+  {
+    "id": "art1965025",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202608/t20260813_1965025.html",
+    "asOf": "2027-01-01T07:16:00Z",
+    "title": "2026年8月上旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-08-14"
+  },
+  {
+    "id": "art1965008",
+    "topic": "cpi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202608/t20260809_1965008.html",
+    "asOf": "2027-01-01T07:16:09Z",
+    "title": "2026年7月份居民消费价格同比上涨0.5%",
+    "date": "2026-08-09"
+  },
+  {
+    "id": "art1965007",
+    "topic": "ppi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202608/t20260809_1965007.html",
+    "asOf": "2027-01-01T07:16:15Z",
+    "title": "2026年7月份工业生产者出厂价格同比上涨3.5%",
+    "date": "2026-08-09"
+  },
+  {
+    "id": "art1964273",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202608/t20260803_1964273.html",
+    "asOf": "2027-01-01T07:16:28Z",
+    "title": "2026年7月下旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-08-04"
+  },
+  {
+    "id": "art1964253",
+    "topic": "pmi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202607/t20260731_1964253.html",
+    "asOf": "2027-01-01T07:16:34Z",
+    "title": "2026年7月中国采购经理指数运行情况",
+    "date": "2026-07-31"
+  },
+  {
+    "id": "art1964244",
+    "topic": "culture",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202607/t20260730_1964244.html",
+    "asOf": "2027-01-01T07:16:40Z",
+    "title": "2026年上半年全国规模以上文化及相关产业企业营业收入增长4.6%",
+    "date": "2026-07-30"
+  },
+  {
+    "id": "art1964194",
+    "topic": "profit",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202607/t20260727_1964194.html",
+    "asOf": "2027-01-01T07:16:45Z",
+    "title": "2026年1—6月份全国规模以上工业企业利润增长18.7%",
+    "date": "2026-07-27"
+  },
+  {
+    "id": "art1964185",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202607/t20260723_1964185.html",
+    "asOf": "2027-01-01T07:16:51Z",
+    "title": "2026年7月中旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-07-24"
+  },
+  {
+    "id": "art1964142",
+    "topic": "gdp",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202607/t20260716_1964142.html",
+    "asOf": "2027-01-01T07:16:56Z",
+    "title": "2026年二季度和上半年国内生产总值初步核算结果",
+    "date": "2026-07-16"
+  },
+  {
+    "id": "art1964123",
+    "topic": "industry",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html",
+    "asOf": "2027-01-01T07:17:01Z",
+    "title": "2026年6月份规模以上工业增加值增长5.3%",
+    "date": "2026-07-15"
+  },
+  {
+    "id": "art1964124",
+    "topic": "invest",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964124.html",
+    "asOf": "2027-01-01T07:17:06Z",
+    "title": "2026年1—6月份全国固定资产投资基本情况",
+    "date": "2026-07-15"
+  },
+  {
+    "id": "art1964126",
+    "topic": "property",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964126.html",
+    "asOf": "2027-01-01T07:17:11Z",
+    "title": "2026年1—6月份全国房地产市场基本情况",
+    "date": "2026-07-15"
+  },
+  {
+    "id": "art1964127",
+    "topic": "retail",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964127.html",
+    "asOf": "2027-01-01T07:17:16Z",
+    "title": "2026年上半年社会消费品零售总额增长1.3%",
+    "date": "2026-07-15"
+  },
+  {
+    "id": "art1964129",
+    "topic": "income",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964129.html",
+    "asOf": "2027-01-01T07:17:25Z",
+    "title": "2026年上半年居民收入和消费支出情况",
+    "date": "2026-07-15"
+  },
+  {
+    "id": "art1964130",
+    "topic": "capacity",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964130.html",
+    "asOf": "2027-01-01T07:17:30Z",
+    "title": "2026年二季度全国规模以上工业产能利用率为73.0%",
+    "date": "2026-07-15"
+  },
+  {
+    "id": "art1964115",
+    "topic": "house",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964115.html",
+    "asOf": "2027-01-01T07:17:39Z",
+    "title": "2026年6月份70个大中城市商品住宅销售价格变动情况",
+    "date": "2026-07-15"
+  },
+  {
+    "id": "art1964100",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202607/t20260713_1964100.html",
+    "asOf": "2027-01-01T07:17:45Z",
+    "title": "2026年7月上旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-07-14"
+  },
+  {
+    "id": "art1964090",
+    "topic": "grain",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202607/t20260710_1964090.html",
+    "asOf": "2027-01-01T07:17:49Z",
+    "title": "国家统计局关于2026年夏粮产量数据的公告",
+    "date": "2026-07-10"
+  },
+  {
+    "id": "art1964084",
+    "topic": "cpi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202607/t20260709_1964084.html",
+    "asOf": "2027-01-01T07:17:56Z",
+    "title": "2026年6月份居民消费价格同比上涨1.0%",
+    "date": "2026-07-09"
+  },
+  {
+    "id": "art1964083",
+    "topic": "ppi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202607/t20260709_1964083.html",
+    "asOf": "2027-01-01T07:18:01Z",
+    "title": "2026年6月份工业生产者出厂价格同比上涨4.1% 环比下降0.3%",
+    "date": "2026-07-09"
+  },
+  {
+    "id": "art1964057",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202607/t20260703_1964057.html",
+    "asOf": "2027-01-01T07:18:07Z",
+    "title": "2026年6月下旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-07-04"
+  },
+  {
+    "id": "art1964032",
+    "topic": "pmi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202606/t20260630_1964032.html",
+    "asOf": "2027-01-01T07:18:14Z",
+    "title": "2026年6月中国采购经理指数运行情况",
+    "date": "2026-06-30"
+  },
+  {
+    "id": "art1964019",
+    "topic": "profit",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202606/t20260627_1964019.html",
+    "asOf": "2027-01-01T07:18:20Z",
+    "title": "2026年1—5月份全国规模以上工业企业利润增长18.8%",
+    "date": "2026-06-27"
+  },
+  {
+    "id": "art1963989",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202606/t20260623_1963989.html",
+    "asOf": "2027-01-01T07:18:25Z",
+    "title": "2026年6月中旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-06-24"
+  },
+  {
+    "id": "art1963953",
+    "topic": "industry",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html",
+    "asOf": "2027-01-01T07:18:31Z",
+    "title": "2026年5月份规模以上工业增加值增长4.5%",
+    "date": "2026-06-16"
+  },
+  {
+    "id": "art1963951",
+    "topic": "invest",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963951.html",
+    "asOf": "2027-01-01T07:18:36Z",
+    "title": "2026年1—5月份全国固定资产投资基本情况",
+    "date": "2026-06-16"
+  },
+  {
+    "id": "art1963950",
+    "topic": "property",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963950.html",
+    "asOf": "2027-01-01T07:18:41Z",
+    "title": "2026年1—5月份全国房地产市场基本情况",
+    "date": "2026-06-16"
+  },
+  {
+    "id": "art1963949",
+    "topic": "retail",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963949.html",
+    "asOf": "2027-01-01T07:18:49Z",
+    "title": "2026年1—5月份社会消费品零售总额增长1.4%",
+    "date": "2026-06-16"
+  },
+  {
+    "id": "art1963946",
+    "topic": "house",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963946.html",
+    "asOf": "2027-01-01T07:19:06Z",
+    "title": "2026年5月份70个大中城市商品住宅销售价格变动情况",
+    "date": "2026-06-16"
+  },
+  {
+    "id": "art1963938",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202606/t20260612_1963938.html",
+    "asOf": "2027-01-01T07:19:11Z",
+    "title": "2026年6月上旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-06-14"
+  },
+  {
+    "id": "art1963923",
+    "topic": "cpi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202606/t20260610_1963923.html",
+    "asOf": "2027-01-01T07:19:16Z",
+    "title": "2026年5月份居民消费价格同比上涨1.2%",
+    "date": "2026-06-10"
+  },
+  {
+    "id": "art1963922",
+    "topic": "ppi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202606/t20260610_1963922.html",
+    "asOf": "2027-01-01T07:19:20Z",
+    "title": "2026年5月份工业生产者出厂价格同比上涨3.9% 环比上涨0.5%",
+    "date": "2026-06-10"
+  },
+  {
+    "id": "art1963874",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202606/t20260603_1963874.html",
+    "asOf": "2027-01-01T07:19:25Z",
+    "title": "2026年5月下旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-06-04"
+  },
+  {
+    "id": "art1963824",
+    "topic": "pmi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260531_1963824.html",
+    "asOf": "2027-01-01T07:19:30Z",
+    "title": "2026年5月中国采购经理指数运行情况",
+    "date": "2026-05-31"
+  },
+  {
+    "id": "art1963808",
+    "topic": "profit",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260527_1963808.html",
+    "asOf": "2027-01-01T07:19:38Z",
+    "title": "2026年1—4月份全国规模以上工业企业利润增长18.2%",
+    "date": "2026-05-27"
+  },
+  {
+    "id": "art1963786",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260522_1963786.html",
+    "asOf": "2027-01-01T07:19:47Z",
+    "title": "2026年5月中旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-05-24"
+  },
+  {
+    "id": "art1963731",
+    "topic": "industry",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html",
+    "asOf": "2027-01-01T07:19:54Z",
+    "title": "2026年1—4月份规模以上工业增加值增长5.6%",
+    "date": "2026-05-18"
+  },
+  {
+    "id": "art1963730",
+    "topic": "invest",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963730.html",
+    "asOf": "2027-01-01T07:19:58Z",
+    "title": "2026年1—4月份全国固定资产投资基本情况",
+    "date": "2026-05-18"
+  },
+  {
+    "id": "art1963729",
+    "topic": "property",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963729.html",
+    "asOf": "2027-01-01T07:20:03Z",
+    "title": "2026年1—4月份全国房地产市场基本情况",
+    "date": "2026-05-18"
+  },
+  {
+    "id": "art1963727",
+    "topic": "retail",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963727.html",
+    "asOf": "2027-01-01T07:20:08Z",
+    "title": "2026年1—4月份社会消费品零售总额增长1.9%",
+    "date": "2026-05-18"
+  },
+  {
+    "id": "art1963715",
+    "topic": "house",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963715.html",
+    "asOf": "2027-01-01T07:20:24Z",
+    "title": "2026年4月份70个大中城市商品住宅销售价格变动情况",
+    "date": "2026-05-18"
+  },
+  {
+    "id": "art1963707",
+    "topic": "wage",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+    "asOf": "2027-01-01T07:20:37Z",
+    "title": "2025年城镇单位就业人员年平均工资情况",
+    "date": "2026-05-15"
+  },
+  {
+    "id": "art1963691",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260514_1963691.html",
+    "asOf": "2027-01-01T07:20:42Z",
+    "title": "2026年5月上旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-05-14"
+  },
+  {
+    "id": "art1963659",
+    "topic": "cpi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260511_1963659.html",
+    "asOf": "2027-01-01T07:20:50Z",
+    "title": "2026年4月份居民消费价格同比上涨1.2%",
+    "date": "2026-05-11"
+  },
+  {
+    "id": "art1963658",
+    "topic": "ppi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260511_1963658.html",
+    "asOf": "2027-01-01T07:20:55Z",
+    "title": "2026年4月份工业生产者出厂价格同比上涨2.8% 环比上涨1.7%",
+    "date": "2026-05-11"
+  },
+  {
+    "id": "art1963594",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260506_1963594.html",
+    "asOf": "2027-01-01T07:21:01Z",
+    "title": "2026年4月下旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-05-07"
+  },
+  {
+    "id": "art1963473",
+    "topic": "pmi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202604/t20260430_1963473.html",
+    "asOf": "2027-01-01T07:21:06Z",
+    "title": "2026年4月中国采购经理指数运行情况",
+    "date": "2026-04-30"
+  },
+  {
+    "id": "art1963472",
+    "topic": "livelihood",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202604/t20260430_1963472.html",
+    "asOf": "2027-01-01T07:21:15Z",
+    "title": "2025年农民工监测调查报告",
+    "date": "2026-04-30"
+  },
+  {
+    "id": "art1963439",
+    "topic": "culture",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202604/t20260429_1963439.html",
+    "asOf": "2027-01-01T07:21:19Z",
+    "title": "2026年一季度全国规模以上文化及相关产业企业营业收入增长6.4%",
+    "date": "2026-04-29"
+  },
+  {
+    "id": "art1963403",
+    "topic": "profit",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202604/t20260427_1963403.html",
+    "asOf": "2027-01-01T07:21:29Z",
+    "title": "2026年1—3月份全国规模以上工业企业利润增长15.5%",
+    "date": "2026-04-27"
+  },
+  {
+    "id": "art1963388",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202604/t20260424_1963388.html",
+    "asOf": "2027-01-01T07:21:34Z",
+    "title": "2026年4月中旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-04-24"
+  },
+  {
+    "id": "art1963336",
+    "topic": "gdp",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202604/t20260417_1963336.html",
+    "asOf": "2027-01-01T07:21:39Z",
+    "title": "2026年一季度国内生产总值初步核算结果",
+    "date": "2026-04-17"
+  },
+  {
+    "id": "art1963329",
+    "topic": "industry",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html",
+    "asOf": "2027-01-01T07:21:44Z",
+    "title": "2026年3月份规模以上工业增加值增长5.7%",
+    "date": "2026-04-16"
+  },
+  {
+    "id": "art1963328",
+    "topic": "invest",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963328.html",
+    "asOf": "2027-01-01T07:21:49Z",
+    "title": "2026年1—3月份全国固定资产投资增长1.7%",
+    "date": "2026-04-16"
+  },
+  {
+    "id": "art1963327",
+    "topic": "property",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963327.html",
+    "asOf": "2027-01-01T07:21:53Z",
+    "title": "2026年1—3月份全国房地产市场基本情况",
+    "date": "2026-04-16"
+  },
+  {
+    "id": "art1963325",
+    "topic": "retail",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963325.html",
+    "asOf": "2027-01-01T07:21:58Z",
+    "title": "2026年3月份社会消费品零售总额增长1.7%",
+    "date": "2026-04-16"
+  },
+  {
+    "id": "art1963323",
+    "topic": "income",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963323.html",
+    "asOf": "2027-01-01T07:22:06Z",
+    "title": "2026年一季度居民收入和消费支出情况",
+    "date": "2026-04-16"
+  },
+  {
+    "id": "art1963322",
+    "topic": "capacity",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963322.html",
+    "asOf": "2027-01-01T07:22:11Z",
+    "title": "2026年一季度全国规模以上工业产能利用率为73.6%",
+    "date": "2026-04-16"
+  },
+  {
+    "id": "art1963320",
+    "topic": "house",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963320.html",
+    "asOf": "2027-01-01T07:22:20Z",
+    "title": "2026年3月份70个大中城市商品住宅销售价格变动情况",
+    "date": "2026-04-16"
+  },
+  {
+    "id": "art1963295",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202604/t20260413_1963295.html",
+    "asOf": "2027-01-01T07:22:26Z",
+    "title": "2026年4月上旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-04-14"
+  },
+  {
+    "id": "art1963264",
+    "topic": "cpi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202604/t20260410_1963264.html",
+    "asOf": "2027-01-01T07:22:33Z",
+    "title": "2026年3月份居民消费价格同比上涨1.0%",
+    "date": "2026-04-10"
+  },
+  {
+    "id": "art1963263",
+    "topic": "ppi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202604/t20260410_1963263.html",
+    "asOf": "2027-01-01T07:22:38Z",
+    "title": "2026年3月份工业生产者出厂价格同比由降转涨 环比涨幅扩大",
+    "date": "2026-04-10"
+  },
+  {
+    "id": "art1962983",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202604/t20260403_1962983.html",
+    "asOf": "2027-01-01T07:22:48Z",
+    "title": "2026年3月下旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-04-04"
+  },
+  {
+    "id": "art1962889",
+    "topic": "pmi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202603/t20260331_1962889.html",
+    "asOf": "2027-01-01T07:22:53Z",
+    "title": "2026年3月中国采购经理指数运行情况",
+    "date": "2026-03-31"
+  },
+  {
+    "id": "art1962868",
+    "topic": "profit",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202603/t20260327_1962868.html",
+    "asOf": "2027-01-01T07:23:05Z",
+    "title": "2026年1—2月份全国规模以上工业企业利润增长15.2%",
+    "date": "2026-03-27"
+  },
+  {
+    "id": "art1962824",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202603/t20260323_1962824.html",
+    "asOf": "2027-01-01T07:23:15Z",
+    "title": "2026年3月中旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-03-24"
+  },
+  {
+    "id": "art1962782",
+    "topic": "industry",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202603/t20260316_1962782.html",
+    "asOf": "2027-01-01T07:23:20Z",
+    "title": "2026年1—2月份规模以上工业增加值增长6.3%",
+    "date": "2026-03-16"
+  },
+  {
+    "id": "art1962784",
+    "topic": "invest",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202603/t20260316_1962784.html",
+    "asOf": "2027-01-01T07:23:24Z",
+    "title": "2026年1—2月份全国固定资产投资同比增长1.8%",
+    "date": "2026-03-16"
+  },
+  {
+    "id": "art1962785",
+    "topic": "property",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202603/t20260316_1962785.html",
+    "asOf": "2027-01-01T07:23:29Z",
+    "title": "2026年1—2月份全国房地产市场基本情况",
+    "date": "2026-03-16"
+  },
+  {
+    "id": "art1962786",
+    "topic": "retail",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202603/t20260316_1962786.html",
+    "asOf": "2027-01-01T07:23:35Z",
+    "title": "2026年1—2月份社会消费品零售总额增长2.8%",
+    "date": "2026-03-16"
+  },
+  {
+    "id": "art1962774",
+    "topic": "house",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202603/t20260316_1962774.html",
+    "asOf": "2027-01-01T07:23:51Z",
+    "title": "2026年2月份70个大中城市商品住宅销售价格变动情况",
+    "date": "2026-03-16"
+  },
+  {
+    "id": "art1962756",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202603/t20260312_1962756.html",
+    "asOf": "2027-01-01T07:24:05Z",
+    "title": "2026年3月上旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-03-14"
+  },
+  {
+    "id": "art1962732",
+    "topic": "cpi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202603/t20260309_1962732.html",
+    "asOf": "2027-01-01T07:24:09Z",
+    "title": "2026年2月份居民消费价格同比上涨1.3%",
+    "date": "2026-03-09"
+  },
+  {
+    "id": "art1962729",
+    "topic": "ppi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202603/t20260309_1962729.html",
+    "asOf": "2027-01-01T07:24:16Z",
+    "title": "2026年2月份工业生产者出厂价格同比降幅收窄 环比继续上涨",
+    "date": "2026-03-09"
+  },
+  {
+    "id": "art1962699",
+    "topic": "pmi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202603/t20260304_1962699.html",
+    "asOf": "2027-01-01T07:24:21Z",
+    "title": "2026年2月中国采购经理指数运行情况",
+    "date": "2026-03-04"
+  },
+  {
+    "id": "art1962691",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202603/t20260303_1962691.html",
+    "asOf": "2027-01-01T07:24:26Z",
+    "title": "2026年2月下旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-03-04"
+  },
+  {
+    "id": "art1962621",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260213_1962621.html",
+    "asOf": "2027-01-01T07:24:32Z",
+    "title": "2026年2月上旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-02-14"
+  },
+  {
+    "id": "art1962617",
+    "topic": "house",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260213_1962617.html",
+    "asOf": "2027-01-01T07:24:41Z",
+    "title": "2026年1月份70个大中城市商品住宅销售价格变动情况",
+    "date": "2026-02-13"
+  },
+  {
+    "id": "art1962588",
+    "topic": "cpi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260211_1962588.html",
+    "asOf": "2027-01-01T07:24:45Z",
+    "title": "2026年1月份居民消费价格同比上涨0.2%",
+    "date": "2026-02-11"
+  },
+  {
+    "id": "art1962587",
+    "topic": "ppi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260211_1962587.html",
+    "asOf": "2027-01-01T07:24:50Z",
+    "title": "2026年1月份工业生产者出厂价格同比降幅收窄 环比涨幅扩大",
+    "date": "2026-02-11"
+  },
+  {
+    "id": "art1962539",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260204_1962539.html",
+    "asOf": "2027-01-01T07:24:56Z",
+    "title": "2026年1月下旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-02-04"
+  },
+  {
+    "id": "art1962416",
+    "topic": "pmi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260131_1962416.html",
+    "asOf": "2027-01-01T07:25:02Z",
+    "title": "2026年1月中国采购经理指数运行情况",
+    "date": "2026-01-31"
+  },
+  {
+    "id": "art1962411",
+    "topic": "culture",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260130_1962411.html",
+    "asOf": "2027-01-01T07:25:08Z",
+    "title": "2025年全国规模以上文化及相关产业企业营业收入增长7.4%",
+    "date": "2026-01-30"
+  },
+  {
+    "id": "art1962382",
+    "topic": "profit",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260127_1962382.html",
+    "asOf": "2027-01-01T07:25:14Z",
+    "title": "2025年全国规模以上工业企业利润增长0.6%",
+    "date": "2026-01-27"
+  },
+  {
+    "id": "art1962369",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260123_1962369.html",
+    "asOf": "2027-01-01T07:25:25Z",
+    "title": "2026年1月中旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-01-24"
+  },
+  {
+    "id": "art1962349",
+    "topic": "gdp",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260120_1962349.html",
+    "asOf": "2027-01-01T07:25:31Z",
+    "title": "2025年四季度和全年国内生产总值初步核算结果",
+    "date": "2026-01-20"
+  },
+  {
+    "id": "art1962329",
+    "topic": "industry",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html",
+    "asOf": "2027-01-01T07:25:37Z",
+    "title": "2025年12月份规模以上工业增加值增长5.2%",
+    "date": "2026-01-19"
+  },
+  {
+    "id": "art1962326",
+    "topic": "invest",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962326.html",
+    "asOf": "2027-01-01T07:25:45Z",
+    "title": "2025年全国固定资产投资基本情况",
+    "date": "2026-01-19"
+  },
+  {
+    "id": "art1962324",
+    "topic": "property",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962324.html",
+    "asOf": "2027-01-01T07:25:51Z",
+    "title": "2025年全国房地产市场基本情况",
+    "date": "2026-01-19"
+  },
+  {
+    "id": "art1962323",
+    "topic": "retail",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962323.html",
+    "asOf": "2027-01-01T07:26:00Z",
+    "title": "2025年12月份社会消费品零售总额增长0.9%",
+    "date": "2026-01-19"
+  },
+  {
+    "id": "art1962321",
+    "topic": "income",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962321.html",
+    "asOf": "2027-01-01T07:26:09Z",
+    "title": "2025年居民收入和消费支出情况",
+    "date": "2026-01-19"
+  },
+  {
+    "id": "art1962320",
+    "topic": "capacity",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962320.html",
+    "asOf": "2027-01-01T07:26:16Z",
+    "title": "2025年四季度全国规模以上工业产能利用率为74.9%",
+    "date": "2026-01-19"
+  },
+  {
+    "id": "art1962319",
+    "topic": "house",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962319.html",
+    "asOf": "2027-01-01T07:26:25Z",
+    "title": "2025年12月份70个大中城市商品住宅销售价格变动情况",
+    "date": "2026-01-19"
+  },
+  {
+    "id": "art1962302",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260113_1962302.html",
+    "asOf": "2027-01-01T07:26:32Z",
+    "title": "2026年1月上旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-01-14"
+  },
+  {
+    "id": "art1962273",
+    "topic": "cpi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260109_1962273.html",
+    "asOf": "2027-01-01T07:26:38Z",
+    "title": "2025年12月份居民消费价格同比上涨0.8%",
+    "date": "2026-01-09"
+  },
+  {
+    "id": "art1962272",
+    "topic": "ppi",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260109_1962272.html",
+    "asOf": "2027-01-01T07:26:43Z",
+    "title": "2025年12月份工业生产者出厂价格同比降幅收窄 环比涨幅扩大",
+    "date": "2026-01-09"
+  },
+  {
+    "id": "art1962240",
+    "topic": "materials",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260104_1962240.html",
+    "asOf": "2027-01-01T07:26:50Z",
+    "title": "2025年12月下旬流通领域重要生产资料市场价格变动情况",
+    "date": "2026-01-04"
+  },
+  {
+    "id": "edugd_1431278",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260318_1431278.html",
+    "asOf": "2027-01-01T07:10:50Z",
+    "title": "学前教育基本情况",
+    "year": 2024,
+    "tool": "cn_edu_province_preschool"
+  },
+  {
+    "id": "edugd_1431277",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260318_1431277.html",
+    "asOf": "2027-01-01T07:10:53Z",
+    "title": "幼儿园教职工数",
+    "year": 2024,
+    "tool": "cn_edu_province_preschool_staff"
+  },
+  {
+    "id": "edugd_1431275",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260318_1431275.html",
+    "asOf": "2027-01-01T07:10:57Z",
+    "title": "学前教育专任教师分学历、分专业技术职务情况",
+    "year": 2024,
+    "tool": "cn_edu_province_preschool_qualifications"
+  },
+  {
+    "id": "edugd_1431427",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431427.html",
+    "asOf": "2027-01-01T07:11:01Z",
+    "title": "幼儿园校舍情况",
+    "year": 2024,
+    "tool": "cn_edu_province_preschool_buildings"
+  },
+  {
+    "id": "edugd_1431423",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431423.html",
+    "asOf": "2027-01-01T07:11:04Z",
+    "title": "幼儿园资产情况",
+    "year": 2024,
+    "tool": "cn_edu_province_preschool_assets"
+  },
+  {
+    "id": "edugd_1431421",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431421.html",
+    "asOf": "2027-01-01T07:11:08Z",
+    "title": "小学校数、教学点数及班数",
+    "year": 2024,
+    "tool": "cn_edu_province_primary_schools"
+  },
+  {
+    "id": "edugd_1431418",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431418.html",
+    "asOf": "2027-01-01T07:11:11Z",
+    "title": "小学教育学生数",
+    "year": 2024,
+    "tool": "cn_edu_province_primary_students"
+  },
+  {
+    "id": "edugd_1431416",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431416.html",
+    "asOf": "2027-01-01T07:11:15Z",
+    "title": "小学教职工数",
+    "year": 2024,
+    "tool": "cn_edu_province_primary_staff"
+  },
+  {
+    "id": "edugd_1431413",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431413.html",
+    "asOf": "2027-01-01T07:11:19Z",
+    "title": "小学教育专任教师分学历、分专业技术职务情况",
+    "year": 2024,
+    "tool": "cn_edu_province_primary_teachers"
+  },
+  {
+    "id": "edugd_1431411",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431411.html",
+    "asOf": "2027-01-01T07:11:23Z",
+    "title": "小学学校校舍情况",
+    "year": 2024,
+    "tool": "cn_edu_province_primary_buildings"
+  },
+  {
+    "id": "edugd_1431407",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431407.html",
+    "asOf": "2027-01-01T07:11:27Z",
+    "title": "小学学校资产情况",
+    "year": 2024,
+    "tool": "cn_edu_province_primary_assets"
+  },
+  {
+    "id": "edugd_1431405",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431405.html",
+    "asOf": "2027-01-01T07:11:30Z",
+    "title": "初中校数、班数",
+    "year": 2024,
+    "tool": "cn_edu_province_junior_schools"
+  },
+  {
+    "id": "edugd_1431404",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431404.html",
+    "asOf": "2027-01-01T07:11:35Z",
+    "title": "初中教育学生数",
+    "year": 2024,
+    "tool": "cn_edu_province_junior_students"
+  },
+  {
+    "id": "edugd_1431402",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431402.html",
+    "asOf": "2027-01-01T07:11:39Z",
+    "title": "初中教育专任教师分学历、分专业技术职务情况",
+    "year": 2024,
+    "tool": "cn_edu_province_junior_teachers"
+  },
+  {
+    "id": "edugd_1431401",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431401.html",
+    "asOf": "2027-01-01T07:11:42Z",
+    "title": "初中学校校舍情况",
+    "year": 2024,
+    "tool": "cn_edu_province_junior_buildings"
+  },
+  {
+    "id": "edugd_1431399",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431399.html",
+    "asOf": "2027-01-01T07:11:46Z",
+    "title": "初中学校资产情况",
+    "year": 2024,
+    "tool": "cn_edu_province_junior_assets"
+  },
+  {
+    "id": "edugd_1431398",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431398.html",
+    "asOf": "2027-01-01T07:11:49Z",
+    "title": "特殊教育基本情况",
+    "year": 2024,
+    "tool": "cn_edu_province_special"
+  },
+  {
+    "id": "edugd_1431396",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431396.html",
+    "asOf": "2027-01-01T07:11:52Z",
+    "title": "特殊教育学校教职工数",
+    "year": 2024,
+    "tool": "cn_edu_province_special_staff"
+  },
+  {
+    "id": "edugd_1431394",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431394.html",
+    "asOf": "2027-01-01T07:11:56Z",
+    "title": "特殊教育专任教师分学历、分专业技术职务情况",
+    "year": 2024,
+    "tool": "cn_edu_province_special_qualifications"
+  },
+  {
+    "id": "edugd_1431393",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431393.html",
+    "asOf": "2027-01-01T07:11:59Z",
+    "title": "特殊教育学校校舍情况",
+    "year": 2024,
+    "tool": "cn_edu_province_special_buildings"
+  },
+  {
+    "id": "edugd_1431392",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431392.html",
+    "asOf": "2027-01-01T07:12:03Z",
+    "title": "特殊教育学校资产情况",
+    "year": 2024,
+    "tool": "cn_edu_province_special_assets"
+  },
+  {
+    "id": "edugd_1431391",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431391.html",
+    "asOf": "2027-01-01T07:12:06Z",
+    "title": "普通高中校数、班数",
+    "year": 2024,
+    "tool": "cn_edu_province_high_schools"
+  },
+  {
+    "id": "edugd_1431390",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431390.html",
+    "asOf": "2027-01-01T07:12:10Z",
+    "title": "普通高中教育学生数",
+    "year": 2024,
+    "tool": "cn_edu_province_high_students"
+  },
+  {
+    "id": "edugd_1431388",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431388.html",
+    "asOf": "2027-01-01T07:12:14Z",
+    "title": "中学学校教职工数(初级中学、九年一贯制学校、职业初中、完全中学、高级中学、十二年一贯制学校)",
+    "year": 2024,
+    "tool": "cn_edu_province_secondary_staff"
+  },
+  {
+    "id": "edugd_1431217",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431217.html",
+    "asOf": "2027-01-01T07:12:17Z",
+    "title": "普通高中教育专任教师分学历、分专业技术职务情况",
+    "year": 2024,
+    "tool": "cn_edu_province_high_teachers"
+  },
+  {
+    "id": "edugd_1431216",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431216.html",
+    "asOf": "2027-01-01T07:12:21Z",
+    "title": "普通高中学校校舍情况",
+    "year": 2024,
+    "tool": "cn_edu_province_high_buildings"
+  },
+  {
+    "id": "edugd_1431215",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431215.html",
+    "asOf": "2027-01-01T07:12:25Z",
+    "title": "普通高中学校资产情况",
+    "year": 2024,
+    "tool": "cn_edu_province_high_assets"
+  },
+  {
+    "id": "edugd_1431213",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431213.html",
+    "asOf": "2027-01-01T07:12:29Z",
+    "title": "中等职业学校（机构）数",
+    "year": 2024,
+    "tool": "cn_edu_province_vocational_schools"
+  },
+  {
+    "id": "edugd_1431212",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431212.html",
+    "asOf": "2027-01-01T07:12:34Z",
+    "title": "中等职业学校（机构）学生数",
+    "year": 2024,
+    "tool": "cn_edu_province_vocational_students"
+  },
+  {
+    "id": "edugd_1431210",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431210.html",
+    "asOf": "2027-01-01T07:12:38Z",
+    "title": "中等职业学校（机构）教职工数",
+    "year": 2024,
+    "tool": "cn_edu_province_vocational_staff"
+  },
+  {
+    "id": "edugd_1431208",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431208.html",
+    "asOf": "2027-01-01T07:12:43Z",
+    "title": "中等职业学校（机构）专任教师专业技术职务、学历（位）情况",
+    "year": 2024,
+    "tool": "cn_edu_province_vocational_teachers"
+  },
+  {
+    "id": "edugd_1431207",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431207.html",
+    "asOf": "2027-01-01T07:12:48Z",
+    "title": "中等职业学校（机构）资产情况（学校产权）",
+    "year": 2024,
+    "tool": "cn_edu_province_vocational_assets"
+  },
+  {
+    "id": "edugd_1431206",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431206.html",
+    "asOf": "2027-01-01T07:12:52Z",
+    "title": "中等职业学校（机构）资产情况（非学校产权中独立使用）",
+    "year": 2024,
+    "tool": "cn_edu_province_vocational_leased"
+  },
+  {
+    "id": "edugd_1431205",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431205.html",
+    "asOf": "2027-01-01T07:12:56Z",
+    "title": "中等职业学校（机构）校舍情况",
+    "year": 2024,
+    "tool": "cn_edu_province_vocational_buildings"
+  },
+  {
+    "id": "edugd_1431201",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431201.html",
+    "asOf": "2027-01-01T07:13:00Z",
+    "title": "高等教育学校（机构）数",
+    "year": 2024,
+    "tool": "cn_edu_province_universities"
+  },
+  {
+    "id": "edugd_1431200",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431200.html",
+    "asOf": "2027-01-01T07:13:04Z",
+    "title": "高等学校（机构）研究生数",
+    "year": 2024,
+    "tool": "cn_edu_province_graduate_students"
+  },
+  {
+    "id": "edugd_1431199",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431199.html",
+    "asOf": "2027-01-01T07:13:09Z",
+    "title": "高等教育普通本科学生数",
+    "year": 2024,
+    "tool": "cn_edu_province_undergraduates"
+  },
+  {
+    "id": "edugd_1431198",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431198.html",
+    "asOf": "2027-01-01T07:13:12Z",
+    "title": "高等教育职业本专科学生数",
+    "year": 2024,
+    "tool": "cn_edu_province_higher_vocational"
+  },
+  {
+    "id": "edugd_1431197",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431197.html",
+    "asOf": "2027-01-01T07:13:16Z",
+    "title": "高等教育成人本专科学生数",
+    "year": 2024,
+    "tool": "cn_edu_province_adult_tertiary"
+  },
+  {
+    "id": "edugd_1431196",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431196.html",
+    "asOf": "2027-01-01T07:13:20Z",
+    "title": "高等教育网络本科、专科生学生数",
+    "year": 2024,
+    "tool": "cn_edu_province_online_tertiary"
+  },
+  {
+    "id": "edugd_1431195",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431195.html",
+    "asOf": "2027-01-01T07:13:23Z",
+    "title": "高等教育学校（机构）教职工情况",
+    "year": 2024,
+    "tool": "cn_edu_province_higher_staff"
+  },
+  {
+    "id": "edugd_1431194",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431194.html",
+    "asOf": "2027-01-01T07:13:28Z",
+    "title": "高等教育专任教师学历、专业技术职务情况",
+    "year": 2024,
+    "tool": "cn_edu_province_higher_teachers"
+  },
+  {
+    "id": "edugd_1431193",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431193.html",
+    "asOf": "2027-01-01T07:13:32Z",
+    "title": "高等教育资产情况（学校产权）",
+    "year": 2024,
+    "tool": "cn_edu_province_higher_assets"
+  },
+  {
+    "id": "edugd_1431192",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431192.html",
+    "asOf": "2027-01-01T07:13:37Z",
+    "title": "高等教育资产情况（非学校产权中独立使用）",
+    "year": 2024,
+    "tool": "cn_edu_province_higher_leased"
+  },
+  {
+    "id": "edugd_1431190",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431190.html",
+    "asOf": "2027-01-01T07:13:43Z",
+    "title": "高等教育校舍情况",
+    "year": 2024,
+    "tool": "cn_edu_province_higher_buildings"
+  },
+  {
+    "id": "edunat_1431434",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431434.html",
+    "asOf": "2027-01-01T07:13:47Z",
+    "title": "各级各类学校校数、教职工、专任教师情况",
+    "year": 2024,
+    "tool": "cn_edu_national_schools"
+  },
+  {
+    "id": "edunat_1431433",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431433.html",
+    "asOf": "2027-01-01T07:13:51Z",
+    "title": "各级各类学历教育学生情况",
+    "year": 2024,
+    "tool": "cn_edu_national_students"
+  },
+  {
+    "id": "edunat_1431432",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431432.html",
+    "asOf": "2027-01-01T07:13:55Z",
+    "title": "各级各类民办学校校数、教职工、专任教师情况",
+    "year": 2024,
+    "tool": "cn_edu_national_private_schools"
+  },
+  {
+    "id": "edunat_1431431",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431431.html",
+    "asOf": "2027-01-01T07:13:59Z",
+    "title": "各级各类民办教育学生情况",
+    "year": 2024,
+    "tool": "cn_edu_national_private_students"
+  },
+  {
+    "id": "edunat_1431430",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431430.html",
+    "asOf": "2027-01-01T07:14:02Z",
+    "title": "各级各类教育在校生情况",
+    "year": 2024,
+    "tool": "cn_edu_national_enrollment"
+  },
+  {
+    "id": "edunat_1431429",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431429.html",
+    "asOf": "2027-01-01T07:14:07Z",
+    "title": "各级各类学校教职工情况",
+    "year": 2024,
+    "tool": "cn_edu_national_staff"
+  },
+  {
+    "id": "edunat_1431428",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431428.html",
+    "asOf": "2027-01-01T07:14:10Z",
+    "title": "各级各类教育专任教师情况",
+    "year": 2024,
+    "tool": "cn_edu_national_teachers"
+  },
+  {
+    "id": "edunat_1431426",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431426.html",
+    "asOf": "2027-01-01T07:14:14Z",
+    "title": "幼儿园园数、班数",
+    "year": 2024,
+    "tool": "cn_edu_national_preschool_classes"
+  },
+  {
+    "id": "edunat_1431420",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431420.html",
+    "asOf": "2027-01-01T07:14:19Z",
+    "title": "学前教育幼儿数",
+    "year": 2024,
+    "tool": "cn_edu_national_preschool_students"
+  },
+  {
+    "id": "edunat_1431419",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431419.html",
+    "asOf": "2027-01-01T07:14:23Z",
+    "title": "幼儿园教职工数",
+    "year": 2024,
+    "tool": "cn_edu_national_preschool_staff"
+  },
+  {
+    "id": "edunat_1431417",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431417.html",
+    "asOf": "2027-01-01T07:14:28Z",
+    "title": "学前教育专任教师分学历情况",
+    "year": 2024,
+    "tool": "cn_edu_national_preschool_qualifications"
+  },
+  {
+    "id": "edunat_1431415",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431415.html",
+    "asOf": "2027-01-01T07:14:31Z",
+    "title": "学前教育专任教师分专业技术职务、分年龄结构情况",
+    "year": 2024,
+    "tool": "cn_edu_national_preschool_grades"
+  },
+  {
+    "id": "edunat_1431412",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431412.html",
+    "asOf": "2027-01-01T07:14:35Z",
+    "title": "幼儿园校舍情况",
+    "year": 2024,
+    "tool": "cn_edu_national_preschool_buildings"
+  },
+  {
+    "id": "edunat_1431408",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431408.html",
+    "asOf": "2027-01-01T07:14:41Z",
+    "title": "幼儿园资产情况",
+    "year": 2024,
+    "tool": "cn_edu_national_preschool_assets"
+  },
+  {
+    "id": "edunat_1431406",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431406.html",
+    "asOf": "2027-01-01T07:14:44Z",
+    "title": "小学校数、教学点数及班数",
+    "year": 2024,
+    "tool": "cn_edu_national_primary_schools"
+  },
+  {
+    "id": "edunat_1431403",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431403.html",
+    "asOf": "2027-01-01T07:14:48Z",
+    "title": "小学教育分举办者学生数",
+    "year": 2024,
+    "tool": "cn_edu_national_primary_organizers"
+  },
+  {
+    "id": "edunat_1431400",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431400.html",
+    "asOf": "2027-01-01T07:14:51Z",
+    "title": "小学教育分类型学生数",
+    "year": 2024,
+    "tool": "cn_edu_national_primary_students"
+  },
+  {
+    "id": "edunat_1431397",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431397.html",
+    "asOf": "2027-01-01T07:14:55Z",
+    "title": "小学学校教职工数",
+    "year": 2024,
+    "tool": "cn_edu_national_primary_staff"
+  },
+  {
+    "id": "edunat_1431395",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431395.html",
+    "asOf": "2027-01-01T07:14:58Z",
+    "title": "小学教育专任教师分课程、分学历情况",
+    "year": 2024,
+    "tool": "cn_edu_national_primary_teaching"
+  },
+  {
+    "id": "edunat_1431389",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431389.html",
+    "asOf": "2027-01-01T07:15:02Z",
+    "title": "小学教育专任教师分专业技术职务、分年龄结构情况",
+    "year": 2024,
+    "tool": "cn_edu_national_primary_grades"
+  },
+  {
+    "id": "edunat_1431387",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260319_1431387.html",
+    "asOf": "2027-01-01T07:15:06Z",
+    "title": "小学学校校舍情况",
+    "year": 2024,
+    "tool": "cn_edu_national_primary_buildings"
+  },
+  {
+    "id": "edunat_1431189",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431189.html",
+    "asOf": "2027-01-01T07:19:03Z",
+    "title": "小学学校资产情况",
+    "year": 2024,
+    "tool": "cn_edu_national_primary_assets"
+  },
+  {
+    "id": "edunat_1431188",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431188.html",
+    "asOf": "2027-01-01T07:19:06Z",
+    "title": "小学学校其它办学条件",
+    "year": 2024,
+    "tool": "cn_edu_national_primary_equipment"
+  },
+  {
+    "id": "edunat_1431186",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431186.html",
+    "asOf": "2027-01-01T07:19:10Z",
+    "title": "初中阶段校数、班数",
+    "year": 2024,
+    "tool": "cn_edu_national_junior_schools"
+  },
+  {
+    "id": "edunat_1431185",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431185.html",
+    "asOf": "2027-01-01T07:15:43Z",
+    "title": "初中教育学生分举办者情况",
+    "year": 2024,
+    "tool": "cn_edu_national_junior_organizers"
+  },
+  {
+    "id": "edunat_1431184",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431184.html",
+    "asOf": "2027-01-01T07:15:49Z",
+    "title": "初中教育学生分类型情况",
+    "year": 2024,
+    "tool": "cn_edu_national_junior_students"
+  },
+  {
+    "id": "edunat_1431183",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431183.html",
+    "asOf": "2027-01-01T07:15:54Z",
+    "title": "初中阶段教育专任教师分课程、分学历情况",
+    "year": 2024,
+    "tool": "cn_edu_national_junior_teaching"
+  },
+  {
+    "id": "edunat_1431182",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431182.html",
+    "asOf": "2027-01-01T07:15:58Z",
+    "title": "初中阶段教育专任教师分专业技术职务、分年龄结构情况",
+    "year": 2024,
+    "tool": "cn_edu_national_junior_grades"
+  },
+  {
+    "id": "edunat_1431181",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431181.html",
+    "asOf": "2027-01-01T07:16:01Z",
+    "title": "初中学校校舍情况",
+    "year": 2024,
+    "tool": "cn_edu_national_junior_buildings"
+  },
+  {
+    "id": "edunat_1431180",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431180.html",
+    "asOf": "2027-01-01T07:16:07Z",
+    "title": "初中学校资产情况",
+    "year": 2024,
+    "tool": "cn_edu_national_junior_assets"
+  },
+  {
+    "id": "edunat_1431176",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431176.html",
+    "asOf": "2027-01-01T07:16:12Z",
+    "title": "初中学校其它办学条件",
+    "year": 2024,
+    "tool": "cn_edu_national_junior_equipment"
+  },
+  {
+    "id": "edunat_1431175",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431175.html",
+    "asOf": "2027-01-01T07:16:16Z",
+    "title": "特殊教育基本情况",
+    "year": 2024,
+    "tool": "cn_edu_national_special"
+  },
+  {
+    "id": "edunat_1431174",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431174.html",
+    "asOf": "2027-01-01T07:16:20Z",
+    "title": "特殊教育学校基本情况",
+    "year": 2024,
+    "tool": "cn_edu_national_special_schools"
+  },
+  {
+    "id": "edunat_1431172",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431172.html",
+    "asOf": "2027-01-01T07:16:24Z",
+    "title": "特殊教育学校教职工数",
+    "year": 2024,
+    "tool": "cn_edu_national_special_staff"
+  },
+  {
+    "id": "edunat_1431170",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431170.html",
+    "asOf": "2027-01-01T07:16:27Z",
+    "title": "特殊教育专任教师分学历情况",
+    "year": 2024,
+    "tool": "cn_edu_national_special_qualifications"
+  },
+  {
+    "id": "edunat_1431168",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431168.html",
+    "asOf": "2027-01-01T07:16:31Z",
+    "title": "特殊教育专任教师分专业技术职务、分年龄结构情况",
+    "year": 2024,
+    "tool": "cn_edu_national_special_grades"
+  },
+  {
+    "id": "edunat_1431167",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431167.html",
+    "asOf": "2027-01-01T07:16:34Z",
+    "title": "特殊教育学校校舍情况",
+    "year": 2024,
+    "tool": "cn_edu_national_special_buildings"
+  },
+  {
+    "id": "edunat_1431165",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431165.html",
+    "asOf": "2027-01-01T07:16:39Z",
+    "title": "特殊教育学校资产情况",
+    "year": 2024,
+    "tool": "cn_edu_national_special_assets"
+  },
+  {
+    "id": "edunat_1431164",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431164.html",
+    "asOf": "2027-01-01T07:16:43Z",
+    "title": "普通高中校数、班数",
+    "year": 2024,
+    "tool": "cn_edu_national_high_schools"
+  },
+  {
+    "id": "edunat_1431163",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431163.html",
+    "asOf": "2027-01-01T07:16:48Z",
+    "title": "普通高中教育学生分举办者情况",
+    "year": 2024,
+    "tool": "cn_edu_national_high_organizers"
+  },
+  {
+    "id": "edunat_1431157",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431157.html",
+    "asOf": "2027-01-01T07:16:53Z",
+    "title": "普通高中教育学生分类型情况",
+    "year": 2024,
+    "tool": "cn_edu_national_high_students"
+  },
+  {
+    "id": "edunat_1431114",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260317_1431114.html",
+    "asOf": "2027-01-01T07:16:57Z",
+    "title": "中学学校教职工数(初级中学、九年一贯制学校、职业初中、完全中学、高级中学、十二年一贯制学校)",
+    "year": 2024,
+    "tool": "cn_edu_national_secondary_staff"
+  },
+  {
+    "id": "edunat_1431302",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260318_1431302.html",
+    "asOf": "2027-01-01T07:17:01Z",
+    "title": "普通高中教育专任教师分课程、分学历情况",
+    "year": 2024,
+    "tool": "cn_edu_national_high_teaching"
+  },
+  {
+    "id": "edunat_1431301",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260318_1431301.html",
+    "asOf": "2027-01-01T07:17:04Z",
+    "title": "普通高中教育专任教师分专业技术职务、分年龄结构情况",
+    "year": 2024,
+    "tool": "cn_edu_national_high_grades"
+  },
+  {
+    "id": "edunat_1431300",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260318_1431300.html",
+    "asOf": "2027-01-01T07:17:08Z",
+    "title": "普通高中学校校舍情况",
+    "year": 2024,
+    "tool": "cn_edu_national_high_buildings"
+  },
+  {
+    "id": "edunat_1431299",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260318_1431299.html",
+    "asOf": "2027-01-01T07:17:11Z",
+    "title": "普通高中学校资产情况",
+    "year": 2024,
+    "tool": "cn_edu_national_high_assets"
+  },
+  {
+    "id": "edunat_1431297",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260318_1431297.html",
+    "asOf": "2027-01-01T07:17:15Z",
+    "title": "普通高中学校其它办学条件",
+    "year": 2024,
+    "tool": "cn_edu_national_high_equipment"
+  },
+  {
+    "id": "edunat_1431296",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260318_1431296.html",
+    "asOf": "2027-01-01T07:17:18Z",
+    "title": "中等职业学校（机构）数",
+    "year": 2024,
+    "tool": "cn_edu_national_vocational_schools"
+  },
+  {
+    "id": "edunat_1431295",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260318_1431295.html",
+    "asOf": "2027-01-01T07:17:22Z",
+    "title": "中等职业教育各类学生数",
+    "year": 2024,
+    "tool": "cn_edu_national_vocational_students"
+  },
+  {
+    "id": "edunat_1431294",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260318_1431294.html",
+    "asOf": "2027-01-01T07:17:27Z",
+    "title": "中等职业教育学生分科类情况",
+    "year": 2024,
+    "tool": "cn_edu_national_vocational_fields"
+  },
+  {
+    "id": "edunat_1431293",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260318_1431293.html",
+    "asOf": "2027-01-01T07:17:31Z",
+    "title": "中等职业学校（机构）教职工数",
+    "year": 2024,
+    "tool": "cn_edu_national_vocational_staff"
+  },
+  {
+    "id": "edunat_1431292",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260318_1431292.html",
+    "asOf": "2027-01-01T07:17:35Z",
+    "title": "中等职业学校专任教师教学领域所属大类情况",
+    "year": 2024,
+    "tool": "cn_edu_national_vocational_teaching"
+  },
+  {
+    "id": "edunat_1431290",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260318_1431290.html",
+    "asOf": "2027-01-01T07:17:38Z",
+    "title": "中等职业学校教师分学历（位）情况",
+    "year": 2024,
+    "tool": "cn_edu_national_vocational_qualifications"
+  },
+  {
+    "id": "edunat_1431289",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260318_1431289.html",
+    "asOf": "2027-01-01T07:17:43Z",
+    "title": "中等职业学校专任教师分年龄情况",
+    "year": 2024,
+    "tool": "cn_edu_national_vocational_age"
+  },
+  {
+    "id": "edunat_1431288",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260318_1431288.html",
+    "asOf": "2027-01-01T07:17:46Z",
+    "title": "中等职业学校（机构）资产情况",
+    "year": 2024,
+    "tool": "cn_edu_national_vocational_assets"
+  },
+  {
+    "id": "edunat_1431286",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260318_1431286.html",
+    "asOf": "2027-01-01T07:17:49Z",
+    "title": "中等职业学校（机构）校舍情况",
+    "year": 2024,
+    "tool": "cn_edu_national_vocational_buildings"
+  },
+  {
+    "id": "edunat_1431285",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260318_1431285.html",
+    "asOf": "2027-01-01T07:17:53Z",
+    "title": "高等教育学校（机构）数",
+    "year": 2024,
+    "tool": "cn_edu_national_universities"
+  },
+  {
+    "id": "edunat_1431284",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260318_1431284.html",
+    "asOf": "2027-01-01T07:17:56Z",
+    "title": "高等教育学生数",
+    "year": 2024,
+    "tool": "cn_edu_national_higher_students"
+  },
+  {
+    "id": "edunat_1431283",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260318_1431283.html",
+    "asOf": "2027-01-01T07:18:00Z",
+    "title": "高等教育学校教职工情况",
+    "year": 2024,
+    "tool": "cn_edu_national_higher_staff"
+  },
+  {
+    "id": "edunat_1431048",
+    "topic": "education",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260316_1431048.html",
+    "asOf": "2027-01-01T07:18:03Z",
+    "title": "高等教育学校资产情况",
+    "year": 2024,
+    "tool": "cn_edu_national_higher_assets"
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "version": "1.0.0",
+  "node": "v24.24.0",
+  "mode": "live + offline",
+  "started": "2027-01-01T07:44:57.263Z",
+  "finished": "2027-01-01T07:45:00.371Z",
+  "registry": {
+    "tools": 350,
+    "offline": 169,
+    "online": 181,
+    "byKind": {
+      "api": 34,
+      "table": 62,
+      "feed": 75,
+      "index": 10,
+      "snapshot": 162,
+      "analysis": 5,
+      "directory": 2
+    },
+    "publisherLabels": 50,
+    "documents": 285,
+    "tables": 678,
+    "rows": 18591,
+    "educationTables": 105,
+    "nbsDocuments": 180
+  },
+  "selected": 1,
+  "nonEmpty": 1,
+  "validEmpty": 0,
+  "failed": 0,
+  "checks": [
+    {
+      "tool": "cn_nhsa_insurance",
+      "kind": "feed",
+      "host": "www.nhsa.gov.cn",
+      "checkedAt": "2027-01-01T07:44:57.288Z",
+      "status": "ok",
+      "rows": 5,
+      "evidence": [
+        "live"
+      ],
+      "elapsedMs": 3083
+    }
+  ]
+}
