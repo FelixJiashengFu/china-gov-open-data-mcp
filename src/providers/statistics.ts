@@ -175,8 +175,17 @@ function observations(
   return result;
 }
 const series = { ...listing, ...range };
+export interface Commodity extends Row {
+  period: string;
+  category: string;
+  product: string;
+  price: number | null;
+  unit: string;
+  change: number | null;
+  changePct: number | null;
+}
 export function commodities(d: Bulletin) {
-  const rows: Row[] = [];
+  const rows: Commodity[] = [];
   let category = '';
   for (const r of d.tables[0].rows) {
     const name = clean(r[0]).replace(/\s+/g, '');
@@ -255,7 +264,13 @@ for (const [key, title] of [
   );
 }
 export function housingRows(d: Bulletin, which: string) {
-  const rows: Row[] = [];
+  const rows: {
+    city: string;
+    market: string;
+    momIndex: number | null;
+    yoyIndex: number | null;
+    averageIndex: number | null;
+  }[] = [];
   for (const [i, table] of d.tables.slice(0, 2).entries()) {
     const market = i === 0 ? '新房' : '二手房';
     if (which !== '全部' && which !== market) continue;

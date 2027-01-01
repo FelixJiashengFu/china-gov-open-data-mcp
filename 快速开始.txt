@@ -1,10 +1,10 @@
-观数 · 中国政府开放数据 MCP  1.0.0
+观数 · 中国政府开放数据 MCP  1.1.0
 
 准备 Node.js 22.14 或更高版本，然后完整解压 ZIP。运行包无需执行 npm install。
 
 1. 本机查数据
    Windows 双击“启动查询台.cmd”。保持命令行窗口运行，浏览器将打开本地查询台。
-   macOS 或 Linux 在解压后的项目目录运行
+   macOS 可双击“启动查询台.command”。macOS 或 Linux 也可以在解压目录运行
    node ready/cli.mjs web --open
 
 2. 连接 AI 助手
@@ -19,7 +19,13 @@
    node ready/cli.mjs web --offline --open
    node ready/cli.mjs example cn_material_prices --offline
 
-4. 提问示例
+4. 使用查询台
+   打开“多品种价格走势对比”，选 2 到 5 个品种。图表缺口表示没有收录该期值。
+   点击列标题排序，放大镜可按列筛选。导出支持 CSV、TSV、JSON、Markdown。
+   在“我的方案”导入或导出已保存的查询参数。浏览器会按本地地址和端口区分方案。
+   如需固定端口，可运行 node ready/cli.mjs web --port 8765 --open
+
+5. 提问示例
    查国家统计局最近收录的八期电解铜 1# 价格，按时间排序并注明原始来源。
    对比四川和广东的七普人口、年龄构成与平均受教育年限。
 

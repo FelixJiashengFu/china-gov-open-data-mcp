@@ -5,9 +5,9 @@ import { fileURLToPath } from 'node:url';
 import { Client, StreamableHTTPClientTransport } from '@modelcontextprotocol/client';
 import { StdioClientTransport } from '@modelcontextprotocol/client/stdio';
 import { startLocal } from '../dist/local.js';
-import { createClient } from '../dist/index.js';
+import { createClient, version } from '../dist/index.js';
 const cli = process.env.CN_DATA_TEST_CLI || fileURLToPath(new URL('../dist/cli.js', import.meta.url));
-const makeClient = () => new Client({ name: 'china-data-integration', version: '1.0.0' });
+const makeClient = () => new Client({ name: 'china-data-integration', version });
 async function stdio(args, body) {
   const c = makeClient();
   const transport = new StdioClientTransport({
@@ -55,9 +55,17 @@ test('compact stdio supports discovery, typed query, error result, batch, resour
     const resources = (await c.listResources()).resources;
     assert.equal(resources.length, 4);
     const overview = await c.readResource({ uri: 'cn-data://overview' });
-    assert.equal(JSON.parse(overview.contents[0].text).tools, 350);
+    assert.equal(JSON.parse(overview.contents[0].text).tools, 370);
     const prompts = (await c.listPrompts()).prompts;
-    assert.equal(prompts.length, 3);
+    assert.equal(prompts.length, 4);
+    const trend = await c.getPrompt({ name: 'compare_series', arguments: { question: '对比铜和铝' } });
+    assert.match(trend.messages[0].content.text, /cn_material_compare/);
+    const compare = await call('cn_query', {
+      name: 'cn_material_compare',
+      args: { products: ['电解铜', '铝锭', '螺纹钢', '甲醇', '硫酸'], periods: 34 },
+    });
+    assert.equal(compare.structuredContent.count, 170);
+    assert.equal(compare.structuredContent.sources.length, 34);
     const p = await c.getPrompt({ name: 'compare_regions', arguments: { question: '比较北京和上海' } });
     assert.match(p.messages[0].content.text, /比较北京和上海/);
   });
@@ -65,7 +73,7 @@ test('compact stdio supports discovery, typed query, error result, batch, resour
 test('full stdio advertises every schema and successfully executes a direct call', async () => {
   await stdio(['--tool-mode', 'full'], async (c) => {
     const tools = (await c.listTools()).tools;
-    assert.equal(tools.length, 350);
+    assert.equal(tools.length, 370);
     const p = tools.find((t) => t.name === 'cn_policy_ministries');
     assert.deepEqual(p.inputSchema.required, ['q']);
     const r = await c.callTool({ name: 'cn_annual_series', arguments: { startYear: 2025 } });
@@ -75,7 +83,7 @@ test('full stdio advertises every schema and successfully executes a direct call
 test('offline compact stdio hides online names even through batch', async () => {
   await stdio(['--offline'], async (c) => {
     const r = await c.callTool({ name: 'cn_search', arguments: {} });
-    assert.equal(r.structuredContent.total, 169);
+    assert.equal(r.structuredContent.total, 189);
     const b = await c.callTool({ name: 'cn_batch', arguments: { calls: [{ name: 'cn_nbs_releases' }] } });
     assert.equal(b.structuredContent.results[0].error.code, 'OFFLINE');
   });
@@ -93,9 +101,28 @@ test('Streamable HTTP, built-in explorer and health endpoint use one loopback li
   try {
     assert.equal(h.server.address().address, '127.0.0.1');
     assert.equal((await (await fetch(h.url + '/health')).json()).offline, true);
-    assert.equal((await (await fetch(h.url + '/api/catalog')).json()).tools.length, 169);
-    for (const part of ['/', '/style.css', '/output.js', '/app.js', '/icon.svg'])
+    assert.equal((await (await fetch(h.url + '/api/catalog')).json()).tools.length, 189);
+    for (const part of [
+      '/',
+      '/style.css',
+      '/output.js',
+      '/app.js',
+      '/icon.svg',
+      '/flag.png',
+      '/ribbons.svg',
+      '/chart.js',
+      '/library.js',
+      '/results.js',
+      '/chart-model.js',
+      '/ui.js',
+      '/form.js',
+    ])
       assert.equal((await fetch(h.url + part)).status, 200);
+    const image = await fetch(h.url + '/flag.png');
+    assert.equal(image.headers.get('content-type'), 'image/png');
+    const bytes = Buffer.from(await image.arrayBuffer());
+    assert.equal(bytes.readUInt32BE(16), 1024);
+    assert.equal(bytes.readUInt32BE(20), 683);
     const r = await fetch(h.url + '/api/query', {
       method: 'POST',
       headers: { 'content-type': 'application/json' },

@@ -18,7 +18,7 @@ function columns(rows: Row[]) {
 function display(x: unknown) {
   return x == null ? '' : typeof x === 'object' ? JSON.stringify(x) : String(x);
 }
-function csvValue(x: unknown) {
+function safeValue(x: unknown) {
   let value = display(x);
   // Preserve numeric signs while neutralizing spreadsheet expressions from external document text.
   if (
@@ -27,23 +27,41 @@ function csvValue(x: unknown) {
       (/^[\s\u0000-\u001f]*[=+@\-＝＋－＠]/.test(x) && !/^[-+]?\d+(?:\.\d+)?$/.test(x)))
   )
     value = "'" + value;
-  return '"' + value.replaceAll('"', '""') + '"';
+  return value;
 }
-export function toCSV(result: Result, options: { bom?: boolean; includeSource?: boolean } = {}) {
+function csvValue(x: unknown) {
+  return '"' + safeValue(x).replaceAll('"', '""') + '"';
+}
+function tabular(result: Result, includeSource = true) {
   const rows = flat(result.rows, Number(result.meta?.column ?? 1));
-  if (options.includeSource !== false) {
+  if (includeSource) {
     const urls = new Map(result.sources.map((r) => [r.url, r.retrievedAt]));
-    const fallback = result.sources.at(-1)?.url ?? '';
+    const fallback = result.sources.length === 1 ? result.sources[0].url : '';
     for (const r of rows) {
       const from = typeof r.url === 'string' ? r.url : fallback;
       r.sourceUrl = from;
       r.sourcePublisher = result.publisher;
       r.retrievedAt = urls.get(from) ?? (result.sources.length === 1 ? result.sources[0].retrievedAt : '');
-      if (result.sources.length > 1 && !r.url) r.sourceUrls = result.sources.map((s) => s.url);
+      if (result.sources.length > 1 && !r.url) {
+        const rowSources = Object.entries(r)
+          .filter(([k, v]) => k.endsWith('Url') && typeof v === 'string' && urls.has(v))
+          .map(([, v]) => v);
+        r.sourceUrls = rowSources.length ? rowSources : [...urls.keys()];
+      }
     }
   }
   const cols = columns(rows);
-  const values = [cols, ...rows.map((r) => cols.map((k) => r[k]))];
+  return [cols, ...rows.map((r) => cols.map((k) => r[k]))];
+}
+export function toTSV(result: Result, options: { includeSource?: boolean } = {}) {
+  return (
+    tabular(result, options.includeSource)
+      .map((row) => row.map((v) => safeValue(v).replace(/[\t\r\n]+/g, ' ')).join('\t'))
+      .join('\r\n') + '\r\n'
+  );
+}
+export function toCSV(result: Result, options: { bom?: boolean; includeSource?: boolean } = {}) {
+  const values = tabular(result, options.includeSource);
   return (
     (options.bom === false ? '' : '\ufeff') +
     values.map((r) => r.map(csvValue).join(',')).join('\r\n') +

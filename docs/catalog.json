@@ -1,16 +1,16 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "summary": {
-    "tools": 350,
-    "offline": 169,
+    "tools": 370,
+    "offline": 189,
     "online": 181,
     "byKind": {
       "api": 34,
       "table": 62,
       "feed": 75,
       "index": 10,
-      "snapshot": 162,
-      "analysis": 5,
+      "snapshot": 171,
+      "analysis": 16,
       "directory": 2
     },
     "publisherLabels": 50,
@@ -260,6 +260,1010 @@
             "type": "integer",
             "minimum": 1,
             "maximum": 100
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "publisher": "国家统计局（本地计算）",
+      "kind": "analysis",
+      "topic": "经济产业",
+      "home": "https://www.stats.gov.cn/sj/",
+      "name": "cn_material_compare",
+      "title": "多品种价格走势对比",
+      "keywords": "电解铜 铝锭 螺纹钢 硫酸 多品种 同基期 趋势 指数 螺纹钢 线材 普通中板 热轧普通板卷 无缝钢管 角钢 电解铜 铝锭 铅锭 锌锭 硫酸 烧碱 甲醇 纯苯 乙醇 聚乙烯 聚丙烯 冰醋酸 顺丁胶 涤纶长丝 磷酸铁锂 液化天然气 液化石油气 汽油（95#国VI） 柴油 石蜡 无烟煤 山西优混 焦煤 焦炭 普通硅酸盐水泥（P.O42.5散装） 浮法平板玻璃（5/6mm） 多晶硅 稻米 小麦 玉米 棉花 生猪 大豆 豆粕 花生 白糖 尿素 磷肥 钾肥 复合肥 农药 天然橡胶 纸浆 瓦楞纸 苯乙烯 聚氯乙烯 汽油（92#国VI） 普通混煤 山西大混 大同混煤 普通硅酸盐水泥（P.O42.5袋装） 浮法平板玻璃（4.8/5mm）",
+      "description": "对齐 2–5 个品种的旬度价格。以所选窗口内首个共同有报价的报告期为 100，同时保留原价、规格和单位。",
+      "example": {
+        "products": [
+          "电解铜",
+          "铝锭",
+          "螺纹钢"
+        ],
+        "periods": 34
+      },
+      "channel": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "products": {
+            "minItems": 2,
+            "maxItems": 5,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            },
+            "description": "传入 2–5 个品名，多规格需填全称。可选 螺纹钢、线材、普通中板、热轧普通板卷、无缝钢管、角钢、电解铜、铝锭、铅锭、锌锭、硫酸、烧碱、甲醇、纯苯、乙醇、聚乙烯、聚丙烯、冰醋酸、顺丁胶、涤纶长丝、磷酸铁锂、液化天然气、液化石油气、汽油（95#国VI）、柴油、石蜡、无烟煤、山西优混、焦煤、焦炭、普通硅酸盐水泥（P.O42.5散装）、浮法平板玻璃（5/6mm）、多晶硅、稻米、小麦、玉米、棉花、生猪、大豆、豆粕、花生、白糖、尿素、磷肥、钾肥、复合肥、农药、天然橡胶、纸浆、瓦楞纸、苯乙烯、聚氯乙烯、汽油（92#国VI）、普通混煤、山西大混、大同混煤、普通硅酸盐水泥（P.O42.5袋装）、浮法平板玻璃（4.8/5mm）"
+          },
+          "periods": {
+            "default": 12,
+            "description": "最近收录的旬报份数，缺期不补齐",
+            "type": "integer",
+            "minimum": 2,
+            "maximum": 34
+          },
+          "end": {
+            "description": "截至该发布日期（含），默认用最新收录的发布",
+            "type": "string",
+            "format": "date",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+          }
+        },
+        "required": [
+          "products"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "publisher": "国家统计局（本地计算）",
+      "kind": "analysis",
+      "topic": "经济产业",
+      "home": "https://www.stats.gov.cn/sj/",
+      "name": "cn_material_range",
+      "title": "生产资料区间高低价与变动",
+      "keywords": "行情 振幅 价格 最高 最低 区间 均价 原料 化工",
+      "description": "按完整规格和单位汇总区间首末价、均价、高低点及所在旬。区间变动用首末有效报价计算。",
+      "example": {
+        "q": "有色金属",
+        "periods": 34
+      },
+      "channel": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "description": "关键词，空格分隔时需同时命中",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "page": {
+            "default": 1,
+            "description": "页码，从 1 开始",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000
+          },
+          "limit": {
+            "default": 10,
+            "description": "每页条数，最多 100",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "periods": {
+            "default": 12,
+            "description": "最近收录的旬报份数，缺期不补齐",
+            "type": "integer",
+            "minimum": 2,
+            "maximum": 34
+          },
+          "end": {
+            "description": "截至该发布日期（含），默认用最新收录的发布",
+            "type": "string",
+            "format": "date",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "publisher": "国家统计局（本地计算）",
+      "kind": "analysis",
+      "topic": "经济产业",
+      "home": "https://www.stats.gov.cn/sj/",
+      "name": "cn_material_breadth",
+      "title": "生产资料涨跌品种数趋势",
+      "keywords": "市场广度 同旬 扩散 上涨 下跌 占比",
+      "description": "逐份旬报统计涨、平、跌品种数和上涨占比，可按分类或品名筛选。",
+      "example": {
+        "periods": 34
+      },
+      "channel": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "description": "关键词，空格分隔时需同时命中",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "periods": {
+            "default": 12,
+            "description": "最近收录的旬报份数，缺期不补齐",
+            "type": "integer",
+            "minimum": 2,
+            "maximum": 34
+          },
+          "end": {
+            "description": "截至该发布日期（含），默认用最新收录的发布",
+            "type": "string",
+            "format": "date",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "publisher": "国家统计局（本地计算）",
+      "kind": "analysis",
+      "topic": "经济产业",
+      "home": "https://www.stats.gov.cn/sj/",
+      "name": "cn_house_compare",
+      "title": "多城住宅价格指数对比",
+      "keywords": "北京 上海 广州 深圳 杭州 成都 房价 多城 同比 环比",
+      "description": "按城市和月份对齐 2–5 个城市的同类住宅价格指数，保留环比、同比和累计平均指数。",
+      "example": {
+        "cities": [
+          "北京",
+          "上海",
+          "广州",
+          "深圳"
+        ],
+        "market": "二手房"
+      },
+      "channel": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "cities": {
+            "minItems": 2,
+            "maxItems": 5,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "北京",
+                "唐山",
+                "天津",
+                "秦皇岛",
+                "石家庄",
+                "包头",
+                "太原",
+                "丹东",
+                "呼和浩特",
+                "锦州",
+                "沈阳",
+                "吉林",
+                "大连",
+                "牡丹江",
+                "长春",
+                "无锡",
+                "哈尔滨",
+                "徐州",
+                "上海",
+                "扬州",
+                "南京",
+                "温州",
+                "杭州",
+                "金华",
+                "宁波",
+                "蚌埠",
+                "合肥",
+                "安庆",
+                "福州",
+                "泉州",
+                "厦门",
+                "九江",
+                "南昌",
+                "赣州",
+                "济南",
+                "烟台",
+                "青岛",
+                "济宁",
+                "郑州",
+                "洛阳",
+                "武汉",
+                "平顶山",
+                "长沙",
+                "宜昌",
+                "广州",
+                "襄阳",
+                "深圳",
+                "岳阳",
+                "南宁",
+                "常德",
+                "海口",
+                "韶关",
+                "重庆",
+                "湛江",
+                "成都",
+                "惠州",
+                "贵阳",
+                "桂林",
+                "昆明",
+                "北海",
+                "西安",
+                "三亚",
+                "兰州",
+                "泸州",
+                "西宁",
+                "南充",
+                "银川",
+                "遵义",
+                "乌鲁木齐",
+                "大理"
+              ]
+            },
+            "description": "选择 2–5 个不同城市"
+          },
+          "market": {
+            "default": "新房",
+            "type": "string",
+            "enum": [
+              "新房",
+              "二手房"
+            ]
+          },
+          "periods": {
+            "default": 12,
+            "description": "最近收录的月报份数",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 12
+          },
+          "end": {
+            "description": "截至该发布日期（含），默认用最新收录的发布",
+            "type": "string",
+            "format": "date",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+          }
+        },
+        "required": [
+          "cities"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "publisher": "国家统计局（本地计算）",
+      "kind": "analysis",
+      "topic": "经济产业",
+      "home": "https://www.stats.gov.cn/sj/",
+      "name": "cn_housing_breadth",
+      "title": "70 城房价涨跌分布趋势",
+      "keywords": "城市 上涨占比 住宅 新房 二手房 环比 同比",
+      "description": "逐月统计同一住宅市场上涨、持平和下降的城市数，比较上涨城市占比。",
+      "example": {
+        "market": "新房",
+        "basis": "环比"
+      },
+      "channel": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "market": {
+            "default": "新房",
+            "type": "string",
+            "enum": [
+              "新房",
+              "二手房"
+            ]
+          },
+          "periods": {
+            "default": 12,
+            "description": "最近收录的月报份数",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 12
+          },
+          "end": {
+            "description": "截至该发布日期（含），默认用最新收录的发布",
+            "type": "string",
+            "format": "date",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+          },
+          "basis": {
+            "default": "环比",
+            "type": "string",
+            "enum": [
+              "环比",
+              "同比"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "publisher": "国家统计局（本地计算）",
+      "kind": "analysis",
+      "topic": "统计",
+      "home": "https://www.stats.gov.cn/sj/",
+      "name": "cn_price_spread",
+      "title": "CPI 与 PPI 涨幅差",
+      "description": "按观察月对齐全国居民消费价格和工业生产者出厂价格，计算 CPI 涨幅减 PPI 涨幅的百分点差。",
+      "keywords": "通胀 物价 剪刀差 环比 同比 CPI PPI",
+      "example": {
+        "basis": "同比",
+        "limit": 12
+      },
+      "channel": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "default": 1,
+            "description": "页码，从 1 开始",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000
+          },
+          "limit": {
+            "default": 12,
+            "description": "每页条数，最多 100",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "basis": {
+            "default": "同比",
+            "type": "string",
+            "enum": [
+              "同比",
+              "环比"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "publisher": "国家统计局（本地计算）",
+      "kind": "analysis",
+      "topic": "统计",
+      "home": "https://www.stats.gov.cn/sj/",
+      "name": "cn_gdp_structure",
+      "title": "三次产业增加值与 GDP 占比",
+      "description": "按首发公报对照国内生产总值及第一、第二、第三产业增加值（亿元），计算各产业占比。",
+      "keywords": "经济结构 产业结构 服务业 国内生产总值 GDP",
+      "example": {
+        "startYear": 2018,
+        "endYear": 2025
+      },
+      "channel": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "startYear": {
+            "default": 2018,
+            "type": "integer",
+            "minimum": 2018,
+            "maximum": 2025
+          },
+          "endYear": {
+            "default": 2025,
+            "type": "integer",
+            "minimum": 2018,
+            "maximum": 2025
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "publisher": "国家统计局（本地计算）",
+      "kind": "analysis",
+      "topic": "民生保障",
+      "home": "https://www.stats.gov.cn/sj/",
+      "name": "cn_household_balance",
+      "title": "居民人均收支与消费占比",
+      "description": "对照各年全国居民人均可支配收入与消费支出（元），计算收支差与消费支出占收入的比例。",
+      "keywords": "人均消费 住户调查 收支差 可支配收入",
+      "example": {
+        "startYear": 2018
+      },
+      "channel": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "startYear": {
+            "default": 2018,
+            "type": "integer",
+            "minimum": 2018,
+            "maximum": 2025
+          },
+          "endYear": {
+            "default": 2025,
+            "type": "integer",
+            "minimum": 2018,
+            "maximum": 2025
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "publisher": "国家统计局（本地计算）",
+      "kind": "analysis",
+      "topic": "经济产业",
+      "home": "https://www.stats.gov.cn/sj/",
+      "name": "cn_industry_margins",
+      "title": "分行业营收利润率与成本率",
+      "description": "按报告期末选取规上工业分行业累计数据。计算利润总额和营业成本各占营业收入的比重，支持排序。",
+      "keywords": "规上工业 工业利润 营业收入 制造业 成本 毛利",
+      "example": {
+        "order": "marginPct",
+        "limit": 10
+      },
+      "channel": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "description": "关键词，空格分隔时需同时命中",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "page": {
+            "default": 1,
+            "description": "页码，从 1 开始",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000
+          },
+          "limit": {
+            "default": 10,
+            "description": "每页条数，最多 100",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "period": {
+            "description": "累计期末 YYYY-MM，省略取最新快照",
+            "type": "string",
+            "pattern": "^\\d{4}-(0[1-9]|1[0-2])$"
+          },
+          "order": {
+            "default": "marginPct",
+            "type": "string",
+            "enum": [
+              "marginPct",
+              "costPct",
+              "revenue",
+              "profit",
+              "official"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "publisher": "国家统计局（本地计算）",
+      "kind": "analysis",
+      "topic": "人口与地区",
+      "home": "https://www.stats.gov.cn/sj/",
+      "name": "cn_schooling_change",
+      "title": "分省平均受教育年限变化",
+      "description": "比较 31 省区市 2010 年与 2020 年 15 岁及以上人口平均受教育年限，按十年变化排序。",
+      "keywords": "七普 六普 人口 教育 水平 年限",
+      "example": {
+        "order": "gainYears",
+        "limit": 10
+      },
+      "channel": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "description": "关键词，空格分隔时需同时命中",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "page": {
+            "default": 1,
+            "description": "页码，从 1 开始",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000
+          },
+          "limit": {
+            "default": 10,
+            "description": "每页条数，最多 100",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "order": {
+            "default": "gainYears",
+            "type": "string",
+            "enum": [
+              "gainYears",
+              "schoolYears",
+              "schoolYears2010",
+              "official"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "publisher": "国家统计局（本地计算）",
+      "kind": "analysis",
+      "topic": "科教创新",
+      "home": "https://www.stats.gov.cn/sj/",
+      "name": "cn_rd_share",
+      "title": "分省研发经费份额与强度差",
+      "description": "将 2025 年各地区研发经费与全国总额对照，并计算地区投入强度与全国值之差。",
+      "keywords": "科研 R&D 研发 投入占比 强度 省级",
+      "example": {
+        "order": "nationalSharePct",
+        "limit": 10
+      },
+      "channel": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "description": "关键词，空格分隔时需同时命中",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "page": {
+            "default": 1,
+            "description": "页码，从 1 开始",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000
+          },
+          "limit": {
+            "default": 10,
+            "description": "每页条数，最多 100",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "order": {
+            "default": "nationalSharePct",
+            "type": "string",
+            "enum": [
+              "nationalSharePct",
+              "intensityGapPp",
+              "official"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "publisher": "国家统计局",
+      "kind": "snapshot",
+      "topic": "经济产业",
+      "home": "https://www.stats.gov.cn/sj/",
+      "name": "cn_pmi_components",
+      "title": "制造业与非制造业景气分项",
+      "description": "从每月发布提取当月经季节调整的分类指数。可选非制造业商务活动等主项、非制造业其他项和制造业扩展项。",
+      "keywords": "服务业 商务活动 新出口订单 进口 采购 预期 PMI 非制造业",
+      "example": {
+        "panel": "非制造业主要指标"
+      },
+      "channel": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "panel": {
+            "default": "非制造业主要指标",
+            "type": "string",
+            "enum": [
+              "非制造业主要指标",
+              "非制造业其他指标",
+              "制造业其他指标"
+            ]
+          },
+          "page": {
+            "default": 1,
+            "description": "页码，从 1 开始",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000
+          },
+          "limit": {
+            "default": 12,
+            "description": "每页条数，最多 100",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "publisher": "国家统计局",
+      "kind": "snapshot",
+      "topic": "经济产业",
+      "home": "https://www.stats.gov.cn/sj/",
+      "name": "cn_investment_series",
+      "title": "固定资产投资累计增速",
+      "description": "逐月查询固定资产投资（不含农户）和分行业、分产业、按构成分类的累计同比增速。",
+      "keywords": "固定资产投资 民间投资 制造业 国有控股",
+      "example": {
+        "q": "固定资产投资",
+        "limit": 12
+      },
+      "channel": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "description": "关键词，空格分隔时需同时命中",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "page": {
+            "default": 1,
+            "description": "页码，从 1 开始",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000
+          },
+          "limit": {
+            "default": 12,
+            "description": "每页条数，最多 100",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "publisher": "国家统计局",
+      "kind": "snapshot",
+      "topic": "经济产业",
+      "home": "https://www.stats.gov.cn/sj/",
+      "name": "cn_property_series",
+      "title": "房地产开发投资与新房销售",
+      "description": "对照全国房地产开发投资、新建商品房销售面积及销售额的累计值与同比增速。",
+      "keywords": "房地产开发 新建商品房 销售额 销售面积 投资",
+      "example": {
+        "limit": 11
+      },
+      "channel": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "default": 1,
+            "description": "页码，从 1 开始",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000
+          },
+          "limit": {
+            "default": 12,
+            "description": "每页条数，最多 100",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "publisher": "国家统计局",
+      "kind": "snapshot",
+      "topic": "经济产业",
+      "home": "https://www.stats.gov.cn/sj/",
+      "name": "cn_capacity_series",
+      "title": "分行业季度产能利用率",
+      "description": "按季度查看全国规模以上工业分行业产能利用率、同比增减百分点及单列的年内累计栏。",
+      "keywords": "开工率 采矿业 制造业 工业 季度 产能利用率",
+      "example": {
+        "q": "汽车制造业"
+      },
+      "channel": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "description": "关键词，空格分隔时需同时命中",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "page": {
+            "default": 1,
+            "description": "页码，从 1 开始",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000
+          },
+          "limit": {
+            "default": 10,
+            "description": "每页条数，最多 100",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "publisher": "国家统计局",
+      "kind": "snapshot",
+      "topic": "民生保障",
+      "home": "https://www.stats.gov.cn/sj/",
+      "name": "cn_income_series",
+      "title": "居民累计收支与名义、实际增速",
+      "description": "从居民收支季报与年报分列人均可支配收入、收入中位数、人均消费支出及公布的同比增速。",
+      "keywords": "居民消费 可支配收入 实际增速 中位数 季度",
+      "example": {
+        "limit": 4
+      },
+      "channel": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "default": 1,
+            "description": "页码，从 1 开始",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000
+          },
+          "limit": {
+            "default": 10,
+            "description": "每页条数，最多 100",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "publisher": "国家统计局",
+      "kind": "snapshot",
+      "topic": "科教创新",
+      "home": "https://www.stats.gov.cn/sj/",
+      "name": "cn_rd_industry",
+      "title": "分行业工业企业研发投入",
+      "description": "查看 2025 年规模以上工业企业各行业研发经费和投入强度。可分开查门类与行业大类。",
+      "keywords": "R&D 科研经费 工业 医药 化学 制造业 研发",
+      "example": {
+        "scope": "行业大类",
+        "order": "intensityPct"
+      },
+      "channel": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "description": "关键词，空格分隔时需同时命中",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "page": {
+            "default": 1,
+            "description": "页码，从 1 开始",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000
+          },
+          "limit": {
+            "default": 10,
+            "description": "每页条数，最多 100",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "scope": {
+            "default": "行业大类",
+            "type": "string",
+            "enum": [
+              "行业大类",
+              "门类"
+            ]
+          },
+          "order": {
+            "default": "spending100m",
+            "type": "string",
+            "enum": [
+              "spending100m",
+              "intensityPct",
+              "official"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "publisher": "国家统计局",
+      "kind": "snapshot",
+      "topic": "民生保障",
+      "home": "https://www.stats.gov.cn/sj/",
+      "name": "cn_wage_compare",
+      "title": "城镇单位年平均工资对照",
+      "description": "按行业或区域对照 2024、2025 年城镇私营或非私营单位就业人员年平均工资和名义增速。",
+      "keywords": "工资 收入 就业 私营 非私营 地区 薪资",
+      "example": {
+        "scope": "行业",
+        "sector": "非私营",
+        "limit": 20
+      },
+      "channel": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "description": "关键词，空格分隔时需同时命中",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "page": {
+            "default": 1,
+            "description": "页码，从 1 开始",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000
+          },
+          "limit": {
+            "default": 10,
+            "description": "每页条数，最多 100",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "scope": {
+            "default": "行业",
+            "type": "string",
+            "enum": [
+              "行业",
+              "区域"
+            ]
+          },
+          "sector": {
+            "default": "非私营",
+            "type": "string",
+            "enum": [
+              "非私营",
+              "私营"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "publisher": "国家统计局",
+      "kind": "snapshot",
+      "topic": "科教创新",
+      "home": "https://www.stats.gov.cn/sj/",
+      "name": "cn_innovation_series",
+      "title": "中国创新指数及分项序列",
+      "description": "查询创新环境、投入、产出、成效及各分项的指数值。表列 2015 基年和 2022–2025 年。",
+      "keywords": "科技 创新指数 技术市场 专利 研发 论文",
+      "example": {
+        "q": "中国创新指数"
+      },
+      "channel": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "description": "关键词，空格分隔时需同时命中",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "page": {
+            "default": 1,
+            "description": "页码，从 1 开始",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000
+          },
+          "limit": {
+            "default": 10,
+            "description": "每页条数，最多 100",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "cn_students_by_region",
+      "title": "分省分学段在校生、招生与毕业生",
+      "topic": "科教创新",
+      "publisher": "教育部",
+      "kind": "snapshot",
+      "home": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/",
+      "description": "按省份检索 2024 年六个学段的在校生、其中女生、招生和毕（结）业生人数，可按指标排序。",
+      "keywords": "教育统计 学生数 女生 研究生 本科 小学 高中 职业 大学",
+      "example": {
+        "level": "研究生",
+        "order": "enrolled"
+      },
+      "channel": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "description": "关键词，空格分隔时需同时命中",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "page": {
+            "default": 1,
+            "description": "页码，从 1 开始",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000
+          },
+          "limit": {
+            "default": 10,
+            "description": "每页条数，最多 100",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "level": {
+            "default": "研究生",
+            "type": "string",
+            "enum": [
+              "小学",
+              "初中",
+              "普通高中",
+              "普通本科",
+              "职业本专科",
+              "研究生"
+            ]
+          },
+          "order": {
+            "default": "enrolled",
+            "type": "string",
+            "enum": [
+              "enrolled",
+              "female",
+              "entrants",
+              "graduates",
+              "official"
+            ]
           }
         },
         "additionalProperties": false
@@ -6988,7 +7992,7 @@
       "publisher": "交通运输部",
       "topic": "交通能源",
       "title": "交通运输行业公报",
-      "home": "https://www.mot.gov.cn/shuju/fenxigongbao/hangyegongbao/",
+      "home": "https://www.mot.gov.cn/shuju/fenxigongbao/hangyegongbao/index.html",
       "prefix": ".mot.gov.cn/",
       "keywords": "公路 水路 港口 运量",
       "kind": "feed",

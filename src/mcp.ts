@@ -22,6 +22,8 @@ export interface ServerOptions {
 }
 export const examples = [
   { name: 'cn_material_prices', args: { q: '电解铜', limit: 6 } },
+  { name: 'cn_material_compare', args: { products: ['电解铜', '铝锭', '螺纹钢'], periods: 12 } },
+  { name: 'cn_house_compare', args: { cities: ['北京', '上海', '成都'], market: '二手房' } },
   {
     name: 'cn_region_compare',
     args: { regions: ['北京', '上海', '四川'], metrics: ['population', 'age65PlusPct', 'schoolYears'] },
@@ -194,6 +196,11 @@ export function createServer(options: ServerOptions = {}) {
       'research_china',
       '带出处的公开数据研究',
       '先定义指标、统计区域与报告期。检索相关一手数据，给出简表、时间、单位、口径局限和每组数据的原始出处。',
+    ],
+    [
+      'compare_series',
+      '同口径趋势比较',
+      '先检查可用工具、规格、单位与观察期。比较生产资料时可用 cn_material_compare，以共同基期为 100。比较住宅指数时可用 cn_house_compare，限定同一市场和基准。不得补造缺失期或将指数解释为实际价格。给出来源链接与计算方法。',
     ],
     [
       'compare_regions',

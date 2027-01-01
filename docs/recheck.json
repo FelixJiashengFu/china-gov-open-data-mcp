@@ -1,20 +1,20 @@
 {
-  "version": "1.0.0",
-  "node": "v24.24.0",
+  "version": "1.1.0",
+  "node": "v26.15.1",
   "mode": "live + offline",
-  "started": "2027-01-01T07:44:57.263Z",
-  "finished": "2027-01-01T07:45:00.371Z",
+  "started": "2027-01-01T15:15:51.465Z",
+  "finished": "2027-01-01T15:15:57.652Z",
   "registry": {
-    "tools": 350,
-    "offline": 169,
+    "tools": 370,
+    "offline": 189,
     "online": 181,
     "byKind": {
       "api": 34,
       "table": 62,
       "feed": 75,
       "index": 10,
-      "snapshot": 162,
-      "analysis": 5,
+      "snapshot": 171,
+      "analysis": 16,
       "directory": 2
     },
     "publisherLabels": 50,
@@ -30,16 +30,16 @@
   "failed": 0,
   "checks": [
     {
-      "tool": "cn_nhsa_insurance",
+      "tool": "cn_mot_reports",
       "kind": "feed",
-      "host": "www.nhsa.gov.cn",
-      "checkedAt": "2027-01-01T07:44:57.288Z",
+      "host": "www.mot.gov.cn",
+      "checkedAt": "2027-01-01T15:15:51.490Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 3083
+      "elapsedMs": 6162
     }
   ]
 }

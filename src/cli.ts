@@ -3,8 +3,18 @@ import { parseArgs } from 'node:util';
 import { fileURLToPath } from 'node:url';
 
 import { spawn } from 'node:child_process';
-import { createClient, topics, summary, version, DataError, asError, toMarkdown, toCSV } from './index.js';
-import { bad } from './core.js';
+import {
+  createClient,
+  topics,
+  summary,
+  version,
+  DataError,
+  asError,
+  toMarkdown,
+  toCSV,
+  toTSV,
+} from './index.js';
+import { bad, z } from './core.js';
 import { startStdio } from './mcp.js';
 import { startLocal } from './local.js';
 
@@ -20,10 +30,12 @@ const usage = [
   'china-gov-data sources [--page 1]                  来源清单',
   'china-gov-data describe 工具名                       查询参数和示例',
   'china-gov-data run 工具名 [JSON]                    执行一次查询，可用 - 从标准输入读 JSON',
+  'china-gov-data run 工具名 [JSON] --all              导出本地筛选结果全部页，最多 5,000 行',
+  'china-gov-data batch JSON                           批量查询 1–5 项，接受数组或 -，逐项保留错误',
   'china-gov-data example 工具名                        用内置示例查询',
   'china-gov-data config [codex|claude|cursor|vscode]   输出当前路径配置，不修改客户端',
   'china-gov-data doctor                               检查注册表与内置数据',
-  '通用选项  --offline  --format json|csv|md  --tool-mode compact|full',
+  '通用选项  --offline  --format json|csv|tsv|md  --tool-mode compact|full',
   '示例  china-gov-data run cn_region_compare \'{"regions":["四川","广东"]}\'',
 ].join('\n');
 const print = (x: unknown) =>
@@ -48,6 +60,24 @@ function config(target: string, offline: boolean, full: boolean, filter?: string
   if (!['claude', 'cursor'].includes(target)) bad('请选择 codex、claude、cursor 或 vscode。');
   return { mcpServers: { 'china-data': { command, args } } };
 }
+async function readJSON(raw: string): Promise<unknown> {
+  if (raw === '-') {
+    const chunks = [];
+    let n = 0;
+    for await (const chunk of process.stdin) {
+      if ((n += chunk.length) > 65536) bad('参数过长');
+      chunks.push(chunk);
+    }
+    raw = Buffer.concat(chunks)
+      .toString('utf8')
+      .replace(/^\ufeff/, '');
+  }
+  try {
+    return JSON.parse(raw);
+  } catch {
+    bad('输入必须是合法 JSON。');
+  }
+}
 async function main() {
   const {
     values: v,
@@ -59,6 +89,7 @@ async function main() {
       help: { type: 'boolean', short: 'h' },
       version: { type: 'boolean', short: 'v' },
       offline: { type: 'boolean' },
+      all: { type: 'boolean' },
       open: { type: 'boolean' },
       'tool-mode': { type: 'string' },
       topics: { type: 'string' },
@@ -79,7 +110,9 @@ async function main() {
   if (extra.length) bad('存在多余参数，请将 JSON 作为单一参数传入。');
   const mode = v['tool-mode'] ?? 'compact';
   if (mode !== 'compact' && mode !== 'full') bad('tool-mode 只接受 compact 或 full。');
-  if (v.format && !['json', 'md', 'csv'].includes(v.format)) bad('format 只接受 json、md、csv。');
+  if (v.format && !['json', 'md', 'csv', 'tsv'].includes(v.format))
+    bad('format 只接受 json、md、csv、tsv。');
+  if (v.all && !['run', 'query', 'example'].includes(cmd)) bad('--all 仅用于单个本地查询。');
   const selected = v.topics?.split(',').map((t) => {
     const found = topics.find((q) => q === t.trim());
     if (!found) bad('有效主题为 ' + topics.join('、'));
@@ -120,30 +153,31 @@ async function main() {
     print(client.describe(name));
     return;
   }
+  if (cmd === 'batch') {
+    if (!name || input !== undefined || (v.format && v.format !== 'json'))
+      bad('batch 接受一个 JSON 数组或 -，仅输出 JSON。');
+    const calls = z
+      .array(
+        z.strictObject({
+          name: z.string().min(1).max(64),
+          args: z.record(z.string(), z.unknown()).optional(),
+        }),
+      )
+      .min(1)
+      .max(5)
+      .parse(await readJSON(name));
+    const results = await client.batch(calls);
+    print({ results });
+    if (results.some((r) => !r.ok)) process.exitCode = 1;
+    return;
+  }
   if (cmd === 'run' || cmd === 'query' || cmd === 'example') {
     if (!name) bad('请提供工具名。');
     let args: unknown = cmd === 'example' ? client.describe(name).example : {};
-    if (input !== undefined) {
-      let raw = input;
-      if (raw === '-') {
-        const chunks = [];
-        let n = 0;
-        for await (const chunk of process.stdin) {
-          if ((n += chunk.length) > 65536) bad('参数过长');
-          chunks.push(chunk);
-        }
-        raw = Buffer.concat(chunks)
-          .toString('utf8')
-          .replace(/^\ufeff/, '');
-      }
-      try {
-        args = JSON.parse(raw);
-      } catch {
-        bad('输入必须是合法 JSON 对象，支持从标准输入读取。');
-      }
-    }
-    const result = await client.run(name, args);
+    if (input !== undefined) args = await readJSON(input);
+    const result = v.all ? await client.collect(name, args) : await client.run(name, args);
     if (v.format === 'csv') process.stdout.write(toCSV(result));
+    else if (v.format === 'tsv') process.stdout.write(toTSV(result));
     else print(v.format === 'md' ? toMarkdown(result) : result);
     return;
   }

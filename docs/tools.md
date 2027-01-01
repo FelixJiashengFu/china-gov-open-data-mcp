@@ -1,21 +1,21 @@
-# 查询目录 · v1.0.0
+# 查询目录 · v1.1.0
 
 本页由工具注册表生成。工具数按可调用名称统计，一个数据源可以提供多张表。使用 `node dist/cli.js describe 工具名` 查看完整参数。也可下载 [机器可读目录](catalog.json)。
 
 | 主题 | 工具 | 联网 | 离线 |
 |---|---:|---:|---:|
-| [统计](#统计) | 11 | 5 | 6 |
-| [人口与地区](#人口与地区) | 21 | 17 | 4 |
-| [经济产业](#经济产业) | 43 | 12 | 31 |
+| [统计](#统计) | 13 | 5 | 8 |
+| [人口与地区](#人口与地区) | 22 | 17 | 5 |
+| [经济产业](#经济产业) | 53 | 12 | 41 |
 | [财政金融](#财政金融) | 40 | 39 | 1 |
 | [政策法规](#政策法规) | 19 | 19 | 0 |
 | [政府采购](#政府采购) | 12 | 12 | 0 |
 | [外贸外汇](#外贸外汇) | 21 | 15 | 6 |
-| [科教创新](#科教创新) | 112 | 3 | 109 |
+| [科教创新](#科教创新) | 116 | 3 | 113 |
 | [环境气象](#环境气象) | 18 | 18 | 0 |
 | [交通能源](#交通能源) | 12 | 9 | 3 |
 | [农业农村](#农业农村) | 8 | 5 | 3 |
-| [民生保障](#民生保障) | 8 | 3 | 5 |
+| [民生保障](#民生保障) | 11 | 3 | 8 |
 | [港澳](#港澳) | 22 | 22 | 0 |
 | [国际对照](#国际对照) | 3 | 2 | 1 |
 
@@ -26,6 +26,8 @@
 | 查询 | 类型和出处 | 示例参数 |
 |---|---|---|
 | 月度宏观指标对照<br>`cn_macro_panel` | 本地分析<br>[国家统计局（本地计算）](https://www.stats.gov.cn/sj/) | `{"limit":12}` |
+| CPI 与 PPI 涨幅差<br>`cn_price_spread` | 本地分析<br>[国家统计局（本地计算）](https://www.stats.gov.cn/sj/) | `{"basis":"同比","limit":12}` |
+| 三次产业增加值与 GDP 占比<br>`cn_gdp_structure` | 本地分析<br>[国家统计局（本地计算）](https://www.stats.gov.cn/sj/) | `{"startYear":2018,"endYear":2025}` |
 | 中国统计年鉴目录<br>`cn_yearbook` | 在线目录<br>[国家统计局](https://www.stats.gov.cn/sj/ndsj/) | `{"year":2026,"q":"国内生产总值"}` |
 | 中国人口普查年鉴 2020目录<br>`cn_census_yearbook` | 在线目录<br>[国家统计局](https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/) | `{"q":"年龄"}` |
 | 数据发布<br>`cn_nbs_releases` | 公开栏目<br>[国家统计局](https://www.stats.gov.cn/sj/zxfb/) | `{"limit":5}` |
@@ -41,6 +43,7 @@
 
 | 查询 | 类型和出处 | 示例参数 |
 |---|---|---|
+| 分省平均受教育年限变化<br>`cn_schooling_change` | 本地分析<br>[国家统计局（本地计算）](https://www.stats.gov.cn/sj/) | `{"order":"gainYears","limit":10}` |
 | 全国人口普查公报<br>`cn_nbs_census_reports` | 公开栏目<br>[国家统计局](https://www.stats.gov.cn/sj/tjgb/rkpcgb/qgrkpcgb/) | `{"limit":5}` |
 | 北京 · 年度统计公报<br>`cn_beijing_annual` | 公开栏目<br>[北京市统计局](https://tjj.beijing.gov.cn/tjsj_31433/tjgb_31445/ndgb_31446/) | `{"limit":5}` |
 | 北京 · 最新发布<br>`cn_beijing_latest` | 公开栏目<br>[北京市统计局](https://tjj.beijing.gov.cn/zxfbu/) | `{"limit":5}` |
@@ -69,6 +72,16 @@
 |---|---|---|
 | 同旬生产资料涨跌排行<br>`cn_material_movers` | 本地分析<br>[国家统计局（本地计算）](https://www.stats.gov.cn/sj/) | `{"q":"有色金属","limit":10}` |
 | 70 城房价涨平跌城市数<br>`cn_housing_counts` | 本地分析<br>[国家统计局（本地计算）](https://www.stats.gov.cn/sj/) | `{"period":"2026-11","basis":"环比"}` |
+| 多品种价格走势对比<br>`cn_material_compare` | 本地分析<br>[国家统计局（本地计算）](https://www.stats.gov.cn/sj/) | `{"products":["电解铜","铝锭","螺纹钢"],"periods":34}` |
+| 生产资料区间高低价与变动<br>`cn_material_range` | 本地分析<br>[国家统计局（本地计算）](https://www.stats.gov.cn/sj/) | `{"q":"有色金属","periods":34}` |
+| 生产资料涨跌品种数趋势<br>`cn_material_breadth` | 本地分析<br>[国家统计局（本地计算）](https://www.stats.gov.cn/sj/) | `{"periods":34}` |
+| 多城住宅价格指数对比<br>`cn_house_compare` | 本地分析<br>[国家统计局（本地计算）](https://www.stats.gov.cn/sj/) | `{"cities":["北京","上海","广州","深圳"],"market":"二手房"}` |
+| 70 城房价涨跌分布趋势<br>`cn_housing_breadth` | 本地分析<br>[国家统计局（本地计算）](https://www.stats.gov.cn/sj/) | `{"market":"新房","basis":"环比"}` |
+| 分行业营收利润率与成本率<br>`cn_industry_margins` | 本地分析<br>[国家统计局（本地计算）](https://www.stats.gov.cn/sj/) | `{"order":"marginPct","limit":10}` |
+| 制造业与非制造业景气分项<br>`cn_pmi_components` | 随附数据<br>[国家统计局](https://www.stats.gov.cn/sj/) | `{"panel":"非制造业主要指标"}` |
+| 固定资产投资累计增速<br>`cn_investment_series` | 随附数据<br>[国家统计局](https://www.stats.gov.cn/sj/) | `{"q":"固定资产投资","limit":12}` |
+| 房地产开发投资与新房销售<br>`cn_property_series` | 随附数据<br>[国家统计局](https://www.stats.gov.cn/sj/) | `{"limit":11}` |
+| 分行业季度产能利用率<br>`cn_capacity_series` | 随附数据<br>[国家统计局](https://www.stats.gov.cn/sj/) | `{"q":"汽车制造业"}` |
 | 近期数据 · 生产资料市场价格<br>`cn_latest_materials` | 在线数据表<br>[国家统计局](https://www.stats.gov.cn/sj/zxfb/) | `{"limit":6}` |
 | 近期数据 · 采购经理指数<br>`cn_latest_pmi` | 在线数据表<br>[国家统计局](https://www.stats.gov.cn/sj/zxfb/) | `{"limit":6}` |
 | 近期数据 · 工业生产者价格<br>`cn_latest_ppi` | 在线数据表<br>[国家统计局](https://www.stats.gov.cn/sj/zxfb/) | `{"limit":6}` |
@@ -228,6 +241,10 @@
 | 查询 | 类型和出处 | 示例参数 |
 |---|---|---|
 | 省级研发经费与投入强度<br>`cn_rd_by_region` | 本地分析<br>[国家统计局（本地计算）](https://www.stats.gov.cn/sj/) | `{"order":"intensityPct","limit":10}` |
+| 分省研发经费份额与强度差<br>`cn_rd_share` | 本地分析<br>[国家统计局（本地计算）](https://www.stats.gov.cn/sj/) | `{"order":"nationalSharePct","limit":10}` |
+| 分行业工业企业研发投入<br>`cn_rd_industry` | 随附数据<br>[国家统计局](https://www.stats.gov.cn/sj/) | `{"scope":"行业大类","order":"intensityPct"}` |
+| 中国创新指数及分项序列<br>`cn_innovation_series` | 随附数据<br>[国家统计局](https://www.stats.gov.cn/sj/) | `{"q":"中国创新指数"}` |
+| 分省分学段在校生、招生与毕业生<br>`cn_students_by_region` | 随附数据<br>[教育部](https://www.moe.gov.cn/jyb_sjzl/moe_560/2024/) | `{"level":"研究生","order":"enrolled"}` |
 | 专利执法统计<br>`cn_cnipa_enforcement` | 公开栏目<br>[国家知识产权局](https://www.cnipa.gov.cn/col/col89/index.html) | `{"limit":5}` |
 | 科技部工作<br>`cn_most_work` | 公开栏目<br>[科学技术部](https://www.most.gov.cn/kjbgz/) | `{"limit":5}` |
 | 科技通知公告<br>`cn_most_notices` | 公开栏目<br>[科学技术部](https://www.most.gov.cn/tztg/) | `{"limit":5}` |
@@ -372,7 +389,7 @@
 | 交通 · 公路水路交通固定资产投资<br>`cn_mot_investment` | 在线数据表<br>[交通运输部](https://www.mot.gov.cn/shuju/) | `{"limit":8}` |
 | 邮政快递月度指标<br>`cn_post_monthly` | 在线数据表<br>[国家邮政局](https://www.spb.gov.cn/gjyzj/c100276/common_list.shtml) | `{"q":"快递"}` |
 | 公路水路运输量<br>`cn_mot_road_water` | 公开栏目<br>[交通运输部](https://www.mot.gov.cn/shuju/tongjishuju/gonglushuilu/index.html) | `{"limit":5}` |
-| 交通运输行业公报<br>`cn_mot_reports` | 公开栏目<br>[交通运输部](https://www.mot.gov.cn/shuju/fenxigongbao/hangyegongbao/) | `{"limit":5}` |
+| 交通运输行业公报<br>`cn_mot_reports` | 公开栏目<br>[交通运输部](https://www.mot.gov.cn/shuju/fenxigongbao/hangyegongbao/index.html) | `{"limit":5}` |
 | 交通运输公开数据<br>`cn_mot_public` | 公开栏目<br>[交通运输部](https://www.mot.gov.cn/shuju/shujukaifang/) | `{"limit":5}` |
 | 邮政行业统计<br>`cn_spb_post` | 公开栏目<br>[国家邮政局](https://www.spb.gov.cn/gjyzj/c100276/common_list.shtml) | `{"limit":5}` |
 | 能源与电力发布<br>`cn_nea_power` | 公开栏目<br>[国家能源局](https://www.nea.gov.cn/) | `{"limit":5}` |
@@ -397,6 +414,9 @@
 
 | 查询 | 类型和出处 | 示例参数 |
 |---|---|---|
+| 居民人均收支与消费占比<br>`cn_household_balance` | 本地分析<br>[国家统计局（本地计算）](https://www.stats.gov.cn/sj/) | `{"startYear":2018}` |
+| 居民累计收支与名义、实际增速<br>`cn_income_series` | 随附数据<br>[国家统计局](https://www.stats.gov.cn/sj/) | `{"limit":4}` |
+| 城镇单位年平均工资对照<br>`cn_wage_compare` | 随附数据<br>[国家统计局](https://www.stats.gov.cn/sj/) | `{"scope":"行业","sector":"非私营","limit":20}` |
 | 近期数据 · 居民消费价格<br>`cn_latest_cpi` | 在线数据表<br>[国家统计局](https://www.stats.gov.cn/sj/zxfb/) | `{"limit":6}` |
 | 居民消费价格涨跌幅序列<br>`cn_cpi_series` | 随附数据<br>[国家统计局](https://www.stats.gov.cn/sj/) | `{"q":"居民消费价格","limit":12}` |
 | 医保统计数据<br>`cn_nhsa_insurance` | 公开栏目<br>[国家医疗保障局](https://www.nhsa.gov.cn/col/col7/index.html) | `{"limit":5}` |

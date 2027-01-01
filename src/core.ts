@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import type { Context, Evidence } from './http.js';
 export { z };
-export const version = '1.0.0';
+export const version = '1.1.0';
 
 export const topics = [
   '统计',

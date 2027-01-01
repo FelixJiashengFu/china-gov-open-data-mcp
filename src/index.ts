@@ -1,4 +1,14 @@
-import { DataError, asError, z, topics, kinds, type Result, type Row, type Descriptor } from './core.js';
+import {
+  DataError,
+  asError,
+  z,
+  topics,
+  kinds,
+  isLocal,
+  type Result,
+  type Row,
+  type Descriptor,
+} from './core.js';
 import { Context, Web, type ClientOptions } from './http.js';
 import { brief, byId, findTools, sourceList, summary, descriptors, type SearchOptions } from './catalog.js';
 import type { Inputs, ToolName } from './contracts.js';
@@ -8,7 +18,7 @@ export type { Descriptor, Row, Page, Result, Topic, Kind, ErrorCode } from './co
 export type { ToolName, Inputs } from './contracts.js';
 export type { Evidence, ClientOptions } from './http.js';
 export type { SearchOptions, SearchItem } from './catalog.js';
-export { toCSV, toMarkdown } from './output.js';
+export { toCSV, toMarkdown, toTSV } from './output.js';
 export { summary };
 
 export type AnnualValue = Row & {
@@ -38,6 +48,26 @@ export type Price = Row & {
   changePct: number | null;
 };
 export type CellRow = Row & { row: number; cells: string[] };
+export type PriceComparison = Row & {
+  period: string;
+  product: string;
+  unit: string;
+  price: number | null;
+  changePct: number | null;
+  index100: number | null;
+  basePeriod: string;
+  basePrice: number;
+  url: string;
+};
+export type Breadth = Row & {
+  period: string;
+  rising: number;
+  unchanged: number;
+  falling: number;
+  missing: number;
+  risingPct: number | null;
+  url: string;
+};
 export type BankValue = Row & { period: string; indicator: string; value: number; unit: string };
 export type HousePrice = Row & {
   period: string;
@@ -53,13 +83,17 @@ export type OutputRow<K extends ToolName> = K extends 'cn_annual_series'
     ? Price
     : K extends 'cn_pbc_series'
       ? BankValue
-      : K extends 'cn_house_price_series'
-        ? HousePrice
-        : K extends `cn_policy_${string}`
-          ? Policy
-          : K extends `cn_edu_${string}` | 'cn_stat_table' | 'cn_document_table'
-            ? CellRow
-            : Row;
+      : K extends 'cn_material_compare'
+        ? PriceComparison
+        : K extends 'cn_housing_breadth' | 'cn_material_breadth'
+          ? Breadth
+          : K extends 'cn_house_price_series' | 'cn_house_compare'
+            ? HousePrice
+            : K extends `cn_policy_${string}`
+              ? Policy
+              : K extends `cn_edu_${string}` | 'cn_stat_table' | 'cn_document_table'
+                ? CellRow
+                : Row;
 
 export type Call = { name: string; args?: Row };
 export type BatchEntry =
@@ -149,6 +183,39 @@ export class ChinaData {
     } catch (e) {
       throw asError(e);
     }
+  }
+  /** Export a whole local selection. Always start at page one and never fan out to a website. */
+  async collect(name: string, args: unknown = {}, signal?: AbortSignal): Promise<Result> {
+    const tool = byId(name);
+    if (!isLocal(tool.kind))
+      throw new DataError('INVALID_ARGUMENT', '全部导出只支持本地数据，联网查询请按页读取。');
+    const parsed = tool.schema.safeParse(args);
+    if (!parsed.success) throw asError(parsed.error);
+    const input = parsed.data;
+    if (!('page' in input && 'limit' in input)) return this.run(name, input, signal);
+    const read = (page: number) => this.run(name, { ...input, page, limit: 100 }, signal);
+    const result = await read(1);
+    const total = result.pagination?.total;
+    if (total == null || total > 5000) throw new DataError('LIMIT', '全部导出最多 5,000 行，请缩小范围。');
+    const sources = new Map(result.sources.map((s) => [s.url, s]));
+    const notes = new Set(result.notes);
+    for (let page = 2; page <= Math.ceil(total / 100); page++) {
+      await new Promise<void>((resolve) => setImmediate(resolve));
+      const next = await read(page);
+      if (next.pagination?.total !== total || next.pagination.page !== page)
+        throw new DataError('INTERNAL', '各页的数据范围不一致，已停止导出。');
+      result.rows.push(...next.rows);
+      for (const s of next.sources) sources.set(s.url, s);
+      for (const note of next.notes) notes.add(note);
+    }
+    if (result.rows.length !== total)
+      throw new DataError('INTERNAL', '结果数量与分页总数不一致，已停止导出。');
+    result.count = total;
+    result.sources = [...sources.values()];
+    result.notes = [...notes];
+    result.meta = { ...result.meta, collection: { rows: total, scope: result.pagination?.scope } };
+    delete result.pagination;
+    return result;
   }
   async batch(calls: Call[], signal?: AbortSignal): Promise<BatchEntry[]> {
     if (calls.length < 1 || calls.length > 5)
