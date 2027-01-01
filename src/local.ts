@@ -111,13 +111,16 @@ export async function startLocal(options: LocalOptions = {}) {
         res.end(catalog);
         return;
       }
-      if (req.method === 'POST' && route === '/api/query') {
+      if (req.method === 'POST' && (route === '/api/query' || route === '/api/collect')) {
         const abort = onClose(res);
         const v = z
           .strictObject({ name: z.string().max(64), args: z.record(z.string(), z.unknown()).default({}) })
           .parse(await body(req));
         if (!visible.has(v.name)) throw new DataError('UNKNOWN_TOOL', '此模式不可用。');
-        const result = await client.run(v.name, v.args, abort);
+        const result =
+          route === '/api/collect'
+            ? await client.collect(v.name, v.args, abort)
+            : await client.run(v.name, v.args, abort);
         json(result);
         return;
       }

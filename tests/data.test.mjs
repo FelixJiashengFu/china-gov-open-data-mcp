@@ -7,10 +7,10 @@ import { readFileSync } from 'node:fs';
 const c = createClient({ offline: true });
 test('all published descriptors are distinct and have strict schemas, examples and documentation', () => {
   const api = c.catalog();
-  assert.equal(api.length, 350);
+  assert.equal(api.length, 370);
   assert.equal(new Set(api.map((t) => t.name)).size, api.length);
   assert.equal(summary().online, 181);
-  assert.equal(summary().offline, 169);
+  assert.equal(summary().offline, 189);
   for (const t of api) {
     assert.match(t.name, /^cn_[a-z0-9_]{2,57}$/);
     assert.equal(t.inputSchema.additionalProperties, false, t.name);

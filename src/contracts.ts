@@ -27,6 +27,165 @@ export interface Inputs {
   };
   /** 月度宏观指标对照 */
   cn_macro_panel: { q?: string; page?: number; limit?: number };
+  /** 多品种价格走势对比 */
+  cn_material_compare: { products: Array<string>; periods?: number; end?: string };
+  /** 生产资料区间高低价与变动 */
+  cn_material_range: { q?: string; page?: number; limit?: number; periods?: number; end?: string };
+  /** 生产资料涨跌品种数趋势 */
+  cn_material_breadth: { q?: string; periods?: number; end?: string };
+  /** 多城住宅价格指数对比 */
+  cn_house_compare: {
+    cities: Array<
+      | '北京'
+      | '唐山'
+      | '天津'
+      | '秦皇岛'
+      | '石家庄'
+      | '包头'
+      | '太原'
+      | '丹东'
+      | '呼和浩特'
+      | '锦州'
+      | '沈阳'
+      | '吉林'
+      | '大连'
+      | '牡丹江'
+      | '长春'
+      | '无锡'
+      | '哈尔滨'
+      | '徐州'
+      | '上海'
+      | '扬州'
+      | '南京'
+      | '温州'
+      | '杭州'
+      | '金华'
+      | '宁波'
+      | '蚌埠'
+      | '合肥'
+      | '安庆'
+      | '福州'
+      | '泉州'
+      | '厦门'
+      | '九江'
+      | '南昌'
+      | '赣州'
+      | '济南'
+      | '烟台'
+      | '青岛'
+      | '济宁'
+      | '郑州'
+      | '洛阳'
+      | '武汉'
+      | '平顶山'
+      | '长沙'
+      | '宜昌'
+      | '广州'
+      | '襄阳'
+      | '深圳'
+      | '岳阳'
+      | '南宁'
+      | '常德'
+      | '海口'
+      | '韶关'
+      | '重庆'
+      | '湛江'
+      | '成都'
+      | '惠州'
+      | '贵阳'
+      | '桂林'
+      | '昆明'
+      | '北海'
+      | '西安'
+      | '三亚'
+      | '兰州'
+      | '泸州'
+      | '西宁'
+      | '南充'
+      | '银川'
+      | '遵义'
+      | '乌鲁木齐'
+      | '大理'
+    >;
+    market?: '新房' | '二手房';
+    periods?: number;
+    end?: string;
+  };
+  /** 70 城房价涨跌分布趋势 */
+  cn_housing_breadth: {
+    market?: '新房' | '二手房';
+    periods?: number;
+    end?: string;
+    basis?: '环比' | '同比';
+  };
+  /** CPI 与 PPI 涨幅差 */
+  cn_price_spread: { page?: number; limit?: number; basis?: '同比' | '环比' };
+  /** 三次产业增加值与 GDP 占比 */
+  cn_gdp_structure: { startYear?: number; endYear?: number };
+  /** 居民人均收支与消费占比 */
+  cn_household_balance: { startYear?: number; endYear?: number };
+  /** 分行业营收利润率与成本率 */
+  cn_industry_margins: {
+    q?: string;
+    page?: number;
+    limit?: number;
+    period?: string;
+    order?: 'marginPct' | 'costPct' | 'revenue' | 'profit' | 'official';
+  };
+  /** 分省平均受教育年限变化 */
+  cn_schooling_change: {
+    q?: string;
+    page?: number;
+    limit?: number;
+    order?: 'gainYears' | 'schoolYears' | 'schoolYears2010' | 'official';
+  };
+  /** 分省研发经费份额与强度差 */
+  cn_rd_share: {
+    q?: string;
+    page?: number;
+    limit?: number;
+    order?: 'nationalSharePct' | 'intensityGapPp' | 'official';
+  };
+  /** 制造业与非制造业景气分项 */
+  cn_pmi_components: {
+    panel?: '非制造业主要指标' | '非制造业其他指标' | '制造业其他指标';
+    page?: number;
+    limit?: number;
+  };
+  /** 固定资产投资累计增速 */
+  cn_investment_series: { q?: string; page?: number; limit?: number };
+  /** 房地产开发投资与新房销售 */
+  cn_property_series: { page?: number; limit?: number };
+  /** 分行业季度产能利用率 */
+  cn_capacity_series: { q?: string; page?: number; limit?: number };
+  /** 居民累计收支与名义、实际增速 */
+  cn_income_series: { page?: number; limit?: number };
+  /** 分行业工业企业研发投入 */
+  cn_rd_industry: {
+    q?: string;
+    page?: number;
+    limit?: number;
+    scope?: '行业大类' | '门类';
+    order?: 'spending100m' | 'intensityPct' | 'official';
+  };
+  /** 城镇单位年平均工资对照 */
+  cn_wage_compare: {
+    q?: string;
+    page?: number;
+    limit?: number;
+    scope?: '行业' | '区域';
+    sector?: '非私营' | '私营';
+  };
+  /** 中国创新指数及分项序列 */
+  cn_innovation_series: { q?: string; page?: number; limit?: number };
+  /** 分省分学段在校生、招生与毕业生 */
+  cn_students_by_region: {
+    q?: string;
+    page?: number;
+    limit?: number;
+    level?: '小学' | '初中' | '普通高中' | '普通本科' | '职业本专科' | '研究生';
+    order?: 'enrolled' | 'female' | 'entrants' | 'graduates' | 'official';
+  };
   /** 近期数据 · 生产资料市场价格 */
   cn_latest_materials: { q?: string; page?: number; limit?: number; table?: number };
   /** 近期数据 · 采购经理指数 */
@@ -498,7 +657,7 @@ export interface Inputs {
   cn_weather_forecast: { province?: string; city?: string; station?: string };
   /** 近期逐小时观测 */
   cn_weather_hourly: { province?: string; city?: string; station?: string };
-  /** 近期每日高低温 */
+  /** 前后两周气温图表 */
   cn_weather_temperatures: { province?: string; city?: string; station?: string };
   /** 常年各月气候值 */
   cn_weather_climate: { province?: string; city?: string; station?: string };

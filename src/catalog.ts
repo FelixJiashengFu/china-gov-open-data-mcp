@@ -10,6 +10,9 @@ import {
   clean,
 } from './core.js';
 import { statTools } from './providers/statistics.js';
+import { comparisonTools } from './providers/comparisons.js';
+import { indicatorTools } from './providers/indicators.js';
+import { seriesTools } from './providers/series.js';
 import { analysisTools } from './providers/analysis.js';
 import { snapshotTools, snapshotSummary } from './providers/snapshot.js';
 import { financeTools } from './providers/finance.js';
@@ -22,6 +25,9 @@ import { externalTools } from './providers/global.js';
 
 export const tools = [
   ...analysisTools,
+  ...comparisonTools,
+  ...indicatorTools,
+  ...seriesTools,
   ...statTools,
   ...policyTools,
   ...lawTools,
@@ -61,6 +67,20 @@ export const brief = (t: Tool) => ({
 });
 export type SearchItem = ReturnType<typeof brief>;
 const boost: Record<string, string> = {
+  价格对比: 'cn_material_compare',
+  多品种: 'cn_material_compare',
+  铜铝: 'cn_material_compare',
+  区间均价: 'cn_material_range',
+  涨跌分布: 'cn_housing_breadth',
+  多城: 'cn_house_compare',
+  剪刀差: 'cn_price_spread',
+  消费占比: 'cn_household_balance',
+  产业结构: 'cn_gdp_structure',
+  利润率: 'cn_industry_margins',
+  学生数: 'cn_students_by_region',
+  工资: 'cn_wage_compare',
+  产能利用率: 'cn_capacity_series',
+  创新指数: 'cn_innovation_series',
   gdp: 'cn_annual_series',
   国内生产总值: 'cn_annual_series',
   人口: 'cn_region_compare',

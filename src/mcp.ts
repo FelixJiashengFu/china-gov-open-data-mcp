@@ -22,6 +22,8 @@ export interface ServerOptions {
 }
 export const examples = [
   { name: 'cn_material_prices', args: { q: '电解铜', limit: 6 } },
+  { name: 'cn_material_compare', args: { products: ['电解铜', '铝锭', '螺纹钢'], periods: 12 } },
+  { name: 'cn_house_compare', args: { cities: ['北京', '上海', '成都'], market: '二手房' } },
   {
     name: 'cn_region_compare',
     args: { regions: ['北京', '上海', '四川'], metrics: ['population', 'age65PlusPct', 'schoolYears'] },

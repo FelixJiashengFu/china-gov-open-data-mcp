@@ -1,6 +1,6 @@
 {
   "name": "china-gov-open-data-mcp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "中国政务公开数据查询、统计表与政策检索 · MCP server, TypeScript SDK & local explorer",
   "main": "./dist/index.js",
   "scripts": {
@@ -48,7 +48,9 @@
   "devDependencies": {
     "@modelcontextprotocol/client": "2.6.0",
     "@types/node": "22.20.8",
+    "axe-core": "4.14.1",
     "esbuild": "0.28.2",
+    "playwright-core": "1.66.1",
     "prettier": "3.10.3",
     "typescript": "7.1.2"
   },

@@ -55,7 +55,7 @@ test('compact stdio supports discovery, typed query, error result, batch, resour
     const resources = (await c.listResources()).resources;
     assert.equal(resources.length, 4);
     const overview = await c.readResource({ uri: 'cn-data://overview' });
-    assert.equal(JSON.parse(overview.contents[0].text).tools, 350);
+    assert.equal(JSON.parse(overview.contents[0].text).tools, 370);
     const prompts = (await c.listPrompts()).prompts;
     assert.equal(prompts.length, 3);
     const p = await c.getPrompt({ name: 'compare_regions', arguments: { question: '比较北京和上海' } });
@@ -65,7 +65,7 @@ test('compact stdio supports discovery, typed query, error result, batch, resour
 test('full stdio advertises every schema and successfully executes a direct call', async () => {
   await stdio(['--tool-mode', 'full'], async (c) => {
     const tools = (await c.listTools()).tools;
-    assert.equal(tools.length, 350);
+    assert.equal(tools.length, 370);
     const p = tools.find((t) => t.name === 'cn_policy_ministries');
     assert.deepEqual(p.inputSchema.required, ['q']);
     const r = await c.callTool({ name: 'cn_annual_series', arguments: { startYear: 2025 } });
@@ -75,7 +75,7 @@ test('full stdio advertises every schema and successfully executes a direct call
 test('offline compact stdio hides online names even through batch', async () => {
   await stdio(['--offline'], async (c) => {
     const r = await c.callTool({ name: 'cn_search', arguments: {} });
-    assert.equal(r.structuredContent.total, 169);
+    assert.equal(r.structuredContent.total, 189);
     const b = await c.callTool({ name: 'cn_batch', arguments: { calls: [{ name: 'cn_nbs_releases' }] } });
     assert.equal(b.structuredContent.results[0].error.code, 'OFFLINE');
   });
@@ -93,7 +93,7 @@ test('Streamable HTTP, built-in explorer and health endpoint use one loopback li
   try {
     assert.equal(h.server.address().address, '127.0.0.1');
     assert.equal((await (await fetch(h.url + '/health')).json()).offline, true);
-    assert.equal((await (await fetch(h.url + '/api/catalog')).json()).tools.length, 169);
+    assert.equal((await (await fetch(h.url + '/api/catalog')).json()).tools.length, 189);
     for (const part of ['/', '/style.css', '/output.js', '/app.js', '/icon.svg'])
       assert.equal((await fetch(h.url + part)).status, 200);
     const r = await fetch(h.url + '/api/query', {
