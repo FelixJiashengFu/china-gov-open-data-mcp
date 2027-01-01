@@ -26,3 +26,11 @@
 ## 打包
 
 `npm run release:zip` 生成便携运行版，打包范围由 `scripts/zip.mjs` 的白名单确定。`npm pack` 生成 Node.js SDK 安装包。请在一个空目录中分别执行 CLI 自检、MCP 客户端调用和 TypeScript 导入。发布文件时一并提供校验值。项目不要求云服务或付费订阅。
+
+## 查询台与发布前复查
+
+`npm run test:web` 使用 playwright-core 调用已安装的 Google Chrome，可通过 `CHROME_PATH` 指定浏览器。测试脚本只访问本机服务，使用临时浏览器上下文和内存剪贴板。请勿将个人浏览器配置带入测试。
+
+- `src/local.ts` 的路由清单同时用于 ZIP 打包。新增前端资源时补全 MIME 类型并验证打包后的真实页面。
+- 在干净目录解压便携版，执行 `node ready/cli.mjs doctor`。将 `CN_DATA_TEST_CLI` 指向该 CLI 的绝对路径复跑 `npm test`，将 `CN_DATA_WEB_URL` 指向运行中的本机查询台复跑 `npm run test:web`。
+- 安装本地 tgz 后执行 SDK 示例、编译 TypeScript 示例，检查版本号、目录与生成文件。发布时保留原始验证记录和失败项复查结果，确保下载资产与校验文件一致。

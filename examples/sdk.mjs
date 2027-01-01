@@ -10,3 +10,11 @@ const regions = await cn.query('cn_region_compare', {
   metrics: ['population', 'age65PlusPct', 'schoolYears', 'employees10k'],
 });
 console.table(regions.rows);
+
+const comparison = await cn.query('cn_material_compare', {
+  products: ['电解铜', '铝锭', '螺纹钢'],
+  periods: 12,
+});
+console.table(comparison.rows.map(({ period, product, index100 }) => ({ period, product, index100 })));
+const metals = await cn.collect('cn_material_prices', { q: '有色金属' });
+console.log(metals.count, metals.sources.length);

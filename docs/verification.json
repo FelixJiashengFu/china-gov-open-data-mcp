@@ -1,20 +1,20 @@
 {
-  "version": "1.0.0",
-  "node": "v24.24.0",
+  "version": "1.1.0",
+  "node": "v26.15.1",
   "mode": "live + offline",
-  "started": "2027-01-01T07:42:39.847Z",
-  "finished": "2027-01-01T07:44:28.611Z",
+  "started": "2027-01-01T15:13:40.670Z",
+  "finished": "2027-01-01T15:15:09.363Z",
   "registry": {
-    "tools": 350,
-    "offline": 169,
+    "tools": 370,
+    "offline": 189,
     "online": 181,
     "byKind": {
       "api": 34,
       "table": 62,
       "feed": 75,
       "index": 10,
-      "snapshot": 162,
-      "analysis": 5,
+      "snapshot": 171,
+      "analysis": 16,
       "directory": 2
     },
     "publisherLabels": 50,
@@ -24,40 +24,40 @@
     "educationTables": 105,
     "nbsDocuments": 180
   },
-  "selected": 350,
-  "nonEmpty": 348,
-  "validEmpty": 1,
+  "selected": 370,
+  "nonEmpty": 369,
+  "validEmpty": 0,
   "failed": 1,
   "checks": [
     {
       "tool": "cn_agri_indexes",
       "kind": "api",
       "host": "data.moa.gov.cn",
-      "checkedAt": "2027-01-01T07:43:49.729Z",
+      "checkedAt": "2027-01-01T15:14:52.910Z",
       "status": "ok",
       "rows": 18,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1357
+      "elapsedMs": 2346
     },
     {
       "tool": "cn_agri_wholesale",
       "kind": "table",
       "host": "scs.moa.gov.cn",
-      "checkedAt": "2027-01-01T07:43:32.870Z",
+      "checkedAt": "2027-01-01T15:14:37.178Z",
       "status": "ok",
       "rows": 11,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 3001
+      "elapsedMs": 2056
     },
     {
       "tool": "cn_annual_capacity",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.924Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -69,7 +69,7 @@
       "tool": "cn_annual_credit",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.924Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -81,19 +81,19 @@
       "tool": "cn_annual_energy",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.923Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
         "snapshot"
       ],
-      "elapsedMs": 1
+      "elapsedMs": 0
     },
     {
       "tool": "cn_annual_exports",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.924Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -105,7 +105,7 @@
       "tool": "cn_annual_fdi",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.924Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -117,7 +117,7 @@
       "tool": "cn_annual_freight",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.924Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -129,7 +129,7 @@
       "tool": "cn_annual_imports",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.924Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -141,7 +141,7 @@
       "tool": "cn_annual_investment",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.924Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -153,7 +153,7 @@
       "tool": "cn_annual_odi",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.924Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -165,7 +165,7 @@
       "tool": "cn_annual_output",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.923Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -177,7 +177,7 @@
       "tool": "cn_annual_partners",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.924Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -189,7 +189,7 @@
       "tool": "cn_annual_passengers",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.924Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -201,7 +201,7 @@
       "tool": "cn_annual_patents",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.924Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -213,7 +213,7 @@
       "tool": "cn_annual_population",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.923Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -225,7 +225,7 @@
       "tool": "cn_annual_prices",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.923Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -237,7 +237,7 @@
       "tool": "cn_annual_property",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.924Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -249,7 +249,7 @@
       "tool": "cn_annual_series",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.924Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -261,7 +261,7 @@
       "tool": "cn_annual_trade",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.924Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -273,7 +273,7 @@
       "tool": "cn_archive_capacity",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.926Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -285,7 +285,7 @@
       "tool": "cn_archive_cotton",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.926Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -297,7 +297,7 @@
       "tool": "cn_archive_cpi",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.925Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -309,7 +309,7 @@
       "tool": "cn_archive_culture",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.926Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -321,7 +321,7 @@
       "tool": "cn_archive_gdp",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.925Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -333,7 +333,7 @@
       "tool": "cn_archive_grain",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.926Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -345,7 +345,7 @@
       "tool": "cn_archive_house",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.925Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -357,7 +357,7 @@
       "tool": "cn_archive_income",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.926Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -369,7 +369,7 @@
       "tool": "cn_archive_industry",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.925Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -381,7 +381,7 @@
       "tool": "cn_archive_innovation",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.926Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -393,7 +393,7 @@
       "tool": "cn_archive_invest",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.925Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -405,7 +405,7 @@
       "tool": "cn_archive_livelihood",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.926Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -417,7 +417,7 @@
       "tool": "cn_archive_materials",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.925Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -429,7 +429,7 @@
       "tool": "cn_archive_pmi",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.925Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -441,7 +441,7 @@
       "tool": "cn_archive_ppi",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.925Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -453,7 +453,7 @@
       "tool": "cn_archive_profit",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.925Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -465,7 +465,7 @@
       "tool": "cn_archive_property",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.925Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -477,7 +477,7 @@
       "tool": "cn_archive_rd",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.926Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 4,
       "evidence": [
@@ -489,7 +489,7 @@
       "tool": "cn_archive_retail",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.925Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -501,7 +501,7 @@
       "tool": "cn_archive_wage",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.926Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 7,
       "evidence": [
@@ -513,103 +513,115 @@
       "tool": "cn_audit_notices",
       "kind": "feed",
       "host": "www.audit.gov.cn",
-      "checkedAt": "2027-01-01T07:43:53.996Z",
+      "checkedAt": "2027-01-01T15:14:57.627Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 2828
+      "elapsedMs": 2227
     },
     {
       "tool": "cn_beijing_annual",
       "kind": "feed",
       "host": "tjj.beijing.gov.cn",
-      "checkedAt": "2027-01-01T07:43:40.984Z",
+      "checkedAt": "2027-01-01T15:14:48.149Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 6985
+      "elapsedMs": 2821
     },
     {
       "tool": "cn_beijing_latest",
       "kind": "feed",
       "host": "tjj.beijing.gov.cn",
-      "checkedAt": "2027-01-01T07:43:47.969Z",
+      "checkedAt": "2027-01-01T15:14:50.970Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 426
+      "elapsedMs": 480
+    },
+    {
+      "tool": "cn_capacity_series",
+      "kind": "snapshot",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.720Z",
+      "status": "ok",
+      "rows": 4,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 1
     },
     {
       "tool": "cn_census_yearbook",
       "kind": "index",
       "host": "www.stats.gov.cn",
-      "checkedAt": "2027-01-01T07:43:06.356Z",
+      "checkedAt": "2027-01-01T15:14:07.504Z",
       "status": "ok",
       "rows": 10,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1590
+      "elapsedMs": 1602
     },
     {
       "tool": "cn_cma_news",
       "kind": "feed",
       "host": "www.cma.gov.cn",
-      "checkedAt": "2027-01-01T07:43:51.386Z",
+      "checkedAt": "2027-01-01T15:14:55.988Z",
       "status": "ok",
       "rows": 3,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 740
+      "elapsedMs": 1138
     },
     {
       "tool": "cn_cnemc_reports",
       "kind": "feed",
       "host": "www.cnemc.cn",
-      "checkedAt": "2027-01-01T07:43:51.086Z",
+      "checkedAt": "2027-01-01T15:14:55.256Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 487
+      "elapsedMs": 732
     },
     {
       "tool": "cn_cnipa_enforcement",
       "kind": "feed",
       "host": "www.cnipa.gov.cn",
-      "checkedAt": "2027-01-01T07:43:51.954Z",
+      "checkedAt": "2027-01-01T15:14:56.550Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 565
+      "elapsedMs": 720
     },
     {
       "tool": "cn_cpi_series",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.898Z",
+      "checkedAt": "2027-01-01T15:13:40.726Z",
       "status": "ok",
       "rows": 12,
       "evidence": [
         "snapshot"
       ],
-      "elapsedMs": 2
+      "elapsedMs": 1
     },
     {
       "tool": "cn_crop_by_region",
       "kind": "analysis",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.887Z",
+      "checkedAt": "2027-01-01T15:13:40.707Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -621,55 +633,55 @@
       "tool": "cn_csrc_briefings",
       "kind": "feed",
       "host": "www.csrc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:40.634Z",
+      "checkedAt": "2027-01-01T15:14:48.052Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 9301
+      "elapsedMs": 2851
     },
     {
       "tool": "cn_csrc_updates",
       "kind": "feed",
       "host": "www.csrc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:49.935Z",
+      "checkedAt": "2027-01-01T15:14:50.903Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 922
+      "elapsedMs": 879
     },
     {
       "tool": "cn_document_read",
       "kind": "feed",
       "host": "www.gov.cn",
-      "checkedAt": "2027-01-01T07:42:56.933Z",
+      "checkedAt": "2027-01-01T15:14:03.388Z",
       "status": "ok",
       "rows": 3,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1434
+      "elapsedMs": 1690
     },
     {
       "tool": "cn_document_table",
       "kind": "table",
       "host": "www.gov.cn",
-      "checkedAt": "2027-01-01T07:42:58.367Z",
+      "checkedAt": "2027-01-01T15:14:05.078Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
         "cache"
       ],
-      "elapsedMs": 7
+      "elapsedMs": 18
     },
     {
       "tool": "cn_economic_census_commerce",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.924Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 6,
       "evidence": [
@@ -681,19 +693,19 @@
       "tool": "cn_economic_census_industry",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.924Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 6,
       "evidence": [
         "snapshot"
       ],
-      "elapsedMs": 0
+      "elapsedMs": 1
     },
     {
       "tool": "cn_economic_census_innovation",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.925Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 6,
       "evidence": [
@@ -705,7 +717,7 @@
       "tool": "cn_economic_census_regions",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.925Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 6,
       "evidence": [
@@ -717,19 +729,19 @@
       "tool": "cn_economic_census_services",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.924Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "snapshot"
       ],
-      "elapsedMs": 1
+      "elapsedMs": 0
     },
     {
       "tool": "cn_economic_census_units",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.924Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 6,
       "evidence": [
@@ -741,7 +753,7 @@
       "tool": "cn_edu_national_enrollment",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.920Z",
+      "checkedAt": "2027-01-01T15:13:40.744Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -753,7 +765,7 @@
       "tool": "cn_edu_national_high_assets",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.923Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -765,7 +777,7 @@
       "tool": "cn_edu_national_high_buildings",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.923Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -777,7 +789,7 @@
       "tool": "cn_edu_national_high_equipment",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.923Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -789,19 +801,19 @@
       "tool": "cn_edu_national_high_grades",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.922Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
         "snapshot"
       ],
-      "elapsedMs": 1
+      "elapsedMs": 0
     },
     {
       "tool": "cn_edu_national_high_organizers",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.922Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -813,7 +825,7 @@
       "tool": "cn_edu_national_high_schools",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.922Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -825,7 +837,7 @@
       "tool": "cn_edu_national_high_students",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.922Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -837,7 +849,7 @@
       "tool": "cn_edu_national_high_teaching",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.922Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -849,7 +861,7 @@
       "tool": "cn_edu_national_higher_assets",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.923Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -861,7 +873,7 @@
       "tool": "cn_edu_national_higher_staff",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.923Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -873,7 +885,7 @@
       "tool": "cn_edu_national_higher_students",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.923Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -885,7 +897,7 @@
       "tool": "cn_edu_national_junior_assets",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.922Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -897,7 +909,7 @@
       "tool": "cn_edu_national_junior_buildings",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.922Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -909,7 +921,7 @@
       "tool": "cn_edu_national_junior_equipment",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.922Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -921,7 +933,7 @@
       "tool": "cn_edu_national_junior_grades",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.922Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -933,7 +945,7 @@
       "tool": "cn_edu_national_junior_organizers",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.921Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -945,7 +957,7 @@
       "tool": "cn_edu_national_junior_schools",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.921Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -957,19 +969,19 @@
       "tool": "cn_edu_national_junior_students",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.921Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
         "snapshot"
       ],
-      "elapsedMs": 1
+      "elapsedMs": 0
     },
     {
       "tool": "cn_edu_national_junior_teaching",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.922Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -981,7 +993,7 @@
       "tool": "cn_edu_national_preschool_assets",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.921Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 6,
       "evidence": [
@@ -993,7 +1005,7 @@
       "tool": "cn_edu_national_preschool_buildings",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.921Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1005,7 +1017,7 @@
       "tool": "cn_edu_national_preschool_classes",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.920Z",
+      "checkedAt": "2027-01-01T15:13:40.744Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1017,7 +1029,7 @@
       "tool": "cn_edu_national_preschool_grades",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.921Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1029,7 +1041,7 @@
       "tool": "cn_edu_national_preschool_qualifications",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.921Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1041,7 +1053,7 @@
       "tool": "cn_edu_national_preschool_staff",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.920Z",
+      "checkedAt": "2027-01-01T15:13:40.744Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1053,7 +1065,7 @@
       "tool": "cn_edu_national_preschool_students",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.920Z",
+      "checkedAt": "2027-01-01T15:13:40.744Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1065,7 +1077,7 @@
       "tool": "cn_edu_national_primary_assets",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.921Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1077,7 +1089,7 @@
       "tool": "cn_edu_national_primary_buildings",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.921Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1089,7 +1101,7 @@
       "tool": "cn_edu_national_primary_equipment",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.921Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 7,
       "evidence": [
@@ -1101,7 +1113,7 @@
       "tool": "cn_edu_national_primary_grades",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.921Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1113,7 +1125,7 @@
       "tool": "cn_edu_national_primary_organizers",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.921Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1125,7 +1137,7 @@
       "tool": "cn_edu_national_primary_schools",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.921Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1137,7 +1149,7 @@
       "tool": "cn_edu_national_primary_staff",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.921Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1149,7 +1161,7 @@
       "tool": "cn_edu_national_primary_students",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.921Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1161,7 +1173,7 @@
       "tool": "cn_edu_national_primary_teaching",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.921Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1173,7 +1185,7 @@
       "tool": "cn_edu_national_private_schools",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.920Z",
+      "checkedAt": "2027-01-01T15:13:40.744Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1185,7 +1197,7 @@
       "tool": "cn_edu_national_private_students",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.920Z",
+      "checkedAt": "2027-01-01T15:13:40.744Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1197,7 +1209,7 @@
       "tool": "cn_edu_national_schools",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.920Z",
+      "checkedAt": "2027-01-01T15:13:40.744Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1209,19 +1221,19 @@
       "tool": "cn_edu_national_secondary_staff",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.922Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
         "snapshot"
       ],
-      "elapsedMs": 0
+      "elapsedMs": 1
     },
     {
       "tool": "cn_edu_national_special",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.922Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1233,7 +1245,7 @@
       "tool": "cn_edu_national_special_assets",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.922Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 6,
       "evidence": [
@@ -1245,7 +1257,7 @@
       "tool": "cn_edu_national_special_buildings",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.922Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1257,7 +1269,7 @@
       "tool": "cn_edu_national_special_grades",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.922Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1269,7 +1281,7 @@
       "tool": "cn_edu_national_special_qualifications",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.922Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1281,7 +1293,7 @@
       "tool": "cn_edu_national_special_schools",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.922Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1293,7 +1305,7 @@
       "tool": "cn_edu_national_special_staff",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.922Z",
+      "checkedAt": "2027-01-01T15:13:40.745Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1305,7 +1317,7 @@
       "tool": "cn_edu_national_staff",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.920Z",
+      "checkedAt": "2027-01-01T15:13:40.744Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1317,7 +1329,7 @@
       "tool": "cn_edu_national_students",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.920Z",
+      "checkedAt": "2027-01-01T15:13:40.744Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1329,7 +1341,7 @@
       "tool": "cn_edu_national_teachers",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.920Z",
+      "checkedAt": "2027-01-01T15:13:40.744Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1341,7 +1353,7 @@
       "tool": "cn_edu_national_universities",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.923Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1353,7 +1365,7 @@
       "tool": "cn_edu_national_vocational_age",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.923Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1365,7 +1377,7 @@
       "tool": "cn_edu_national_vocational_assets",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.923Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
@@ -1377,7 +1389,7 @@
       "tool": "cn_edu_national_vocational_buildings",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.923Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1389,7 +1401,7 @@
       "tool": "cn_edu_national_vocational_fields",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.923Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1401,7 +1413,7 @@
       "tool": "cn_edu_national_vocational_qualifications",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.923Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1413,7 +1425,7 @@
       "tool": "cn_edu_national_vocational_schools",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.923Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1425,7 +1437,7 @@
       "tool": "cn_edu_national_vocational_staff",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.923Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1437,7 +1449,7 @@
       "tool": "cn_edu_national_vocational_students",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.923Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1449,7 +1461,7 @@
       "tool": "cn_edu_national_vocational_teaching",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.923Z",
+      "checkedAt": "2027-01-01T15:13:40.746Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -1461,7 +1473,7 @@
       "tool": "cn_edu_province_adult_tertiary",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.919Z",
+      "checkedAt": "2027-01-01T15:13:40.744Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1473,7 +1485,7 @@
       "tool": "cn_edu_province_graduate_students",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.919Z",
+      "checkedAt": "2027-01-01T15:13:40.743Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1485,7 +1497,7 @@
       "tool": "cn_edu_province_high_assets",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.918Z",
+      "checkedAt": "2027-01-01T15:13:40.743Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1497,19 +1509,19 @@
       "tool": "cn_edu_province_high_buildings",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.918Z",
+      "checkedAt": "2027-01-01T15:13:40.742Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
         "snapshot"
       ],
-      "elapsedMs": 0
+      "elapsedMs": 1
     },
     {
       "tool": "cn_edu_province_high_schools",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.917Z",
+      "checkedAt": "2027-01-01T15:13:40.742Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1521,7 +1533,7 @@
       "tool": "cn_edu_province_high_students",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.918Z",
+      "checkedAt": "2027-01-01T15:13:40.742Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1533,7 +1545,7 @@
       "tool": "cn_edu_province_high_teachers",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.918Z",
+      "checkedAt": "2027-01-01T15:13:40.742Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1545,7 +1557,7 @@
       "tool": "cn_edu_province_higher_assets",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.920Z",
+      "checkedAt": "2027-01-01T15:13:40.744Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1557,7 +1569,7 @@
       "tool": "cn_edu_province_higher_buildings",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.920Z",
+      "checkedAt": "2027-01-01T15:13:40.744Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1569,7 +1581,7 @@
       "tool": "cn_edu_province_higher_leased",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.920Z",
+      "checkedAt": "2027-01-01T15:13:40.744Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1581,7 +1593,7 @@
       "tool": "cn_edu_province_higher_staff",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.919Z",
+      "checkedAt": "2027-01-01T15:13:40.744Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1593,7 +1605,7 @@
       "tool": "cn_edu_province_higher_teachers",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.919Z",
+      "checkedAt": "2027-01-01T15:13:40.744Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1605,19 +1617,19 @@
       "tool": "cn_edu_province_higher_vocational",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.919Z",
+      "checkedAt": "2027-01-01T15:13:40.743Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
         "snapshot"
       ],
-      "elapsedMs": 0
+      "elapsedMs": 1
     },
     {
       "tool": "cn_edu_province_junior_assets",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.916Z",
+      "checkedAt": "2027-01-01T15:13:40.742Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1629,19 +1641,19 @@
       "tool": "cn_edu_province_junior_buildings",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.916Z",
+      "checkedAt": "2027-01-01T15:13:40.741Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
         "snapshot"
       ],
-      "elapsedMs": 0
+      "elapsedMs": 1
     },
     {
       "tool": "cn_edu_province_junior_schools",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.916Z",
+      "checkedAt": "2027-01-01T15:13:40.741Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1653,7 +1665,7 @@
       "tool": "cn_edu_province_junior_students",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.916Z",
+      "checkedAt": "2027-01-01T15:13:40.741Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1665,7 +1677,7 @@
       "tool": "cn_edu_province_junior_teachers",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.916Z",
+      "checkedAt": "2027-01-01T15:13:40.741Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1677,7 +1689,7 @@
       "tool": "cn_edu_province_online_tertiary",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.919Z",
+      "checkedAt": "2027-01-01T15:13:40.744Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1689,7 +1701,7 @@
       "tool": "cn_edu_province_preschool",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.914Z",
+      "checkedAt": "2027-01-01T15:13:40.740Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1701,7 +1713,7 @@
       "tool": "cn_edu_province_preschool_assets",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.915Z",
+      "checkedAt": "2027-01-01T15:13:40.741Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1713,19 +1725,19 @@
       "tool": "cn_edu_province_preschool_buildings",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.915Z",
+      "checkedAt": "2027-01-01T15:13:40.740Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
         "snapshot"
       ],
-      "elapsedMs": 0
+      "elapsedMs": 1
     },
     {
       "tool": "cn_edu_province_preschool_qualifications",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.915Z",
+      "checkedAt": "2027-01-01T15:13:40.740Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1737,7 +1749,7 @@
       "tool": "cn_edu_province_preschool_staff",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.914Z",
+      "checkedAt": "2027-01-01T15:13:40.740Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1749,7 +1761,7 @@
       "tool": "cn_edu_province_primary_assets",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.916Z",
+      "checkedAt": "2027-01-01T15:13:40.741Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1761,19 +1773,19 @@
       "tool": "cn_edu_province_primary_buildings",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.915Z",
+      "checkedAt": "2027-01-01T15:13:40.741Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
         "snapshot"
       ],
-      "elapsedMs": 1
+      "elapsedMs": 0
     },
     {
       "tool": "cn_edu_province_primary_schools",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.915Z",
+      "checkedAt": "2027-01-01T15:13:40.741Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1785,7 +1797,7 @@
       "tool": "cn_edu_province_primary_staff",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.915Z",
+      "checkedAt": "2027-01-01T15:13:40.741Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1797,7 +1809,7 @@
       "tool": "cn_edu_province_primary_students",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.915Z",
+      "checkedAt": "2027-01-01T15:13:40.741Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1809,7 +1821,7 @@
       "tool": "cn_edu_province_primary_teachers",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.915Z",
+      "checkedAt": "2027-01-01T15:13:40.741Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1821,7 +1833,7 @@
       "tool": "cn_edu_province_secondary_staff",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.918Z",
+      "checkedAt": "2027-01-01T15:13:40.742Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1833,7 +1845,7 @@
       "tool": "cn_edu_province_special",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.916Z",
+      "checkedAt": "2027-01-01T15:13:40.742Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1845,7 +1857,7 @@
       "tool": "cn_edu_province_special_assets",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.917Z",
+      "checkedAt": "2027-01-01T15:13:40.742Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1857,7 +1869,7 @@
       "tool": "cn_edu_province_special_buildings",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.917Z",
+      "checkedAt": "2027-01-01T15:13:40.742Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1869,19 +1881,19 @@
       "tool": "cn_edu_province_special_qualifications",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.916Z",
+      "checkedAt": "2027-01-01T15:13:40.742Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
         "snapshot"
       ],
-      "elapsedMs": 1
+      "elapsedMs": 0
     },
     {
       "tool": "cn_edu_province_special_staff",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.916Z",
+      "checkedAt": "2027-01-01T15:13:40.742Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1893,7 +1905,7 @@
       "tool": "cn_edu_province_undergraduates",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.919Z",
+      "checkedAt": "2027-01-01T15:13:40.743Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1905,7 +1917,7 @@
       "tool": "cn_edu_province_universities",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.919Z",
+      "checkedAt": "2027-01-01T15:13:40.743Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1917,19 +1929,19 @@
       "tool": "cn_edu_province_vocational_assets",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.918Z",
+      "checkedAt": "2027-01-01T15:13:40.743Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
         "snapshot"
       ],
-      "elapsedMs": 1
+      "elapsedMs": 0
     },
     {
       "tool": "cn_edu_province_vocational_buildings",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.919Z",
+      "checkedAt": "2027-01-01T15:13:40.743Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1941,7 +1953,7 @@
       "tool": "cn_edu_province_vocational_leased",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.919Z",
+      "checkedAt": "2027-01-01T15:13:40.743Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1953,7 +1965,7 @@
       "tool": "cn_edu_province_vocational_schools",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.918Z",
+      "checkedAt": "2027-01-01T15:13:40.743Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1965,7 +1977,7 @@
       "tool": "cn_edu_province_vocational_staff",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.918Z",
+      "checkedAt": "2027-01-01T15:13:40.743Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1977,7 +1989,7 @@
       "tool": "cn_edu_province_vocational_students",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.918Z",
+      "checkedAt": "2027-01-01T15:13:40.743Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -1989,7 +2001,7 @@
       "tool": "cn_edu_province_vocational_teachers",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.918Z",
+      "checkedAt": "2027-01-01T15:13:40.743Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -2001,367 +2013,415 @@
       "tool": "cn_forestry_updates",
       "kind": "feed",
       "host": "www.forestry.gov.cn",
-      "checkedAt": "2027-01-01T07:43:51.573Z",
+      "checkedAt": "2027-01-01T15:14:56.410Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 21682
+      "elapsedMs": 4051
     },
     {
       "tool": "cn_fujian_info",
       "kind": "feed",
       "host": "tjj.fujian.gov.cn",
-      "checkedAt": "2027-01-01T07:43:42.927Z",
+      "checkedAt": "2027-01-01T15:14:50.631Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 2587
+      "elapsedMs": 1701
     },
     {
       "tool": "cn_fujian_reports",
       "kind": "feed",
       "host": "tjj.fujian.gov.cn",
-      "checkedAt": "2027-01-01T07:43:45.514Z",
+      "checkedAt": "2027-01-01T15:14:52.332Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 3073
+      "elapsedMs": 595
+    },
+    {
+      "tool": "cn_gdp_structure",
+      "kind": "analysis",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.718Z",
+      "status": "ok",
+      "rows": 8,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 0
     },
     {
       "tool": "cn_gov_news",
       "kind": "api",
       "host": "www.gov.cn",
-      "checkedAt": "2027-01-01T07:42:56.324Z",
+      "checkedAt": "2027-01-01T15:14:02.470Z",
       "status": "ok",
       "rows": 6,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 609
+      "elapsedMs": 918
     },
     {
       "tool": "cn_gov_policies",
       "kind": "api",
       "host": "www.gov.cn",
-      "checkedAt": "2027-01-01T07:42:55.783Z",
+      "checkedAt": "2027-01-01T15:14:02.236Z",
       "status": "ok",
       "rows": 6,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 541
+      "elapsedMs": 234
     },
     {
       "tool": "cn_guangdong_analysis",
       "kind": "feed",
       "host": "stats.gd.gov.cn",
-      "checkedAt": "2027-01-01T07:43:35.716Z",
+      "checkedAt": "2027-01-01T15:14:38.916Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 549
+      "elapsedMs": 1290
     },
     {
       "tool": "cn_guangdong_news",
       "kind": "feed",
       "host": "stats.gd.gov.cn",
-      "checkedAt": "2027-01-01T07:43:32.481Z",
+      "checkedAt": "2027-01-01T15:14:35.278Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 3235
+      "elapsedMs": 3638
     },
     {
       "tool": "cn_guangdong_reports",
       "kind": "feed",
       "host": "stats.gd.gov.cn",
-      "checkedAt": "2027-01-01T07:43:36.265Z",
+      "checkedAt": "2027-01-01T15:14:40.206Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 840
+      "elapsedMs": 560
     },
     {
       "tool": "cn_hk_datasets",
       "kind": "index",
       "host": "data.gov.hk",
-      "checkedAt": "2027-01-01T07:43:09.678Z",
+      "checkedAt": "2027-01-01T15:14:10.414Z",
       "status": "ok",
       "rows": 10,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 2755
+      "elapsedMs": 2562
     },
     {
       "tool": "cn_hk_group_datasets",
       "kind": "index",
       "host": "data.gov.hk",
-      "checkedAt": "2027-01-01T07:43:14.195Z",
+      "checkedAt": "2027-01-01T15:14:14.738Z",
       "status": "ok",
       "rows": 10,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 850
+      "elapsedMs": 860
     },
     {
       "tool": "cn_hk_groups",
       "kind": "index",
       "host": "data.gov.hk",
-      "checkedAt": "2027-01-01T07:43:12.757Z",
+      "checkedAt": "2027-01-01T15:14:13.302Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1438
+      "elapsedMs": 1436
     },
     {
       "tool": "cn_hk_mtr",
       "kind": "api",
       "host": "data.gov.hk",
-      "checkedAt": "2027-01-01T07:43:19.103Z",
+      "checkedAt": "2027-01-01T15:14:19.690Z",
       "status": "ok",
       "rows": 4,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 359
+      "elapsedMs": 861
     },
     {
       "tool": "cn_hk_organization_datasets",
       "kind": "index",
       "host": "data.gov.hk",
-      "checkedAt": "2027-01-01T07:43:18.520Z",
+      "checkedAt": "2027-01-01T15:14:19.072Z",
       "status": "ok",
       "rows": 10,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 583
+      "elapsedMs": 618
     },
     {
       "tool": "cn_hk_publishers",
       "kind": "index",
       "host": "data.gov.hk",
-      "checkedAt": "2027-01-01T07:43:15.045Z",
+      "checkedAt": "2027-01-01T15:14:15.598Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 3475
+      "elapsedMs": 3474
     },
     {
       "tool": "cn_hk_resources",
       "kind": "index",
       "host": "data.gov.hk",
-      "checkedAt": "2027-01-01T07:43:12.433Z",
+      "checkedAt": "2027-01-01T15:14:12.976Z",
       "status": "ok",
       "rows": 7,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 324
+      "elapsedMs": 326
     },
     {
       "tool": "cn_hk_stats_cpi",
       "kind": "api",
       "host": "www.censtatd.gov.hk",
-      "checkedAt": "2027-01-01T07:43:26.495Z",
+      "checkedAt": "2027-01-01T15:14:32.764Z",
       "status": "ok",
       "rows": 6,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 939
+      "elapsedMs": 2273
     },
     {
       "tool": "cn_hk_stats_gdp",
       "kind": "api",
       "host": "www.censtatd.gov.hk",
-      "checkedAt": "2027-01-01T07:43:25.513Z",
+      "checkedAt": "2027-01-01T15:14:30.805Z",
       "status": "ok",
       "rows": 6,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 982
+      "elapsedMs": 1959
     },
     {
       "tool": "cn_hk_stats_labour",
       "kind": "api",
       "host": "www.censtatd.gov.hk",
-      "checkedAt": "2027-01-01T07:43:27.434Z",
+      "checkedAt": "2027-01-01T15:14:35.037Z",
       "status": "ok",
       "rows": 6,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1193
+      "elapsedMs": 2141
     },
     {
       "tool": "cn_hk_stats_population",
       "kind": "api",
       "host": "www.censtatd.gov.hk",
-      "checkedAt": "2027-01-01T07:43:25.156Z",
+      "checkedAt": "2027-01-01T15:14:27.681Z",
       "status": "ok",
       "rows": 6,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 357
+      "elapsedMs": 3124
     },
     {
       "tool": "cn_hkma_fx",
       "kind": "api",
       "host": "apidocs.hkma.gov.hk",
-      "checkedAt": "2027-01-01T07:43:32.846Z",
+      "checkedAt": "2027-01-01T15:14:37.000Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1108
+      "elapsedMs": 1366
     },
     {
       "tool": "cn_hkma_hibor",
       "kind": "api",
       "host": "apidocs.hkma.gov.hk",
-      "checkedAt": "2027-01-01T07:43:33.954Z",
+      "checkedAt": "2027-01-01T15:14:38.366Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 302
+      "elapsedMs": 321
     },
     {
       "tool": "cn_hkma_liquidity",
       "kind": "api",
       "host": "apidocs.hkma.gov.hk",
-      "checkedAt": "2027-01-01T07:43:34.256Z",
+      "checkedAt": "2027-01-01T15:14:38.687Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1039
+      "elapsedMs": 1024
     },
     {
       "tool": "cn_hko_conditions",
       "kind": "api",
       "host": "www.hko.gov.hk",
-      "checkedAt": "2027-01-01T07:43:15.018Z",
+      "checkedAt": "2027-01-01T15:14:16.958Z",
       "status": "ok",
       "rows": 10,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1130
+      "elapsedMs": 1354
     },
     {
       "tool": "cn_hko_forecast",
       "kind": "api",
       "host": "www.hko.gov.hk",
-      "checkedAt": "2027-01-01T07:43:13.387Z",
+      "checkedAt": "2027-01-01T15:14:14.409Z",
       "status": "ok",
       "rows": 9,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1171
+      "elapsedMs": 2138
     },
     {
       "tool": "cn_hko_local",
       "kind": "api",
       "host": "www.hko.gov.hk",
-      "checkedAt": "2027-01-01T07:43:14.558Z",
+      "checkedAt": "2027-01-01T15:14:16.547Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 460
+      "elapsedMs": 411
     },
     {
       "tool": "cn_hko_rain",
       "kind": "api",
       "host": "www.hko.gov.hk",
-      "checkedAt": "2027-01-01T07:43:16.148Z",
+      "checkedAt": "2027-01-01T15:14:18.312Z",
       "status": "ok",
       "rows": 10,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 916
+      "elapsedMs": 1137
     },
     {
       "tool": "cn_hko_special",
       "kind": "api",
       "host": "www.hko.gov.hk",
-      "checkedAt": "2027-01-01T07:43:19.283Z",
-      "status": "empty",
-      "rows": 0,
+      "checkedAt": "2027-01-01T15:14:21.645Z",
+      "status": "ok",
+      "rows": 1,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1090
+      "elapsedMs": 1051
     },
     {
       "tool": "cn_hko_warning_text",
       "kind": "api",
       "host": "www.hko.gov.hk",
-      "checkedAt": "2027-01-01T07:43:18.155Z",
+      "checkedAt": "2027-01-01T15:14:20.737Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1128
+      "elapsedMs": 908
     },
     {
       "tool": "cn_hko_warnings",
       "kind": "api",
       "host": "www.hko.gov.hk",
-      "checkedAt": "2027-01-01T07:43:17.064Z",
+      "checkedAt": "2027-01-01T15:14:19.449Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1091
+      "elapsedMs": 1288
+    },
+    {
+      "tool": "cn_house_compare",
+      "kind": "analysis",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.716Z",
+      "status": "ok",
+      "rows": 48,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 1
     },
     {
       "tool": "cn_house_price_series",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.901Z",
+      "checkedAt": "2027-01-01T15:13:40.729Z",
       "status": "ok",
       "rows": 12,
       "evidence": [
         "snapshot"
       ],
-      "elapsedMs": 2
+      "elapsedMs": 1
+    },
+    {
+      "tool": "cn_household_balance",
+      "kind": "analysis",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.718Z",
+      "status": "ok",
+      "rows": 8,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 0
+    },
+    {
+      "tool": "cn_housing_breadth",
+      "kind": "analysis",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.717Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 1
     },
     {
       "tool": "cn_housing_counts",
       "kind": "analysis",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.886Z",
+      "checkedAt": "2027-01-01T15:13:40.706Z",
       "status": "ok",
       "rows": 2,
       "evidence": [
@@ -2373,220 +2433,292 @@
       "tool": "cn_hubei_analysis",
       "kind": "feed",
       "host": "tjj.hubei.gov.cn",
-      "checkedAt": "2027-01-01T07:43:59.112Z",
+      "checkedAt": "2027-01-01T15:14:59.854Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1515
+      "elapsedMs": 4517
     },
     {
-      "tool": "cn_industrial_profit_series",
+      "tool": "cn_income_series",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.906Z",
-      "status": "ok",
-      "rows": 11,
-      "evidence": [
-        "snapshot"
-      ],
-      "elapsedMs": 2
-    },
-    {
-      "tool": "cn_industry_series",
-      "kind": "snapshot",
-      "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.903Z",
-      "status": "ok",
-      "rows": 11,
-      "evidence": [
-        "snapshot"
-      ],
-      "elapsedMs": 2
-    },
-    {
-      "tool": "cn_latest_cpi",
-      "kind": "table",
-      "host": "www.stats.gov.cn",
-      "checkedAt": "2027-01-01T07:42:47.716Z",
-      "status": "ok",
-      "rows": 6,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 2916
-    },
-    {
-      "tool": "cn_latest_house",
-      "kind": "table",
-      "host": "www.stats.gov.cn",
-      "checkedAt": "2027-01-01T07:42:51.988Z",
-      "status": "ok",
-      "rows": 6,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 5681
-    },
-    {
-      "tool": "cn_latest_industry",
-      "kind": "table",
-      "host": "www.stats.gov.cn",
-      "checkedAt": "2027-01-01T07:42:59.278Z",
-      "status": "ok",
-      "rows": 6,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 1816
-    },
-    {
-      "tool": "cn_latest_invest",
-      "kind": "table",
-      "host": "www.stats.gov.cn",
-      "checkedAt": "2027-01-01T07:43:01.094Z",
-      "status": "ok",
-      "rows": 6,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 732
-    },
-    {
-      "tool": "cn_latest_materials",
-      "kind": "table",
-      "host": "www.stats.gov.cn",
-      "checkedAt": "2027-01-01T07:42:39.885Z",
-      "status": "ok",
-      "rows": 6,
-      "evidence": [
-        "live"
-      ],
-      "elapsedMs": 5982
-    },
-    {
-      "tool": "cn_latest_pmi",
-      "kind": "table",
-      "host": "www.stats.gov.cn",
-      "checkedAt": "2027-01-01T07:42:45.867Z",
-      "status": "ok",
-      "rows": 6,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 1849
-    },
-    {
-      "tool": "cn_latest_ppi",
-      "kind": "table",
-      "host": "www.stats.gov.cn",
-      "checkedAt": "2027-01-01T07:42:50.632Z",
-      "status": "ok",
-      "rows": 6,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 1356
-    },
-    {
-      "tool": "cn_latest_profit",
-      "kind": "table",
-      "host": "www.stats.gov.cn",
-      "checkedAt": "2027-01-01T07:43:03.585Z",
-      "status": "ok",
-      "rows": 6,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 2522
-    },
-    {
-      "tool": "cn_latest_property",
-      "kind": "table",
-      "host": "www.stats.gov.cn",
-      "checkedAt": "2027-01-01T07:43:01.826Z",
-      "status": "ok",
-      "rows": 6,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 1759
-    },
-    {
-      "tool": "cn_latest_retail",
-      "kind": "table",
-      "host": "www.stats.gov.cn",
-      "checkedAt": "2027-01-01T07:42:57.669Z",
-      "status": "ok",
-      "rows": 6,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 1609
-    },
-    {
-      "tool": "cn_liaoning_monthly",
-      "kind": "feed",
-      "host": "tjj.ln.gov.cn",
-      "checkedAt": "2027-01-01T07:43:56.824Z",
-      "status": "ok",
-      "rows": 5,
-      "evidence": [
-        "live"
-      ],
-      "elapsedMs": 8300
-    },
-    {
-      "tool": "cn_macau_news",
-      "kind": "feed",
-      "host": "www.gov.mo",
-      "checkedAt": "2027-01-01T07:43:56.272Z",
-      "status": "ok",
-      "rows": 5,
-      "evidence": [
-        "live"
-      ],
-      "elapsedMs": 2840
-    },
-    {
-      "tool": "cn_macro_panel",
-      "kind": "analysis",
-      "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.887Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "snapshot"
-      ],
-      "elapsedMs": 6
-    },
-    {
-      "tool": "cn_material_movers",
-      "kind": "analysis",
-      "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.872Z",
+      "checkedAt": "2027-01-01T15:13:40.721Z",
       "status": "ok",
       "rows": 4,
       "evidence": [
         "snapshot"
       ],
-      "elapsedMs": 14
+      "elapsedMs": 0
+    },
+    {
+      "tool": "cn_industrial_profit_series",
+      "kind": "snapshot",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.733Z",
+      "status": "ok",
+      "rows": 11,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 1
+    },
+    {
+      "tool": "cn_industry_margins",
+      "kind": "analysis",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.718Z",
+      "status": "ok",
+      "rows": 10,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 1
+    },
+    {
+      "tool": "cn_industry_series",
+      "kind": "snapshot",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.730Z",
+      "status": "ok",
+      "rows": 11,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 2
+    },
+    {
+      "tool": "cn_innovation_series",
+      "kind": "snapshot",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.721Z",
+      "status": "ok",
+      "rows": 5,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 0
+    },
+    {
+      "tool": "cn_investment_series",
+      "kind": "snapshot",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.720Z",
+      "status": "ok",
+      "rows": 11,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 0
+    },
+    {
+      "tool": "cn_latest_cpi",
+      "kind": "table",
+      "host": "www.stats.gov.cn",
+      "checkedAt": "2027-01-01T15:13:49.638Z",
+      "status": "ok",
+      "rows": 6,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 2078
+    },
+    {
+      "tool": "cn_latest_house",
+      "kind": "table",
+      "host": "www.stats.gov.cn",
+      "checkedAt": "2027-01-01T15:13:53.050Z",
+      "status": "ok",
+      "rows": 6,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 6506
+    },
+    {
+      "tool": "cn_latest_industry",
+      "kind": "table",
+      "host": "www.stats.gov.cn",
+      "checkedAt": "2027-01-01T15:14:00.517Z",
+      "status": "ok",
+      "rows": 6,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 2376
+    },
+    {
+      "tool": "cn_latest_invest",
+      "kind": "table",
+      "host": "www.stats.gov.cn",
+      "checkedAt": "2027-01-01T15:14:02.893Z",
+      "status": "ok",
+      "rows": 6,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 735
+    },
+    {
+      "tool": "cn_latest_materials",
+      "kind": "table",
+      "host": "www.stats.gov.cn",
+      "checkedAt": "2027-01-01T15:13:40.705Z",
+      "status": "ok",
+      "rows": 6,
+      "evidence": [
+        "live"
+      ],
+      "elapsedMs": 7238
+    },
+    {
+      "tool": "cn_latest_pmi",
+      "kind": "table",
+      "host": "www.stats.gov.cn",
+      "checkedAt": "2027-01-01T15:13:47.943Z",
+      "status": "ok",
+      "rows": 6,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 1695
+    },
+    {
+      "tool": "cn_latest_ppi",
+      "kind": "table",
+      "host": "www.stats.gov.cn",
+      "checkedAt": "2027-01-01T15:13:51.716Z",
+      "status": "ok",
+      "rows": 6,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 1334
+    },
+    {
+      "tool": "cn_latest_profit",
+      "kind": "table",
+      "host": "www.stats.gov.cn",
+      "checkedAt": "2027-01-01T15:14:04.971Z",
+      "status": "ok",
+      "rows": 6,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 2274
+    },
+    {
+      "tool": "cn_latest_property",
+      "kind": "table",
+      "host": "www.stats.gov.cn",
+      "checkedAt": "2027-01-01T15:14:03.628Z",
+      "status": "ok",
+      "rows": 6,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 1343
+    },
+    {
+      "tool": "cn_latest_retail",
+      "kind": "table",
+      "host": "www.stats.gov.cn",
+      "checkedAt": "2027-01-01T15:13:59.556Z",
+      "status": "ok",
+      "rows": 6,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 961
+    },
+    {
+      "tool": "cn_liaoning_monthly",
+      "kind": "feed",
+      "host": "tjj.ln.gov.cn",
+      "checkedAt": "2027-01-01T15:14:59.039Z",
+      "status": "ok",
+      "rows": 5,
+      "evidence": [
+        "live"
+      ],
+      "elapsedMs": 7908
+    },
+    {
+      "tool": "cn_macau_news",
+      "kind": "feed",
+      "host": "www.gov.mo",
+      "checkedAt": "2027-01-01T15:14:58.865Z",
+      "status": "ok",
+      "rows": 5,
+      "evidence": [
+        "live"
+      ],
+      "elapsedMs": 2971
+    },
+    {
+      "tool": "cn_macro_panel",
+      "kind": "analysis",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.707Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 7
+    },
+    {
+      "tool": "cn_material_breadth",
+      "kind": "analysis",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.716Z",
+      "status": "ok",
+      "rows": 34,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 0
+    },
+    {
+      "tool": "cn_material_compare",
+      "kind": "analysis",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.714Z",
+      "status": "ok",
+      "rows": 102,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 0
+    },
+    {
+      "tool": "cn_material_movers",
+      "kind": "analysis",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.696Z",
+      "status": "ok",
+      "rows": 4,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 10
     },
     {
       "tool": "cn_material_prices",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.893Z",
+      "checkedAt": "2027-01-01T15:13:40.721Z",
       "status": "ok",
       "rows": 12,
       "evidence": [
@@ -2595,106 +2727,178 @@
       "elapsedMs": 5
     },
     {
+      "tool": "cn_material_range",
+      "kind": "analysis",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.714Z",
+      "status": "ok",
+      "rows": 4,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 2
+    },
+    {
       "tool": "cn_mee_air",
       "kind": "feed",
       "host": "www.mee.gov.cn",
-      "checkedAt": "2027-01-01T07:43:24.994Z",
+      "checkedAt": "2027-01-01T15:14:24.344Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 524
+      "elapsedMs": 855
     },
     {
       "tool": "cn_mee_air_national",
       "kind": "feed",
       "host": "www.mee.gov.cn",
-      "checkedAt": "2027-01-01T07:43:25.518Z",
+      "checkedAt": "2027-01-01T15:14:25.199Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 910
+      "elapsedMs": 378
     },
     {
       "tool": "cn_mee_environment",
       "kind": "feed",
       "host": "www.mee.gov.cn",
-      "checkedAt": "2027-01-01T07:43:27.266Z",
+      "checkedAt": "2027-01-01T15:14:26.686Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1112
+      "elapsedMs": 1048
     },
     {
       "tool": "cn_mee_standards",
       "kind": "feed",
       "host": "www.mee.gov.cn",
-      "checkedAt": "2027-01-01T07:43:28.378Z",
+      "checkedAt": "2027-01-01T15:14:27.734Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1099
+      "elapsedMs": 1107
     },
     {
       "tool": "cn_mee_water",
       "kind": "feed",
       "host": "www.mee.gov.cn",
-      "checkedAt": "2027-01-01T07:43:26.428Z",
+      "checkedAt": "2027-01-01T15:14:25.577Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 838
+      "elapsedMs": 1109
     },
     {
       "tool": "cn_mem_disasters",
       "kind": "feed",
       "host": "www.mem.gov.cn",
-      "checkedAt": "2027-01-01T07:43:39.484Z",
+      "checkedAt": "2027-01-01T15:14:44.594Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 522
+      "elapsedMs": 510
     },
     {
       "tool": "cn_mem_news",
       "kind": "feed",
       "host": "www.mem.gov.cn",
-      "checkedAt": "2027-01-01T07:43:40.006Z",
+      "checkedAt": "2027-01-01T15:14:45.104Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 628
+      "elapsedMs": 670
     },
     {
       "tool": "cn_mine_updates",
       "kind": "feed",
       "host": "www.chinamine-safety.gov.cn",
-      "checkedAt": "2027-01-01T07:43:55.752Z",
+      "checkedAt": "2027-01-01T15:14:58.462Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 520
+      "elapsedMs": 403
     },
     {
       "tool": "cn_moa_prices",
       "kind": "feed",
       "host": "scs.moa.gov.cn",
-      "checkedAt": "2027-01-01T07:43:35.871Z",
+      "checkedAt": "2027-01-01T15:14:39.234Z",
+      "status": "ok",
+      "rows": 5,
+      "evidence": [
+        "cache"
+      ],
+      "elapsedMs": 8
+    },
+    {
+      "tool": "cn_mof_budget",
+      "kind": "table",
+      "host": "gks.mof.gov.cn",
+      "checkedAt": "2027-01-01T15:14:40.766Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "live"
+      ],
+      "elapsedMs": 2032
+    },
+    {
+      "tool": "cn_mof_local_debt",
+      "kind": "feed",
+      "host": "zwgls.mof.gov.cn",
+      "checkedAt": "2027-01-01T15:14:52.927Z",
+      "status": "ok",
+      "rows": 5,
+      "evidence": [
+        "live"
+      ],
+      "elapsedMs": 1256
+    },
+    {
+      "tool": "cn_mof_news",
+      "kind": "feed",
+      "host": "www.mof.gov.cn",
+      "checkedAt": "2027-01-01T15:14:50.070Z",
+      "status": "ok",
+      "rows": 5,
+      "evidence": [
+        "live"
+      ],
+      "elapsedMs": 561
+    },
+    {
+      "tool": "cn_mof_policy",
+      "kind": "feed",
+      "host": "www.mof.gov.cn",
+      "checkedAt": "2027-01-01T15:14:43.103Z",
+      "status": "ok",
+      "rows": 5,
+      "evidence": [
+        "live"
+      ],
+      "elapsedMs": 6967
+    },
+    {
+      "tool": "cn_mof_releases",
+      "kind": "feed",
+      "host": "gks.mof.gov.cn",
+      "checkedAt": "2027-01-01T15:14:42.798Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
@@ -2703,693 +2907,285 @@
       "elapsedMs": 2
     },
     {
-      "tool": "cn_mof_budget",
-      "kind": "table",
-      "host": "gks.mof.gov.cn",
-      "checkedAt": "2027-01-01T07:43:37.105Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "live"
-      ],
-      "elapsedMs": 1652
-    },
-    {
-      "tool": "cn_mof_local_debt",
-      "kind": "feed",
-      "host": "zwgls.mof.gov.cn",
-      "checkedAt": "2027-01-01T07:43:50.849Z",
-      "status": "ok",
-      "rows": 5,
-      "evidence": [
-        "live"
-      ],
-      "elapsedMs": 1105
-    },
-    {
-      "tool": "cn_mof_news",
-      "kind": "feed",
-      "host": "www.mof.gov.cn",
-      "checkedAt": "2027-01-01T07:43:40.166Z",
-      "status": "ok",
-      "rows": 5,
-      "evidence": [
-        "live"
-      ],
-      "elapsedMs": 818
-    },
-    {
-      "tool": "cn_mof_policy",
-      "kind": "feed",
-      "host": "www.mof.gov.cn",
-      "checkedAt": "2027-01-01T07:43:38.917Z",
-      "status": "ok",
-      "rows": 5,
-      "evidence": [
-        "live"
-      ],
-      "elapsedMs": 1249
-    },
-    {
-      "tool": "cn_mof_releases",
-      "kind": "feed",
-      "host": "gks.mof.gov.cn",
-      "checkedAt": "2027-01-01T07:43:38.757Z",
-      "status": "ok",
-      "rows": 5,
-      "evidence": [
-        "cache"
-      ],
-      "elapsedMs": 1
-    },
-    {
       "tool": "cn_most_notices",
       "kind": "feed",
       "host": "www.most.gov.cn",
-      "checkedAt": "2027-01-01T07:43:42.415Z",
+      "checkedAt": "2027-01-01T15:14:47.626Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 512
+      "elapsedMs": 523
     },
     {
       "tool": "cn_most_work",
       "kind": "feed",
       "host": "www.most.gov.cn",
-      "checkedAt": "2027-01-01T07:43:40.617Z",
+      "checkedAt": "2027-01-01T15:14:45.774Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1792
+      "elapsedMs": 1852
     },
     {
       "tool": "cn_mot_investment",
       "kind": "table",
       "host": "www.mot.gov.cn",
-      "checkedAt": "2027-01-01T07:43:35.589Z",
+      "checkedAt": "2027-01-01T15:14:34.058Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
         "cache",
         "live"
       ],
-      "elapsedMs": 1975
+      "elapsedMs": 2234
     },
     {
       "tool": "cn_mot_ports",
       "kind": "table",
       "host": "www.mot.gov.cn",
-      "checkedAt": "2027-01-01T07:43:33.105Z",
+      "checkedAt": "2027-01-01T15:14:31.264Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
         "cache",
         "live"
       ],
-      "elapsedMs": 2484
+      "elapsedMs": 2794
     },
     {
       "tool": "cn_mot_public",
       "kind": "feed",
       "host": "www.mot.gov.cn",
-      "checkedAt": "2027-01-01T07:43:44.704Z",
+      "checkedAt": "2027-01-01T15:14:52.122Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 6145
+      "elapsedMs": 4428
     },
     {
       "tool": "cn_mot_reports",
       "kind": "feed",
       "host": "www.mot.gov.cn",
-      "checkedAt": "2027-01-01T07:43:44.246Z",
-      "status": "ok",
-      "rows": 5,
-      "evidence": [
-        "live"
-      ],
-      "elapsedMs": 458
+      "checkedAt": "2027-01-01T15:14:41.789Z",
+      "status": "failed",
+      "error": "NOT_FOUND",
+      "elapsedMs": 10333
     },
     {
       "tool": "cn_mot_road_water",
       "kind": "feed",
       "host": "www.mot.gov.cn",
-      "checkedAt": "2027-01-01T07:43:37.564Z",
+      "checkedAt": "2027-01-01T15:14:36.292Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 6682
+      "elapsedMs": 5497
     },
     {
       "tool": "cn_mot_volumes",
       "kind": "table",
       "host": "www.mot.gov.cn",
-      "checkedAt": "2027-01-01T07:43:19.462Z",
+      "checkedAt": "2027-01-01T15:14:20.551Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 13643
+      "elapsedMs": 10713
     },
     {
       "tool": "cn_nbs_agricultural_census",
       "kind": "feed",
       "host": "www.stats.gov.cn",
-      "checkedAt": "2027-01-01T07:43:11.179Z",
+      "checkedAt": "2027-01-01T15:14:12.211Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1283
+      "elapsedMs": 1069
     },
     {
       "tool": "cn_nbs_census_reports",
       "kind": "feed",
       "host": "www.stats.gov.cn",
-      "checkedAt": "2027-01-01T07:43:08.584Z",
+      "checkedAt": "2027-01-01T15:14:09.729Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 2049
+      "elapsedMs": 1614
     },
     {
       "tool": "cn_nbs_economic_census",
       "kind": "feed",
       "host": "www.stats.gov.cn",
-      "checkedAt": "2027-01-01T07:43:10.633Z",
+      "checkedAt": "2027-01-01T15:14:11.343Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 545
+      "elapsedMs": 868
     },
     {
       "tool": "cn_nbs_english",
       "kind": "feed",
       "host": "www.stats.gov.cn",
-      "checkedAt": "2027-01-01T07:43:07.953Z",
+      "checkedAt": "2027-01-01T15:14:09.110Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 631
+      "elapsedMs": 619
     },
     {
       "tool": "cn_nbs_releases",
       "kind": "feed",
       "host": "www.stats.gov.cn",
-      "checkedAt": "2027-01-01T07:43:07.946Z",
+      "checkedAt": "2027-01-01T15:14:09.106Z",
       "status": "ok",
       "rows": 5,
-      "evidence": [
-        "cache"
-      ],
-      "elapsedMs": 6
-    },
-    {
-      "tool": "cn_nbs_special_bulletins",
-      "kind": "feed",
-      "host": "www.stats.gov.cn",
-      "checkedAt": "2027-01-01T07:43:12.462Z",
-      "status": "ok",
-      "rows": 5,
-      "evidence": [
-        "live"
-      ],
-      "elapsedMs": 925
-    },
-    {
-      "tool": "cn_ndrc_announcements",
-      "kind": "feed",
-      "host": "www.ndrc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:20.994Z",
-      "status": "ok",
-      "rows": 5,
-      "evidence": [
-        "live"
-      ],
-      "elapsedMs": 800
-    },
-    {
-      "tool": "cn_ndrc_materials",
-      "kind": "feed",
-      "host": "www.ndrc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:23.995Z",
-      "status": "ok",
-      "rows": 5,
-      "evidence": [
-        "live"
-      ],
-      "elapsedMs": 1161
-    },
-    {
-      "tool": "cn_ndrc_notices",
-      "kind": "feed",
-      "host": "www.ndrc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:21.794Z",
-      "status": "ok",
-      "rows": 5,
-      "evidence": [
-        "live"
-      ],
-      "elapsedMs": 841
-    },
-    {
-      "tool": "cn_ndrc_orders",
-      "kind": "feed",
-      "host": "www.ndrc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:20.373Z",
-      "status": "ok",
-      "rows": 5,
-      "evidence": [
-        "live"
-      ],
-      "elapsedMs": 621
-    },
-    {
-      "tool": "cn_ndrc_plans",
-      "kind": "feed",
-      "host": "www.ndrc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:22.635Z",
-      "status": "ok",
-      "rows": 5,
-      "evidence": [
-        "live"
-      ],
-      "elapsedMs": 1360
-    },
-    {
-      "tool": "cn_nea_power",
-      "kind": "feed",
-      "host": "www.nea.gov.cn",
-      "checkedAt": "2027-01-01T07:43:50.857Z",
-      "status": "ok",
-      "rows": 5,
-      "evidence": [
-        "live"
-      ],
-      "elapsedMs": 529
-    },
-    {
-      "tool": "cn_nhsa_insurance",
-      "kind": "feed",
-      "host": "www.nhsa.gov.cn",
-      "checkedAt": "2027-01-01T07:43:52.126Z",
-      "status": "failed",
-      "error": "TIMEOUT",
-      "elapsedMs": 36484
-    },
-    {
-      "tool": "cn_ningxia_info",
-      "kind": "feed",
-      "host": "tj.nx.gov.cn",
-      "checkedAt": "2027-01-01T07:43:48.395Z",
-      "status": "ok",
-      "rows": 5,
-      "evidence": [
-        "live"
-      ],
-      "elapsedMs": 7043
-    },
-    {
-      "tool": "cn_ningxia_reports",
-      "kind": "feed",
-      "host": "tj.nx.gov.cn",
-      "checkedAt": "2027-01-01T07:43:55.438Z",
-      "status": "ok",
-      "rows": 5,
-      "evidence": [
-        "live"
-      ],
-      "elapsedMs": 314
-    },
-    {
-      "tool": "cn_pbc_bonds",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:16.268Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 1138
-    },
-    {
-      "tool": "cn_pbc_catalog",
-      "kind": "index",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:42:39.873Z",
-      "status": "ok",
-      "rows": 7,
-      "evidence": [
-        "live"
-      ],
-      "elapsedMs": 7398
-    },
-    {
-      "tool": "cn_pbc_central_balance",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:42:48.710Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 1105
-    },
-    {
-      "tool": "cn_pbc_cgpi",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:21.766Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 2182
-    },
-    {
-      "tool": "cn_pbc_credit_all",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:03.077Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 2232
-    },
-    {
-      "tool": "cn_pbc_credit_cny",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:09.006Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 659
-    },
-    {
-      "tool": "cn_pbc_credit_fx",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:06.407Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 1119
-    },
-    {
-      "tool": "cn_pbc_deposit_credit",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:05.309Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 1098
-    },
-    {
-      "tool": "cn_pbc_deposit_credit_cny",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:09.665Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 1135
-    },
-    {
-      "tool": "cn_pbc_deposit_credit_fx",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:07.526Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 1480
-    },
-    {
-      "tool": "cn_pbc_depository_survey",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:42:49.815Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 1156
-    },
-    {
-      "tool": "cn_pbc_exchange",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:42:53.201Z",
-      "status": "ok",
-      "rows": 8,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 1059
-    },
-    {
-      "tool": "cn_pbc_financing_flow",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:42:55.322Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 2187
-    },
-    {
-      "tool": "cn_pbc_financing_province",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:42:58.615Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 2281
-    },
-    {
-      "tool": "cn_pbc_financing_stock",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:42:57.509Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 1106
-    },
-    {
-      "tool": "cn_pbc_four_banks",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:12.319Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 708
-    },
-    {
-      "tool": "cn_pbc_institution_balance",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:00.896Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 2181
-    },
-    {
-      "tool": "cn_pbc_interbank",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:18.447Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 1164
-    },
-    {
-      "tool": "cn_pbc_large_banks",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:10.800Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 1519
-    },
-    {
-      "tool": "cn_pbc_money",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:42:52.522Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 679
-    },
-    {
-      "tool": "cn_pbc_news",
-      "kind": "feed",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:23.952Z",
-      "status": "ok",
-      "rows": 5,
-      "evidence": [
-        "live"
-      ],
-      "elapsedMs": 1042
-    },
-    {
-      "tool": "cn_pbc_other_depository",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:42:50.971Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 1551
-    },
-    {
-      "tool": "cn_pbc_overseas_holdings",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:42:54.260Z",
-      "status": "ok",
-      "rows": 8,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 1062
-    },
-    {
-      "tool": "cn_pbc_repo",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:19.611Z",
-      "status": "ok",
-      "rows": 12,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 1093
-    },
-    {
-      "tool": "cn_pbc_reserves",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:42:47.271Z",
-      "status": "ok",
-      "rows": 11,
-      "evidence": [
-        "cache",
-        "live"
-      ],
-      "elapsedMs": 1439
-    },
-    {
-      "tool": "cn_pbc_series",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:23.948Z",
-      "status": "ok",
-      "rows": 11,
       "evidence": [
         "cache"
       ],
       "elapsedMs": 4
     },
     {
-      "tool": "cn_pbc_shibor",
-      "kind": "table",
-      "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:20.704Z",
+      "tool": "cn_nbs_special_bulletins",
+      "kind": "feed",
+      "host": "www.stats.gov.cn",
+      "checkedAt": "2027-01-01T15:14:13.280Z",
       "status": "ok",
-      "rows": 12,
+      "rows": 5,
       "evidence": [
-        "cache",
         "live"
       ],
-      "elapsedMs": 1062
+      "elapsedMs": 1129
     },
     {
-      "tool": "cn_pbc_small_banks",
+      "tool": "cn_ndrc_announcements",
+      "kind": "feed",
+      "host": "www.ndrc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:23.935Z",
+      "status": "ok",
+      "rows": 5,
+      "evidence": [
+        "live"
+      ],
+      "elapsedMs": 286
+    },
+    {
+      "tool": "cn_ndrc_materials",
+      "kind": "feed",
+      "host": "www.ndrc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:26.460Z",
+      "status": "ok",
+      "rows": 5,
+      "evidence": [
+        "live"
+      ],
+      "elapsedMs": 1221
+    },
+    {
+      "tool": "cn_ndrc_notices",
+      "kind": "feed",
+      "host": "www.ndrc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:24.221Z",
+      "status": "ok",
+      "rows": 5,
+      "evidence": [
+        "live"
+      ],
+      "elapsedMs": 872
+    },
+    {
+      "tool": "cn_ndrc_orders",
+      "kind": "feed",
+      "host": "www.ndrc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:22.696Z",
+      "status": "ok",
+      "rows": 5,
+      "evidence": [
+        "live"
+      ],
+      "elapsedMs": 1239
+    },
+    {
+      "tool": "cn_ndrc_plans",
+      "kind": "feed",
+      "host": "www.ndrc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:25.093Z",
+      "status": "ok",
+      "rows": 5,
+      "evidence": [
+        "live"
+      ],
+      "elapsedMs": 1367
+    },
+    {
+      "tool": "cn_nea_power",
+      "kind": "feed",
+      "host": "www.nea.gov.cn",
+      "checkedAt": "2027-01-01T15:14:54.183Z",
+      "status": "ok",
+      "rows": 5,
+      "evidence": [
+        "live"
+      ],
+      "elapsedMs": 2227
+    },
+    {
+      "tool": "cn_nhsa_insurance",
+      "kind": "feed",
+      "host": "www.nhsa.gov.cn",
+      "checkedAt": "2027-01-01T15:14:57.126Z",
+      "status": "ok",
+      "rows": 5,
+      "evidence": [
+        "live"
+      ],
+      "elapsedMs": 1913
+    },
+    {
+      "tool": "cn_ningxia_info",
+      "kind": "feed",
+      "host": "tj.nx.gov.cn",
+      "checkedAt": "2027-01-01T15:14:51.450Z",
+      "status": "ok",
+      "rows": 5,
+      "evidence": [
+        "live"
+      ],
+      "elapsedMs": 5865
+    },
+    {
+      "tool": "cn_ningxia_reports",
+      "kind": "feed",
+      "host": "tj.nx.gov.cn",
+      "checkedAt": "2027-01-01T15:14:57.315Z",
+      "status": "ok",
+      "rows": 5,
+      "evidence": [
+        "live"
+      ],
+      "elapsedMs": 312
+    },
+    {
+      "tool": "cn_pbc_bonds",
       "kind": "table",
       "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:13.027Z",
+      "checkedAt": "2027-01-01T15:14:15.631Z",
       "status": "ok",
       "rows": 12,
       "evidence": [
@@ -3399,36 +3195,396 @@
       "elapsedMs": 1083
     },
     {
-      "tool": "cn_pbc_stocks",
+      "tool": "cn_pbc_catalog",
+      "kind": "index",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:13:40.696Z",
+      "status": "ok",
+      "rows": 7,
+      "evidence": [
+        "live"
+      ],
+      "elapsedMs": 5955
+    },
+    {
+      "tool": "cn_pbc_central_balance",
       "kind": "table",
       "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:14.110Z",
+      "checkedAt": "2027-01-01T15:13:48.138Z",
       "status": "ok",
       "rows": 12,
       "evidence": [
         "cache",
         "live"
       ],
-      "elapsedMs": 2158
+      "elapsedMs": 1031
+    },
+    {
+      "tool": "cn_pbc_cgpi",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:21.206Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 2092
+    },
+    {
+      "tool": "cn_pbc_credit_all",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:02.411Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 2223
+    },
+    {
+      "tool": "cn_pbc_credit_cny",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:07.914Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 1070
+    },
+    {
+      "tool": "cn_pbc_credit_fx",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:05.744Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 1081
+    },
+    {
+      "tool": "cn_pbc_deposit_credit",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:04.634Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 1110
+    },
+    {
+      "tool": "cn_pbc_deposit_credit_cny",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:08.984Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 1136
+    },
+    {
+      "tool": "cn_pbc_deposit_credit_fx",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:06.825Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 1089
+    },
+    {
+      "tool": "cn_pbc_depository_survey",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:13:49.169Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 1125
+    },
+    {
+      "tool": "cn_pbc_exchange",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:13:52.448Z",
+      "status": "ok",
+      "rows": 8,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 1135
+    },
+    {
+      "tool": "cn_pbc_financing_flow",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:13:54.813Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 2062
+    },
+    {
+      "tool": "cn_pbc_financing_province",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:13:58.104Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 2089
+    },
+    {
+      "tool": "cn_pbc_financing_stock",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:13:56.875Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 1229
+    },
+    {
+      "tool": "cn_pbc_four_banks",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:11.232Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 1093
+    },
+    {
+      "tool": "cn_pbc_institution_balance",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:00.193Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 2218
+    },
+    {
+      "tool": "cn_pbc_interbank",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:17.824Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 1160
+    },
+    {
+      "tool": "cn_pbc_large_banks",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:10.120Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 1112
+    },
+    {
+      "tool": "cn_pbc_money",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:13:51.570Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 878
+    },
+    {
+      "tool": "cn_pbc_news",
+      "kind": "feed",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:23.318Z",
+      "status": "ok",
+      "rows": 5,
+      "evidence": [
+        "live"
+      ],
+      "elapsedMs": 1026
+    },
+    {
+      "tool": "cn_pbc_other_depository",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:13:50.294Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 1276
+    },
+    {
+      "tool": "cn_pbc_overseas_holdings",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:13:53.583Z",
+      "status": "ok",
+      "rows": 8,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 1230
+    },
+    {
+      "tool": "cn_pbc_repo",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:18.984Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 1101
+    },
+    {
+      "tool": "cn_pbc_reserves",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:13:46.651Z",
+      "status": "ok",
+      "rows": 11,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 1487
+    },
+    {
+      "tool": "cn_pbc_series",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:23.298Z",
+      "status": "ok",
+      "rows": 11,
+      "evidence": [
+        "cache"
+      ],
+      "elapsedMs": 20
+    },
+    {
+      "tool": "cn_pbc_shibor",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:20.085Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 1121
+    },
+    {
+      "tool": "cn_pbc_small_banks",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:12.325Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 1117
+    },
+    {
+      "tool": "cn_pbc_stocks",
+      "kind": "table",
+      "host": "www.pbc.gov.cn",
+      "checkedAt": "2027-01-01T15:14:13.442Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "cache",
+        "live"
+      ],
+      "elapsedMs": 2189
     },
     {
       "tool": "cn_pbc_treasury",
       "kind": "table",
       "host": "www.pbc.gov.cn",
-      "checkedAt": "2027-01-01T07:43:17.406Z",
+      "checkedAt": "2027-01-01T15:14:16.714Z",
       "status": "ok",
       "rows": 12,
       "evidence": [
         "cache",
         "live"
       ],
-      "elapsedMs": 1041
+      "elapsedMs": 1110
+    },
+    {
+      "tool": "cn_pmi_components",
+      "kind": "snapshot",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.720Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 0
     },
     {
       "tool": "cn_pmi_series",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.903Z",
+      "checkedAt": "2027-01-01T15:13:40.730Z",
       "status": "ok",
       "rows": 12,
       "evidence": [
@@ -3440,31 +3596,31 @@
       "tool": "cn_policy_central",
       "kind": "api",
       "host": "www.gov.cn",
-      "checkedAt": "2027-01-01T07:42:55.171Z",
+      "checkedAt": "2027-01-01T15:14:01.534Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 612
+      "elapsedMs": 702
     },
     {
       "tool": "cn_policy_gazette",
       "kind": "api",
       "host": "www.gov.cn",
-      "checkedAt": "2027-01-01T07:42:55.171Z",
+      "checkedAt": "2027-01-01T15:14:01.533Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "cache"
       ],
-      "elapsedMs": 0
+      "elapsedMs": 1
     },
     {
       "tool": "cn_policy_interpretations",
       "kind": "api",
       "host": "www.gov.cn",
-      "checkedAt": "2027-01-01T07:42:55.170Z",
+      "checkedAt": "2027-01-01T15:14:01.532Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
@@ -3476,151 +3632,163 @@
       "tool": "cn_policy_ministries",
       "kind": "api",
       "host": "www.gov.cn",
-      "checkedAt": "2027-01-01T07:42:55.169Z",
+      "checkedAt": "2027-01-01T15:14:01.530Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "cache"
       ],
-      "elapsedMs": 1
+      "elapsedMs": 2
     },
     {
       "tool": "cn_policy_state_council",
       "kind": "api",
       "host": "www.gov.cn",
-      "checkedAt": "2027-01-01T07:42:54.063Z",
+      "checkedAt": "2027-01-01T15:14:00.300Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1106
+      "elapsedMs": 1230
     },
     {
       "tool": "cn_post_monthly",
       "kind": "table",
       "host": "www.spb.gov.cn",
-      "checkedAt": "2027-01-01T07:43:38.758Z",
+      "checkedAt": "2027-01-01T15:14:42.800Z",
       "status": "ok",
       "rows": 2,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1857
+      "elapsedMs": 5236
     },
     {
       "tool": "cn_ppi_series",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.900Z",
+      "checkedAt": "2027-01-01T15:13:40.727Z",
       "status": "ok",
       "rows": 12,
       "evidence": [
         "snapshot"
       ],
-      "elapsedMs": 1
+      "elapsedMs": 2
+    },
+    {
+      "tool": "cn_price_spread",
+      "kind": "analysis",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.718Z",
+      "status": "ok",
+      "rows": 12,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 0
     },
     {
       "tool": "cn_procurement_all",
       "kind": "feed",
       "host": "www.ccgp.gov.cn",
-      "checkedAt": "2027-01-01T07:42:41.114Z",
+      "checkedAt": "2027-01-01T15:13:42.655Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 969
+      "elapsedMs": 1561
     },
     {
       "tool": "cn_procurement_cjgg",
       "kind": "feed",
       "host": "www.ccgp.gov.cn",
-      "checkedAt": "2027-01-01T07:42:44.838Z",
+      "checkedAt": "2027-01-01T15:13:45.806Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 494
+      "elapsedMs": 6918
     },
     {
       "tool": "cn_procurement_dylygg",
       "kind": "feed",
       "host": "www.ccgp.gov.cn",
-      "checkedAt": "2027-01-01T07:42:49.731Z",
+      "checkedAt": "2027-01-01T15:13:56.999Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1098
+      "elapsedMs": 624
     },
     {
       "tool": "cn_procurement_fblbgg",
       "kind": "feed",
       "host": "www.ccgp.gov.cn",
-      "checkedAt": "2027-01-01T07:42:51.929Z",
+      "checkedAt": "2027-01-01T15:13:58.723Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 2134
+      "elapsedMs": 1577
     },
     {
       "tool": "cn_procurement_gkzb",
       "kind": "feed",
       "host": "www.ccgp.gov.cn",
-      "checkedAt": "2027-01-01T07:42:42.083Z",
+      "checkedAt": "2027-01-01T15:13:44.216Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 606
+      "elapsedMs": 990
     },
     {
       "tool": "cn_procurement_gzgg",
       "kind": "feed",
       "host": "www.ccgp.gov.cn",
-      "checkedAt": "2027-01-01T07:42:45.332Z",
+      "checkedAt": "2027-01-01T15:13:52.724Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1076
+      "elapsedMs": 578
     },
     {
       "tool": "cn_procurement_jzxcs",
       "kind": "feed",
       "host": "www.ccgp.gov.cn",
-      "checkedAt": "2027-01-01T07:42:46.408Z",
+      "checkedAt": "2027-01-01T15:13:53.302Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1453
+      "elapsedMs": 1006
     },
     {
       "tool": "cn_procurement_jzxtpgg",
       "kind": "feed",
       "host": "www.ccgp.gov.cn",
-      "checkedAt": "2027-01-01T07:42:48.633Z",
+      "checkedAt": "2027-01-01T15:13:55.807Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1098
+      "elapsedMs": 1192
     },
     {
       "tool": "cn_procurement_qtgg",
       "kind": "feed",
       "host": "www.ccgp.gov.cn",
-      "checkedAt": "2027-01-01T07:42:50.829Z",
+      "checkedAt": "2027-01-01T15:13:57.623Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
@@ -3632,43 +3800,79 @@
       "tool": "cn_procurement_search",
       "kind": "feed",
       "host": "www.ccgp.gov.cn",
-      "checkedAt": "2027-01-01T07:42:39.926Z",
+      "checkedAt": "2027-01-01T15:13:40.748Z",
       "status": "ok",
       "rows": 20,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1188
+      "elapsedMs": 1907
     },
     {
       "tool": "cn_procurement_xjgg",
       "kind": "feed",
       "host": "www.ccgp.gov.cn",
-      "checkedAt": "2027-01-01T07:42:47.861Z",
+      "checkedAt": "2027-01-01T15:13:54.308Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 772
+      "elapsedMs": 1499
     },
     {
       "tool": "cn_procurement_zbgg",
       "kind": "feed",
       "host": "www.ccgp.gov.cn",
-      "checkedAt": "2027-01-01T07:42:42.689Z",
+      "checkedAt": "2027-01-01T15:13:45.206Z",
       "status": "ok",
       "rows": 8,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 2149
+      "elapsedMs": 600
+    },
+    {
+      "tool": "cn_property_series",
+      "kind": "snapshot",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.720Z",
+      "status": "ok",
+      "rows": 11,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 0
     },
     {
       "tool": "cn_rd_by_region",
       "kind": "analysis",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.887Z",
+      "checkedAt": "2027-01-01T15:13:40.707Z",
+      "status": "ok",
+      "rows": 10,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 0
+    },
+    {
+      "tool": "cn_rd_industry",
+      "kind": "snapshot",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.721Z",
+      "status": "ok",
+      "rows": 10,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 0
+    },
+    {
+      "tool": "cn_rd_share",
+      "kind": "analysis",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.720Z",
       "status": "ok",
       "rows": 10,
       "evidence": [
@@ -3680,7 +3884,7 @@
       "tool": "cn_region_compare",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.925Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 4,
       "evidence": [
@@ -3692,7 +3896,7 @@
       "tool": "cn_region_directory",
       "kind": "directory",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.908Z",
+      "checkedAt": "2027-01-01T15:13:40.734Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -3704,7 +3908,7 @@
       "tool": "cn_region_profile",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.925Z",
+      "checkedAt": "2027-01-01T15:13:40.747Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -3716,31 +3920,31 @@
       "tool": "cn_regulation_read",
       "kind": "feed",
       "host": "xzfg.moj.gov.cn",
-      "checkedAt": "2027-01-01T07:43:37.910Z",
+      "checkedAt": "2027-01-01T15:14:43.439Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1007
+      "elapsedMs": 1155
     },
     {
       "tool": "cn_regulation_search",
       "kind": "feed",
       "host": "xzfg.moj.gov.cn",
-      "checkedAt": "2027-01-01T07:43:35.295Z",
+      "checkedAt": "2027-01-01T15:14:39.242Z",
       "status": "ok",
       "rows": 10,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 2615
+      "elapsedMs": 4197
     },
     {
       "tool": "cn_retail_series",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.905Z",
+      "checkedAt": "2027-01-01T15:13:40.732Z",
       "status": "ok",
       "rows": 11,
       "evidence": [
@@ -3752,19 +3956,19 @@
       "tool": "cn_safe_balance",
       "kind": "table",
       "host": "www.safe.gov.cn",
-      "checkedAt": "2027-01-01T07:42:39.886Z",
+      "checkedAt": "2027-01-01T15:13:40.706Z",
       "status": "ok",
       "rows": 7,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 8402
+      "elapsedMs": 9638
     },
     {
       "tool": "cn_safe_banks",
       "kind": "table",
       "host": "www.safe.gov.cn",
-      "checkedAt": "2027-01-01T07:42:58.850Z",
+      "checkedAt": "2027-01-01T15:14:00.043Z",
       "status": "ok",
       "rows": 7,
       "evidence": [
@@ -3776,260 +3980,272 @@
       "tool": "cn_safe_conversion",
       "kind": "table",
       "host": "www.safe.gov.cn",
-      "checkedAt": "2027-01-01T07:43:15.666Z",
+      "checkedAt": "2027-01-01T15:14:16.265Z",
       "status": "ok",
       "rows": 7,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 3317
+      "elapsedMs": 3586
     },
     {
       "tool": "cn_safe_debt",
       "kind": "table",
       "host": "www.safe.gov.cn",
-      "checkedAt": "2027-01-01T07:43:22.264Z",
+      "checkedAt": "2027-01-01T15:14:23.135Z",
       "status": "ok",
       "rows": 7,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 3308
+      "elapsedMs": 3319
     },
     {
       "tool": "cn_safe_forex",
       "kind": "table",
       "host": "www.safe.gov.cn",
-      "checkedAt": "2027-01-01T07:43:18.983Z",
+      "checkedAt": "2027-01-01T15:14:19.851Z",
       "status": "ok",
       "rows": 7,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 3281
+      "elapsedMs": 3284
     },
     {
       "tool": "cn_safe_investment",
       "kind": "table",
       "host": "www.safe.gov.cn",
-      "checkedAt": "2027-01-01T07:43:09.543Z",
+      "checkedAt": "2027-01-01T15:14:10.484Z",
       "status": "ok",
       "rows": 7,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 2842
+      "elapsedMs": 2757
     },
     {
       "tool": "cn_safe_news",
       "kind": "feed",
       "host": "www.safe.gov.cn",
-      "checkedAt": "2027-01-01T07:43:31.405Z",
+      "checkedAt": "2027-01-01T15:14:32.051Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1076
+      "elapsedMs": 1060
     },
     {
       "tool": "cn_safe_parity",
       "kind": "table",
       "host": "www.safe.gov.cn",
-      "checkedAt": "2027-01-01T07:43:31.057Z",
+      "checkedAt": "2027-01-01T15:14:31.722Z",
       "status": "ok",
       "rows": 14,
       "evidence": [
         "live",
         "reference"
       ],
-      "elapsedMs": 348
+      "elapsedMs": 329
     },
     {
       "tool": "cn_safe_parity_history",
       "kind": "table",
       "host": "www.safe.gov.cn",
-      "checkedAt": "2027-01-01T07:43:25.574Z",
+      "checkedAt": "2027-01-01T15:14:26.454Z",
       "status": "ok",
       "rows": 7,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 5483
+      "elapsedMs": 5268
     },
     {
       "tool": "cn_safe_portfolio",
       "kind": "table",
       "host": "www.safe.gov.cn",
-      "checkedAt": "2027-01-01T07:42:55.743Z",
+      "checkedAt": "2027-01-01T15:13:56.997Z",
       "status": "ok",
       "rows": 7,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 3107
+      "elapsedMs": 3046
     },
     {
       "tool": "cn_safe_position",
       "kind": "table",
       "host": "www.safe.gov.cn",
-      "checkedAt": "2027-01-01T07:42:48.289Z",
+      "checkedAt": "2027-01-01T15:13:50.344Z",
       "status": "ok",
       "rows": 7,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 3728
+      "elapsedMs": 3322
     },
     {
       "tool": "cn_safe_receipts",
       "kind": "table",
       "host": "www.safe.gov.cn",
-      "checkedAt": "2027-01-01T07:43:06.099Z",
+      "checkedAt": "2027-01-01T15:14:07.173Z",
       "status": "ok",
       "rows": 7,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 3444
+      "elapsedMs": 3311
     },
     {
       "tool": "cn_safe_reserves",
       "kind": "table",
       "host": "www.safe.gov.cn",
-      "checkedAt": "2027-01-01T07:43:12.385Z",
+      "checkedAt": "2027-01-01T15:14:13.241Z",
       "status": "ok",
       "rows": 7,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 3281
+      "elapsedMs": 3024
     },
     {
       "tool": "cn_safe_settlement",
       "kind": "table",
       "host": "www.safe.gov.cn",
-      "checkedAt": "2027-01-01T07:43:01.856Z",
+      "checkedAt": "2027-01-01T15:14:03.049Z",
       "status": "ok",
       "rows": 7,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 4243
+      "elapsedMs": 4124
     },
     {
       "tool": "cn_safe_trade",
       "kind": "table",
       "host": "www.safe.gov.cn",
-      "checkedAt": "2027-01-01T07:42:52.017Z",
+      "checkedAt": "2027-01-01T15:13:53.666Z",
       "status": "ok",
       "rows": 7,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 3725
+      "elapsedMs": 3331
+    },
+    {
+      "tool": "cn_schooling_change",
+      "kind": "analysis",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.719Z",
+      "status": "ok",
+      "rows": 10,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 1
     },
     {
       "tool": "cn_shanghai_analysis",
       "kind": "feed",
       "host": "tjj.sh.gov.cn",
-      "checkedAt": "2027-01-01T07:43:31.506Z",
+      "checkedAt": "2027-01-01T15:14:35.050Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 252
+      "elapsedMs": 843
     },
     {
       "tool": "cn_shanghai_monthly",
       "kind": "feed",
       "host": "tjj.sh.gov.cn",
-      "checkedAt": "2027-01-01T07:43:29.477Z",
+      "checkedAt": "2027-01-01T15:14:33.111Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 2029
+      "elapsedMs": 1939
     },
     {
       "tool": "cn_shanghai_reports",
       "kind": "feed",
       "host": "tjj.sh.gov.cn",
-      "checkedAt": "2027-01-01T07:43:31.758Z",
+      "checkedAt": "2027-01-01T15:14:35.893Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1112
+      "elapsedMs": 1107
     },
     {
       "tool": "cn_shenzhen_datasets",
       "kind": "index",
       "host": "opendata.sz.gov.cn",
-      "checkedAt": "2027-01-01T07:44:05.124Z",
+      "checkedAt": "2027-01-01T15:15:01.836Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 7232
+      "elapsedMs": 7526
     },
     {
       "tool": "cn_spb_post",
       "kind": "feed",
       "host": "www.spb.gov.cn",
-      "checkedAt": "2027-01-01T07:43:40.615Z",
+      "checkedAt": "2027-01-01T15:14:48.036Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "cache"
       ],
-      "elapsedMs": 2
+      "elapsedMs": 16
     },
     {
       "tool": "cn_sport_surveys",
       "kind": "feed",
       "host": "www.sport.gov.cn",
-      "checkedAt": "2027-01-01T07:43:52.519Z",
+      "checkedAt": "2027-01-01T15:14:57.270Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1477
+      "elapsedMs": 1192
     },
     {
       "tool": "cn_standard_detail",
       "kind": "feed",
       "host": "openstd.samr.gov.cn",
-      "checkedAt": "2027-01-01T07:43:39.136Z",
+      "checkedAt": "2027-01-01T15:14:42.760Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 348
+      "elapsedMs": 343
     },
     {
       "tool": "cn_standard_search",
       "kind": "feed",
       "host": "openstd.samr.gov.cn",
-      "checkedAt": "2027-01-01T07:43:35.873Z",
+      "checkedAt": "2027-01-01T15:14:39.711Z",
       "status": "ok",
       "rows": 10,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 3263
+      "elapsedMs": 3049
     },
     {
       "tool": "cn_stat_find_rows",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.912Z",
+      "checkedAt": "2027-01-01T15:13:40.738Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
@@ -4041,31 +4257,55 @@
       "tool": "cn_stat_table",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.911Z",
+      "checkedAt": "2027-01-01T15:13:40.738Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
         "snapshot"
       ],
-      "elapsedMs": 1
+      "elapsedMs": 0
+    },
+    {
+      "tool": "cn_students_by_region",
+      "kind": "snapshot",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.721Z",
+      "status": "ok",
+      "rows": 10,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 0
     },
     {
       "tool": "cn_table_catalog",
       "kind": "snapshot",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.908Z",
+      "checkedAt": "2027-01-01T15:13:40.734Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "snapshot"
       ],
-      "elapsedMs": 3
+      "elapsedMs": 4
+    },
+    {
+      "tool": "cn_wage_compare",
+      "kind": "snapshot",
+      "host": "offline",
+      "checkedAt": "2027-01-01T15:13:40.721Z",
+      "status": "ok",
+      "rows": 19,
+      "evidence": [
+        "snapshot"
+      ],
+      "elapsedMs": 0
     },
     {
       "tool": "cn_wdi_catalog",
       "kind": "directory",
       "host": "offline",
-      "checkedAt": "2027-01-01T07:42:39.908Z",
+      "checkedAt": "2027-01-01T15:13:40.734Z",
       "status": "ok",
       "rows": 10,
       "evidence": [
@@ -4077,31 +4317,31 @@
       "tool": "cn_wdi_metadata",
       "kind": "api",
       "host": "datahelpdesk.worldbank.org",
-      "checkedAt": "2027-01-01T07:43:48.588Z",
+      "checkedAt": "2027-01-01T15:14:51.782Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 76
+      "elapsedMs": 69
     },
     {
       "tool": "cn_wdi_series",
       "kind": "api",
       "host": "datahelpdesk.worldbank.org",
-      "checkedAt": "2027-01-01T07:43:48.664Z",
+      "checkedAt": "2027-01-01T15:14:51.851Z",
       "status": "ok",
       "rows": 11,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1065
+      "elapsedMs": 1059
     },
     {
       "tool": "cn_weather_air",
       "kind": "api",
       "host": "www.nmc.cn",
-      "checkedAt": "2027-01-01T07:43:09.379Z",
+      "checkedAt": "2027-01-01T15:14:09.313Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
@@ -4113,7 +4353,7 @@
       "tool": "cn_weather_climate",
       "kind": "api",
       "host": "www.nmc.cn",
-      "checkedAt": "2027-01-01T07:43:09.379Z",
+      "checkedAt": "2027-01-01T15:14:09.313Z",
       "status": "ok",
       "rows": 12,
       "evidence": [
@@ -4125,147 +4365,147 @@
       "tool": "cn_weather_current",
       "kind": "api",
       "host": "www.nmc.cn",
-      "checkedAt": "2027-01-01T07:43:00.154Z",
+      "checkedAt": "2027-01-01T15:14:07.109Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
         "cache",
         "live"
       ],
-      "elapsedMs": 9222
+      "elapsedMs": 2202
     },
     {
       "tool": "cn_weather_forecast",
       "kind": "api",
       "host": "www.nmc.cn",
-      "checkedAt": "2027-01-01T07:43:09.376Z",
+      "checkedAt": "2027-01-01T15:14:09.311Z",
       "status": "ok",
       "rows": 7,
-      "evidence": [
-        "cache"
-      ],
-      "elapsedMs": 1
-    },
-    {
-      "tool": "cn_weather_hourly",
-      "kind": "api",
-      "host": "www.nmc.cn",
-      "checkedAt": "2027-01-01T07:43:09.377Z",
-      "status": "ok",
-      "rows": 24,
       "evidence": [
         "cache"
       ],
       "elapsedMs": 0
     },
     {
+      "tool": "cn_weather_hourly",
+      "kind": "api",
+      "host": "www.nmc.cn",
+      "checkedAt": "2027-01-01T15:14:09.311Z",
+      "status": "ok",
+      "rows": 24,
+      "evidence": [
+        "cache"
+      ],
+      "elapsedMs": 1
+    },
+    {
       "tool": "cn_weather_provinces",
       "kind": "api",
       "host": "www.nmc.cn",
-      "checkedAt": "2027-01-01T07:42:58.374Z",
+      "checkedAt": "2027-01-01T15:14:05.096Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 1481
+      "elapsedMs": 1721
     },
     {
       "tool": "cn_weather_stations",
       "kind": "api",
       "host": "www.nmc.cn",
-      "checkedAt": "2027-01-01T07:42:59.855Z",
+      "checkedAt": "2027-01-01T15:14:06.817Z",
       "status": "ok",
       "rows": 1,
       "evidence": [
         "cache",
         "live"
       ],
-      "elapsedMs": 299
+      "elapsedMs": 292
     },
     {
       "tool": "cn_weather_temperatures",
       "kind": "api",
       "host": "www.nmc.cn",
-      "checkedAt": "2027-01-01T07:43:09.377Z",
+      "checkedAt": "2027-01-01T15:14:09.312Z",
       "status": "ok",
       "rows": 14,
       "evidence": [
         "cache"
       ],
-      "elapsedMs": 2
+      "elapsedMs": 1
     },
     {
       "tool": "cn_weather_warnings",
       "kind": "api",
       "host": "www.nmc.cn",
-      "checkedAt": "2027-01-01T07:43:09.380Z",
+      "checkedAt": "2027-01-01T15:14:09.314Z",
       "status": "ok",
       "rows": 15,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 298
+      "elapsedMs": 1100
     },
     {
       "tool": "cn_xinjiang_analysis",
       "kind": "feed",
       "host": "tjj.xinjiang.gov.cn",
-      "checkedAt": "2027-01-01T07:44:00.627Z",
+      "checkedAt": "2027-01-01T15:15:00.461Z",
       "status": "ok",
       "rows": 5,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 7741
+      "elapsedMs": 5821
     },
     {
       "tool": "cn_yearbook",
       "kind": "index",
       "host": "www.stats.gov.cn",
-      "checkedAt": "2027-01-01T07:43:06.107Z",
+      "checkedAt": "2027-01-01T15:14:07.245Z",
       "status": "ok",
       "rows": 10,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 249
+      "elapsedMs": 259
     },
     {
       "tool": "cn_yield_bank",
       "kind": "table",
       "host": "yield.chinabond.com.cn",
-      "checkedAt": "2027-01-01T07:43:31.221Z",
+      "checkedAt": "2027-01-01T15:14:33.696Z",
       "status": "ok",
       "rows": 10,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 804
+      "elapsedMs": 688
     },
     {
       "tool": "cn_yield_notes",
       "kind": "table",
       "host": "yield.chinabond.com.cn",
-      "checkedAt": "2027-01-01T07:43:32.025Z",
+      "checkedAt": "2027-01-01T15:14:34.384Z",
       "status": "ok",
       "rows": 10,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 821
+      "elapsedMs": 894
     },
     {
       "tool": "cn_yield_sovereign",
       "kind": "table",
       "host": "yield.chinabond.com.cn",
-      "checkedAt": "2027-01-01T07:43:28.627Z",
+      "checkedAt": "2027-01-01T15:14:28.841Z",
       "status": "ok",
       "rows": 10,
       "evidence": [
         "live"
       ],
-      "elapsedMs": 2594
+      "elapsedMs": 4855
     }
   ]
 }
