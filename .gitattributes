@@ -3,3 +3,4 @@
 *.mjs text eol=lf
 *.cmd text eol=crlf
 *.gz binary
+*.command text eol=lf

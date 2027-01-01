@@ -30,7 +30,7 @@ function windowOf<T extends { d: Bulletin }>(items: T[], v: { end?: string; peri
 }
 const available = [...new Set(reports.flatMap(({ items }) => items.map((r) => r.product)))];
 const shortName = (s: string) => s.split('（')[0];
-const choices = available.map((p) =>
+export const productChoices = available.map((p) =>
   available.filter((k) => shortName(k) === shortName(p)).length === 1 ? shortName(p) : p,
 );
 function productName(term: string) {
@@ -71,14 +71,14 @@ function breadth(values: (number | null)[], baseline: number) {
 }
 const gapNote = '按收录的发布次序取样。缺报不插值，前后两份发布未必是连续两旬。';
 const stamp = (d: Bulletin) => ({ published: d.date, url: d.url });
-const cities = housingRows(housing[0], '新房').map((r) => r.city);
+export const cityChoices = housingRows(housing[0], '新房').map((r) => r.city);
 export const comparisonTools: Tool[] = [
   define(
     {
       ...info,
       name: 'cn_material_compare',
       title: '多品种价格走势对比',
-      keywords: '电解铜 铝锭 螺纹钢 硫酸 多品种 同基期 趋势 指数 ' + choices.join(' '),
+      keywords: '电解铜 铝锭 螺纹钢 硫酸 多品种 同基期 趋势 指数 ' + productChoices.join(' '),
       description:
         '对齐 2–5 个品种的旬度价格。以所选窗口内首个共同有报价的报告期为 100，同时保留原价、规格和单位。',
       example: { products: ['电解铜', '铝锭', '螺纹钢'], periods: 34 },
@@ -88,7 +88,7 @@ export const comparisonTools: Tool[] = [
         .array(z.string().trim().min(1).max(80))
         .min(2)
         .max(5)
-        .describe('用逗号分隔 2–5 个品名，多规格需填全称。可选 ' + choices.join('、')),
+        .describe('传入 2–5 个品名，多规格需填全称。可选 ' + productChoices.join('、')),
       ...priceRange,
     },
     (c, v) => {
@@ -233,7 +233,7 @@ export const comparisonTools: Tool[] = [
       description: '按城市和月份对齐 2–5 个城市的同类住宅价格指数，保留环比、同比和累计平均指数。',
       example: { cities: ['北京', '上海', '广州', '深圳'], market: '二手房' },
     },
-    { cities: z.array(enums(cities)).min(2).max(5).describe('选择 2–5 个不同城市'), ...houseRange },
+    { cities: z.array(enums(cityChoices)).min(2).max(5).describe('选择 2–5 个不同城市'), ...houseRange },
     (c, v) => {
       const selected = distinct(v.cities);
       const rows = houseWindow(v).flatMap(({ d }) => {
@@ -282,7 +282,7 @@ export const comparisonTools: Tool[] = [
           market: v.market,
           basis: v.basis,
           ...breadth(
-            cities.map((city) => map.get(city) ?? null),
+            cityChoices.map((city) => map.get(city) ?? null),
             100,
           ),
           ...stamp(d),

@@ -66,7 +66,7 @@ export const brief = (t: Tool) => ({
   home: t.home,
 });
 export type SearchItem = ReturnType<typeof brief>;
-const boost: Record<string, string> = {
+export const boost: Record<string, string> = {
   价格对比: 'cn_material_compare',
   多品种: 'cn_material_compare',
   铜铝: 'cn_material_compare',

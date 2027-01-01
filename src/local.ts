@@ -3,6 +3,8 @@ import { readFile } from 'node:fs/promises';
 import { once } from 'node:events';
 import { createClient, summary, asError, DataError, version, labels, isLocal } from './index.js';
 import { z } from './core.js';
+import { cityChoices, productChoices } from './providers/comparisons.js';
+import { boost } from './catalog.js';
 import { httpHandler, type ServerOptions } from './mcp.js';
 
 export interface LocalOptions extends ServerOptions {
@@ -29,10 +31,22 @@ async function body(req: IncomingMessage) {
 const files: Record<string, [string, string]> = {
   '/': ['../web/index.html', 'text/html'],
   '/app.js': ['../web/app.js', 'text/javascript'],
+  '/ui.js': ['../web/ui.js', 'text/javascript'],
+  '/form.js': ['../web/form.js', 'text/javascript'],
+  '/library.js': ['../web/library.js', 'text/javascript'],
+  '/results.js': ['../web/results.js', 'text/javascript'],
+  '/chart.js': ['../web/chart.js', 'text/javascript'],
+  '/chart-model.js': ['../web/chart-model.js', 'text/javascript'],
+  '/ribbons.svg': ['../web/ribbons.svg', 'image/svg+xml'],
+  '/flag.png': ['../web/flag.png', 'image/png'],
   '/style.css': ['../web/style.css', 'text/css'],
   '/output.js': ['./output.js', 'text/javascript'],
   '/icon.svg': ['../web/icon.svg', 'image/svg+xml'],
 };
+export const webFiles = Object.values(files)
+  .map(([file]) => file)
+  .filter((file) => file.startsWith('../web/'))
+  .map((file) => file.slice(3));
 export async function startLocal(options: LocalOptions = {}) {
   const client = options.client ?? createClient();
   const mcp = httpHandler({ ...options, client });
@@ -53,6 +67,11 @@ export async function startLocal(options: LocalOptions = {}) {
     cli: import.meta.url.endsWith('/cli.mjs') ? 'ready/cli.mjs' : 'dist/cli.js',
     full: options.mode === 'full' || !!options.topics?.length,
     tools: descriptions,
+    aliases: Object.fromEntries(Object.entries(boost).filter(([, name]) => visible.has(name))),
+    choices: {
+      products: visible.has('cn_material_compare') ? productChoices : [],
+      cities: visible.has('cn_house_compare') ? cityChoices : [],
+    },
     summary: summary(),
     offline: client.offline,
   });
@@ -102,8 +121,9 @@ export async function startLocal(options: LocalOptions = {}) {
       }
       if (req.method === 'GET' && Object.hasOwn(files, route)) {
         const [file, mime] = files[route];
-        res.writeHead(200, { 'content-type': mime + '; charset=utf-8' });
-        res.end(await readFile(new URL(file, import.meta.url)));
+        const bytes = await readFile(new URL(file, import.meta.url));
+        res.writeHead(200, { 'content-type': mime.startsWith('text/') ? mime + '; charset=utf-8' : mime });
+        res.end(bytes);
         return;
       }
       if (req.method === 'GET' && route === '/api/catalog') {

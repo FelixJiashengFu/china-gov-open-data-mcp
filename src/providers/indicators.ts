@@ -22,8 +22,8 @@ const info = {
   topic: '统计',
   home: nbsHome,
 } as const;
-export const pct = (a: number | null, b: number | null) =>
-  a === null || !b ? null : Number(((a * 100) / b).toFixed(2));
+const pct = (a: number | null, b: number | null) =>
+  a == null || !b ? null : Number(((a * 100) / b).toFixed(2));
 const diff = (a: number | null, b: number | null) =>
   a == null || b == null ? null : Number((a - b).toFixed(2));
 const year = z.int().min(2018).max(2025);

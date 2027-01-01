@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#ad1121" />
     <title>观数 · 中国开放数据</title>
     <link rel="icon" href="/icon.svg" />
     <link rel="stylesheet" href="/style.css" />
@@ -11,37 +12,51 @@
   <body>
     <a class="skip" href="#content">跳到查询区</a>
     <header class="top">
-      <button id="menu" aria-controls="side" aria-expanded="false" aria-label="打开数据目录">
-        <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" /></svg>
-      </button>
-      <a class="brand" href="/"
-        ><img src="/icon.svg" alt="" width="34" height="34" /><strong>观数</strong
-        ><span>中国开放数据</span></a
-      >
-      <div class="top-right">
-        <span class="server" id="mode">本地服务</span>
-        <button id="setup" class="plain">接入 MCP</button>
-        <a
-          class="plain"
-          href="https://github.com/FelixJiashengFu/china-gov-open-data-mcp"
-          target="_blank"
-          rel="noreferrer"
-          >GitHub <svg viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11" /></svg
-        ></a>
+      <div class="mast">
+        <a class="brand" href="/" aria-label="观数 · 中国开放数据首页"
+          ><strong>观数</strong> <span>中国开放数据<small lang="en">CHINA OPEN DATA</small></span></a
+        >
+        <div class="top-right">
+          <span class="server" id="mode">正在连接</span>
+          <button id="setup">
+            <svg viewBox="0 0 24 24"><path d="M8 4v5m8-5v5M5 9h14v2a7 7 0 0 1-14 0zM12 18v4" /></svg>接入
+            MCP
+          </button>
+          <a
+            class="github"
+            href="https://github.com/FelixJiashengFu/china-gov-open-data-mcp"
+            target="_blank"
+            rel="noreferrer"
+            >GitHub <svg viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11" /></svg
+          ></a>
+          <button id="menu" aria-controls="side" aria-expanded="false" aria-label="打开数据目录">
+            <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" /></svg><span>目录</span>
+          </button>
+        </div>
       </div>
     </header>
     <div id="layout">
       <aside id="side" aria-label="数据目录">
         <div class="side-head">
           <div class="row">
-            <h2>数据目录</h2>
-            <span id="total"></span><button id="close-menu" aria-label="收起目录">关闭</button>
+            <h2>
+              <svg viewBox="0 0 24 24">
+                <rect x="3" y="3" width="7" height="7" rx="1" />
+                <rect x="14" y="3" width="7" height="7" rx="1" />
+                <rect x="3" y="14" width="7" height="7" rx="1" />
+                <rect x="14" y="14" width="7" height="7" rx="1" /></svg
+              >数据目录
+            </h2>
+            <span id="total" aria-live="polite"></span>
+            <button id="clear-filters" class="plain" hidden>清空筛选</button>
+            <button id="close-menu" class="icon" aria-label="收起目录">✕</button>
           </div>
           <div class="search">
             <svg viewBox="0 0 24 24">
               <circle cx="10" cy="10" r="6.5" />
-              <path d="m15 15 6 6" /></svg
-            ><input
+              <path d="m15 15 6 6" />
+            </svg>
+            <input
               type="search"
               aria-label="搜索工具"
               id="search"
@@ -49,17 +64,36 @@
               autocomplete="off"
             /><kbd>/</kbd>
           </div>
-          <div class="filters">
+          <div class="filters row">
             <select id="topic" aria-label="按主题过滤">
-              <option value="">全部主题</option></select
-            ><select id="kind" aria-label="按来源类型过滤">
+              <option value="">全部主题</option>
+            </select>
+            <select id="kind" aria-label="按来源类型过滤">
               <option value="">全部类型</option>
             </select>
+            <button
+              id="publisher-toggle"
+              aria-label="筛选发布机构"
+              title="筛选发布机构"
+              aria-expanded="false"
+              aria-controls="publisher"
+            >
+              <svg viewBox="0 0 24 24">
+                <path d="M3 6h6m4 0h8M3 18h12m4 0h2M3 12h2m4 0h12" />
+                <circle cx="11" cy="6" r="2" />
+                <circle cx="7" cy="12" r="2" />
+                <circle cx="17" cy="18" r="2" />
+              </svg>
+            </button>
           </div>
-          <div class="row tabs">
-            <button id="all-tools" aria-pressed="true">全部</button
-            ><button id="favorites" aria-pressed="false">已收藏</button
-            ><button id="offline" aria-pressed="false">可离线</button>
+          <select id="publisher" aria-label="按发布机构过滤" hidden>
+            <option value="">全部发布机构</option>
+          </select>
+          <div class="row tabs" id="collections">
+            <button id="all-tools" aria-pressed="true">全部</button>
+            <button id="favorites" aria-pressed="false">已收藏</button>
+            <button id="offline" aria-pressed="false">可离线</button>
+            <button id="presets" aria-pressed="false">我的方案</button>
           </div>
         </div>
         <nav id="tools" aria-label="选择工具"></nav>
@@ -67,9 +101,19 @@
       <button class="scrim" aria-label="关闭侧栏" tabindex="-1"></button>
       <main id="content" tabindex="-1">
         <article>
-          <div class="eyebrow">
-            <span id="crumb"></span><span class="sep">/</span><span id="agency"></span
-            ><span id="tag"></span>
+          <div class="row context">
+            <div class="eyebrow row">
+              <span id="crumb"></span><span class="sep">/</span><span id="agency"></span
+              ><span id="tag"></span>
+            </div>
+            <div class="actions row">
+              <button id="bookmark" class="plain">
+                <svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4zM9 9h6m-3-3v6" /></svg>保存方案
+              </button>
+              <button id="code" class="plain">
+                <svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-14-2 18" /></svg>调用代码
+              </button>
+            </div>
           </div>
           <div class="row main-title">
             <h1 id="title">正在载入目录</h1>
@@ -78,53 +122,98 @@
                 <path d="m12 3 2.8 5.7 6.2.9-4.5 4.3 1.1 6.2L12 17.2l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9Z" />
               </svg>
             </button>
-            <button id="code" class="plain">
-              <svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-14-2 18" /></svg>调用代码
-            </button>
           </div>
           <p id="description"></p>
           <form id="form" class="query" novalidate>
             <div id="fields"></div>
-            <div class="query-actions">
+            <div class="query-actions row">
               <button id="submit" class="primary" type="submit">
                 <svg viewBox="0 0 24 24"><path d="m6 4 13 8-13 8Z" /></svg><span>运行查询</span>
               </button>
               <button id="reset" type="button" class="plain">恢复示例</button>
-              <button id="advanced" type="button" class="plain" aria-expanded="false">更多参数</button>
+              <button id="advanced" type="button" class="plain" aria-controls="more" aria-expanded="false">
+                更多参数
+              </button>
             </div>
             <div id="more" hidden></div>
           </form>
-          <p id="status" role="status" aria-live="polite"></p>
-          <section id="output" hidden>
+          <div id="status" role="status" aria-live="polite"></div>
+          <section id="output" hidden aria-label="查询结果">
             <div id="plot" hidden>
-              <div class="plot-top">
-                <div>
-                  <div class="chart-label" id="metric-name"></div>
+              <div class="plot-top row">
+                <div class="readout">
+                  <div class="chart-label"><span id="metric-name"></span><span id="period"></span></div>
                   <div id="headline">
                     <strong id="number"></strong><span id="unit"></span><span id="delta"></span>
                   </div>
                 </div>
-                <div class="metric-panel">
+                <div class="metric-panel row">
+                  <button id="compare" hidden>
+                    <svg viewBox="0 0 24 24"><path d="m3 17 6-7 5 3 7-9M3 7l6 2m6 7 6 3" /></svg
+                    ><span>多品种对比</span>
+                  </button>
                   <select id="metric" aria-label="选择图表指标"></select>
-                  <div id="period"></div>
+                  <button
+                    id="chart-save"
+                    class="icon"
+                    title="下载带来源的 SVG 图表"
+                    aria-label="下载带来源的 SVG 图表"
+                  >
+                    <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" /></svg>
+                  </button>
                 </div>
               </div>
+              <div id="chart-legend" class="row" hidden></div>
               <div id="svgbox"></div>
-              <p id="chart-tip" aria-live="polite"></p>
+              <div class="chart-footer row">
+                <div id="chart-stats" class="row"></div>
+                <div id="ranges" class="row" role="group" aria-label="图表显示范围"></div>
+              </div>
+              <p id="chart-tip"></p>
+              <span class="sr-only" id="chart-live" aria-live="polite"></span>
             </div>
             <div class="results">
-              <div class="result-head">
-                <div class="tabs row" id="views">
-                  <button data-view="table" aria-pressed="true">数据表</button
-                  ><button data-view="meta" aria-pressed="false">口径与来源</button
-                  ><button data-view="json" aria-pressed="false">JSON</button>
+              <div class="result-head row">
+                <div class="row tabs" id="views">
+                  <button data-view="table" aria-pressed="true">数据表</button>
+                  <button data-view="meta" aria-pressed="false">口径与来源</button>
+                  <button data-view="json" aria-pressed="false">JSON</button>
                 </div>
-                <div class="downloads">
-                  <button id="csv" class="plain" title="下载当前页 CSV">
-                    <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" /></svg>CSV
+                <div class="downloads row">
+                  <button
+                    id="find-row"
+                    class="icon"
+                    aria-label="筛选当前页"
+                    aria-expanded="false"
+                    aria-controls="row-tools"
+                    title="筛选当前页"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <circle cx="10" cy="10" r="6.5" />
+                      <path d="m15 15 6 6" />
+                    </svg>
                   </button>
-                  <button id="save" class="plain" title="下载当前页完整 JSON">JSON ↓</button>
+                  <button id="copy-table" class="plain" title="复制表格，粘贴到电子表格">
+                    <svg viewBox="0 0 24 24">
+                      <rect x="8" y="8" width="13" height="13" rx="2" />
+                      <path d="M5 16H3V3h13v2" /></svg
+                    >复制
+                  </button>
+                  <button id="export" class="plain">
+                    <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" /></svg>导出
+                  </button>
                 </div>
+              </div>
+              <div id="row-tools" class="row" hidden>
+                <select id="row-field" aria-label="选择筛选列"></select>
+                <input
+                  id="row-query"
+                  type="search"
+                  aria-label="筛选当前页内容"
+                  placeholder="筛选本页，空格分隔多个条件"
+                />
+                <span id="row-total" role="status"></span>
+                <button id="clear-rows" class="plain">重置</button>
               </div>
               <div id="table"></div>
               <div id="meta" hidden></div>
@@ -140,16 +229,50 @@
         </article>
       </main>
     </div>
-    <dialog id="modal">
+    <dialog id="modal" aria-labelledby="modal-title">
       <div class="row">
         <h2 id="modal-title">调用代码</h2>
-        <button id="close" aria-label="关闭">✕</button>
+        <button id="close" class="icon" aria-label="关闭">✕</button>
       </div>
       <p id="hint"></p>
       <div class="row tabs" id="snippets"></div>
       <pre id="snippet"></pre>
       <div class="row end"><button id="copy" class="primary">复制代码</button></div>
     </dialog>
+    <dialog id="preset-modal" aria-labelledby="preset-heading">
+      <form id="preset-form">
+        <h2 id="preset-heading">保存查询方案</h2>
+        <p>仅在当前浏览器和端口保存工具及参数，不保存结果。联网查询仍需手动运行。</p>
+        <label class="control"
+          >方案名称<input id="preset-name" required maxlength="60" autocomplete="off" autofocus
+        /></label>
+        <p id="preset-error" role="alert"></p>
+        <div class="row end">
+          <button type="button" id="cancel-preset">取消</button><button class="primary">保存</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="download-modal" aria-labelledby="export-heading">
+      <form id="download-form">
+        <h2 id="export-heading">导出查询结果</h2>
+        <label class="control">范围<select id="scope"></select></label>
+        <label class="control"
+          >文件格式<select id="export-format">
+            <option value="csv">CSV · 电子表格</option>
+            <option value="json">JSON · 数据与来源</option>
+            <option value="md">Markdown · 表格与说明</option>
+            <option value="tsv">TSV · 制表符分隔</option>
+          </select></label
+        >
+        <p id="export-help"></p>
+        <p id="export-error" role="alert"></p>
+        <div class="row end">
+          <button type="button" id="cancel-download">取消</button
+          ><button id="download" class="primary">下载文件</button>
+        </div>
+      </form>
+    </dialog>
+    <div id="notice" role="status" hidden></div>
     <script type="module" src="/app.js"></script>
   </body>
 </html>

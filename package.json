@@ -15,7 +15,8 @@
     "bundle": "npm run build && node scripts/bundle.mjs",
     "format": "prettier --write src scripts tests web",
     "prepack": "npm run build",
-    "release:zip": "npm run bundle && node scripts/zip.mjs"
+    "release:zip": "npm run bundle && node scripts/zip.mjs",
+    "test:web": "npm run build && node --test tests/browser/*.test.mjs"
   },
   "keywords": [
     "mcp",
