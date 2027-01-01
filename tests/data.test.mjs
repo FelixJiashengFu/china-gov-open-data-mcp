@@ -176,6 +176,23 @@ test('crop table units track source-specific column order; R&D is the specialize
   assert.equal(b.rows[0].intensityPct, 7.1);
   assert.equal(b.meta.national.spending100m, 39288.2);
 });
+test('industry series unit labels use the measurement unit rather than product qualifiers', async () => {
+  const cases = [
+    ['硫酸', '万吨', 804],
+    ['烧碱', '万吨', 373],
+    ['原铝', '万吨', 379],
+    ['运动型多用途乘用车', '万辆', 156.1],
+    ['发电机组', '万千瓦', 2914],
+    ['太阳能电池', '万千瓦', 7747],
+    ['产品销售率', '%', 96.4],
+  ];
+  for (const [q, unit, month] of cases) {
+    const r = await c.query('cn_industry_series', { q, limit: 20 });
+    assert.ok(r.rows.length > 0);
+    for (const row of r.rows) assert.equal(row.unit, unit, row.indicator + ' ' + row.period);
+    assert.equal(r.rows.find((row) => row.period === '2026-11').month, month);
+  }
+});
 test('search, collections, pagination, unknown names and batch isolation', async () => {
   assert.equal(c.search('电解铜').items[0].name, 'cn_material_prices');
   assert.equal(c.search('GDP').items[0].name, 'cn_annual_series');

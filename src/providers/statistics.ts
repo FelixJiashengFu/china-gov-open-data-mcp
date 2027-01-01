@@ -361,7 +361,7 @@ for (const [id, title, example] of [
               .filter((r) => r.slice(1).some((v) => num(v) !== null))
               .map((r) => ({
                 indicator: r[0],
-                unit: id === 'retail' ? '亿元' : r[0].match(/[（(]([^（）()]+)[）)]/)?.[1],
+                unit: id === 'retail' ? '亿元' : r[0].match(/[（(]([^（）()]+)[）)]\s*$/)?.[1].trim(),
                 month: joint ? null : num(r[1]),
                 monthlyYoyPct: joint ? null : num(r[2]),
                 yearToDate: num(r[joint ? 1 : 3]),
